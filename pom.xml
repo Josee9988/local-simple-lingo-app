@@ -14,6 +14,12 @@
     <version>${revision}</version>
     <name>simplelingo</name>
     <description>Personal vocabulary trainer with FSRS spaced repetition</description>
+    <licenses>
+        <license>
+            <name>MIT</name>
+            <url>https://opensource.org/license/mit</url>
+        </license>
+    </licenses>
 
     <properties>
         <!-- the version shown in Settings > About; the release workflow passes the one of the tag (-Drevision=1.2.0) -->

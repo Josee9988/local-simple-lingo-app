@@ -1,6 +1,7 @@
 {
   "name": "simplelingo-web",
   "private": true,
+  "license": "MIT",
   "version": "1.0.0",
   "type": "module",
   "description": "SimpleLingo single-page app: React + TypeScript, built by Vite into the Spring Boot jar.",

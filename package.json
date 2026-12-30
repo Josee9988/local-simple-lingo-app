@@ -1,6 +1,7 @@
 {
   "name": "simplelingo",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "The web app lives in frontend/ (React + TypeScript + Vite); the server is Spring Boot. These scripts just forward to it.",
   "scripts": {

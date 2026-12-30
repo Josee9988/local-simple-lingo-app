@@ -19,6 +19,7 @@
   <img alt="WCAG 2.1 AA" src="https://img.shields.io/badge/WCAG-2.1%20AA-005a9c">
   <img alt="Lighthouse 100" src="https://img.shields.io/badge/Lighthouse-100%C2%B7100%C2%B7100%C2%B7100-brightgreen">
   <img alt="Tests" src="https://img.shields.io/badge/tests-965-brightgreen">
+  <a href="LICENSE"><img alt="Licencia MIT" src="https://img.shields.io/badge/licencia-MIT-blue"></a>
 </p>
 
 <p align="center">
@@ -32,7 +33,7 @@
 
 [Instalar](#instalar) · [Demo](#demo-en-github-pages-make-docs) · [Así se ve](#así-se-ve) · [La idea](#la-idea) · [Qué hace](#qué-hace) · [Material de ejemplo](#material-de-ejemplo-opcional-pero-abundante) ·
 [Cómo decide qué repasar](#cómo-decide-qué-repasar) · [Estadísticas](#estadísticas) · [Arranque](#arranque) · [Tus datos](#tus-datos) ·
-[Apoyar](#apoya-el-proyecto) · [Accesibilidad y rendimiento](#accesibilidad-seo-y-rendimiento) · [Tecnología](#tecnología) · [API](#api) · [Pruebas](#pruebas) · [Atajos](#atajos-de-teclado)
+[Apoyar](#apoya-el-proyecto) · [Accesibilidad y rendimiento](#accesibilidad-seo-y-rendimiento) · [Tecnología](#tecnología) · [API](#api) · [Pruebas](#pruebas) · [Atajos](#atajos-de-teclado) · [Licencia](#licencia)
 
 ---
 
@@ -537,3 +538,9 @@ La compilación falla por debajo del 95 % de instrucciones / 85 % de ramas, y de
 | Escribir la respuesta | `Enter` comprueba; `Enter` continúa |
 | Tras el quiz | `Enter` sigue practicando · `Esc` termina |
 | Cualquier página | `Ctrl K` paleta · `/` buscar · `g` + `h` `r` `e` `s` `i` navegar · `?` ayuda |
+
+## Licencia
+
+[MIT](LICENSE): puedes usar, copiar, modificar y distribuir SimpleLingo, también con fines comerciales, si conservas el aviso de copyright. Se ofrece sin garantía.
+
+Las bibliotecas que usa conservan sus propias licencias. Los diccionarios opcionales de sugerencias se descargan aparte: son datos de FreeDict (WikDict), obtenidos de Wiktionary con licencia CC BY-SA.

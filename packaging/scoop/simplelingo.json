@@ -2,7 +2,7 @@
     "version": "VERSION",
     "description": "Learn vocabulary with spaced repetition, on your own computer",
     "homepage": "https://github.com/josee9988/local-simple-lingo-app",
-    "license": "Unknown",
+    "license": "MIT",
     "architecture": {
         "64bit": {
             "url": "https://github.com/josee9988/local-simple-lingo-app/releases/download/vVERSION/SimpleLingo-windows-x64.msi",
