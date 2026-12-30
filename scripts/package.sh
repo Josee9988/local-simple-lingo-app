@@ -29,7 +29,7 @@ PYTHON="$(command -v python3 || command -v python)"   # Windows has "python" onl
 "$PYTHON" scripts/make-icons.py target/icons >/dev/null
 
 case "$(uname -s)" in
-    Linux*)  DEFAULT_TYPE=deb;  ICON=target/icons/simplelingo.png; OS_OPTS=(--linux-shortcut --linux-menu-group Education --linux-app-category education --linux-deb-maintainer "SimpleLingo" --linux-package-name simplelingo) ;;
+    Linux*)  DEFAULT_TYPE=deb;  ICON=target/icons/simplelingo.png; OS_OPTS=(--linux-shortcut --linux-menu-group Education --linux-app-category education --linux-deb-maintainer "SimpleLingo" --linux-package-name simplelingo --resource-dir scripts/jpackage/linux) ;;
     Darwin*) DEFAULT_TYPE=dmg;  ICON=target/icons/simplelingo.icns; OS_OPTS=(--mac-package-name SimpleLingo) ;;
     MINGW*|MSYS*|CYGWIN*) DEFAULT_TYPE=msi; ICON=target/icons/simplelingo.ico; OS_OPTS=(--win-menu --win-shortcut --win-per-user-install --win-dir-chooser --win-menu-group SimpleLingo --win-upgrade-uuid 4f1d6b8e-7a52-4c1b-9d43-5e2a7c9b0f61) ;;
     *) echo "Unsupported system: $(uname -s)" >&2; exit 1 ;;

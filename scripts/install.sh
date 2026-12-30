@@ -1,6 +1,6 @@
 #!/usr/bin/env sh
 # Installs SimpleLingo on Linux or macOS without Docker:
-#   curl -fsSL https://raw.githubusercontent.com/josee9988/local-simple-lingo-app/main/scripts/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/josee9988/local-simple-lingo-app/master/scripts/install.sh | sh
 # It downloads the installer of this system from the latest release (it carries its own Java and its own database) and
 # checks it against the published checksums before installing anything.
 set -eu

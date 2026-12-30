@@ -15,7 +15,7 @@ npm --prefix frontend test    # only the web app
 
 ## Pull Request Process
 
-1. Create your branch from `main`.
+1. Create your branch from `master`.
 2. Add or update the tests of what you change, and check that `./mvnw verify` passes.
 3. Texts of the interface live in `src/main/resources/static/i18n`: a new one is needed in every language (a test checks it).
 4. Update the README and the *Unreleased* section of the [CHANGELOG](../CHANGELOG.md) if people will notice the change. Versions follow [SemVer](https://semver.org/).

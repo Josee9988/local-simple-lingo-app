@@ -24,7 +24,7 @@ const COMMANDS = {
     requirements: 'sudo apt install -y git make docker.io docker-compose-v2',
     download: `git clone ${REPO}.git\ncd local-simple-lingo-app`,
     start: 'sudo systemctl enable --now docker containerd\nmake up\nmake autostart-install',
-    installer: `curl -fsSL https://raw.githubusercontent.com/josee9988/local-simple-lingo-app/main/scripts/install.sh | sh`,
+    installer: `curl -fsSL https://raw.githubusercontent.com/josee9988/local-simple-lingo-app/master/scripts/install.sh | sh`,
 };
 
 /** Writes to the clipboard; falls back to a hidden text box where the clipboard API is not available (plain http, old browsers). */
@@ -321,7 +321,7 @@ export function Landing() {
                         <ul className="lp-free">
                             <li><a href={REPO} target="_blank" rel="noopener noreferrer">{t('landing.support.star')}</a></li>
                             <li><a href={ISSUES} target="_blank" rel="noopener noreferrer">{t('landing.support.issues')}</a></li>
-                            <li><a href={`${REPO}/tree/main/src/main/resources/static/i18n`} target="_blank" rel="noopener noreferrer">{t('landing.support.translate')}</a></li>
+                            <li><a href={`${REPO}/tree/master/src/main/resources/static/i18n`} target="_blank" rel="noopener noreferrer">{t('landing.support.translate')}</a></li>
                             <li>{t('landing.support.share')}</li>
                         </ul>
                     </article>

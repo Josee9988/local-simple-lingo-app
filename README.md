@@ -49,8 +49,8 @@ Cada instalador lleva **su propio Java y su propia base de datos PostgreSQL**: n
 
 | Sistema | Descarga de la [última versión](https://github.com/josee9988/local-simple-lingo-app/releases/latest) | O con una línea |
 |---|---|---|
-| **Linux** | `SimpleLingo-linux-x64.deb` (o `-arm64`) | `curl -fsSL https://raw.githubusercontent.com/josee9988/local-simple-lingo-app/main/scripts/install.sh \| sh` |
-| **Windows** | `SimpleLingo-windows-x64.msi` | `irm https://raw.githubusercontent.com/josee9988/local-simple-lingo-app/main/scripts/install.ps1 \| iex` |
+| **Linux** | `SimpleLingo-linux-x64.deb` (o `-arm64`) | `curl -fsSL https://raw.githubusercontent.com/josee9988/local-simple-lingo-app/master/scripts/install.sh \| sh` |
+| **Windows** | `SimpleLingo-windows-x64.msi` | `irm https://raw.githubusercontent.com/josee9988/local-simple-lingo-app/master/scripts/install.ps1 \| iex` |
 | **macOS** | `SimpleLingo-macos-arm64.dmg` (Apple) o `-x64` (Intel) | la misma línea que Linux |
 
 - Al abrirlo se muestra en el navegador y deja **un icono en la bandeja** para volver a abrirlo o salir. Abrirlo dos veces solo vuelve a mostrar la ventana.
@@ -110,7 +110,7 @@ make docs        # genera la demo en docs/
 git add docs && git commit -m "Actualiza la demo" && git push
 ```
 
-En GitHub: *Settings → Pages → Deploy from a branch → `main` / `/docs`* → <https://josee9988.github.io/local-simple-lingo-app/>
+En GitHub: *Settings → Pages → Deploy from a branch → `master` / `/docs`* → <https://josee9988.github.io/local-simple-lingo-app/>
 (otra ruta: `SHOWCASE_BASE=/mi-ruta/ SHOWCASE_URL=https://… make docs`). La documentación que había en `docs/` está ahora en [`documentation/`](documentation).
 
 - **Misma landing que la app** (mismo código, con `VITE_SHOWCASE=true`): tarjeta de prueba, funciones, mascotas y huevos de Pascua.

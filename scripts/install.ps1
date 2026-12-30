@@ -1,5 +1,5 @@
 # Installs SimpleLingo on Windows without Docker. In PowerShell:
-#   irm https://raw.githubusercontent.com/josee9988/local-simple-lingo-app/main/scripts/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/josee9988/local-simple-lingo-app/master/scripts/install.ps1 | iex
 # It downloads the installer from the latest release (it carries its own Java and its own database), checks it against the
 # published checksums and runs it.
 & {

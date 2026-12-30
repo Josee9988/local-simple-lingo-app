@@ -6,7 +6,7 @@ Publisher: Josee9988
 PackageName: SimpleLingo
 PackageUrl: https://github.com/josee9988/local-simple-lingo-app
 License: MIT
-LicenseUrl: https://github.com/josee9988/local-simple-lingo-app/blob/main/LICENSE
+LicenseUrl: https://github.com/josee9988/local-simple-lingo-app/blob/master/LICENSE
 ShortDescription: Learn vocabulary with spaced repetition, on your own computer
 ManifestType: defaultLocale
 ManifestVersion: 1.9.0
