@@ -20,6 +20,8 @@
   <img alt="Lighthouse 100" src="https://img.shields.io/badge/Lighthouse-100%C2%B7100%C2%B7100%C2%B7100-brightgreen">
   <img alt="Tests" src="https://img.shields.io/badge/tests-965-brightgreen">
   <a href="LICENSE"><img alt="Licencia MIT" src="https://img.shields.io/badge/licencia-MIT-blue"></a>
+  <a href="https://github.com/Josee9988/local-simple-lingo-app/issues"><img alt="Incidencias abiertas" src="https://img.shields.io/github/issues/Josee9988/local-simple-lingo-app?color=0088ff&logo=github&label=incidencias"></a>
+  <a href="https://github.com/Josee9988/local-simple-lingo-app/pulls"><img alt="Pull requests abiertos" src="https://img.shields.io/github/issues-pr/Josee9988/local-simple-lingo-app?color=0088ff&logo=github&label=pull%20requests"></a>
 </p>
 
 <p align="center">
@@ -33,7 +35,7 @@
 
 [Instalar](#instalar) · [Demo](#demo-en-github-pages-make-docs) · [Así se ve](#así-se-ve) · [La idea](#la-idea) · [Qué hace](#qué-hace) · [Material de ejemplo](#material-de-ejemplo-opcional-pero-abundante) ·
 [Cómo decide qué repasar](#cómo-decide-qué-repasar) · [Estadísticas](#estadísticas) · [Arranque](#arranque) · [Tus datos](#tus-datos) ·
-[Apoyar](#apoya-el-proyecto) · [Accesibilidad y rendimiento](#accesibilidad-seo-y-rendimiento) · [Tecnología](#tecnología) · [API](#api) · [Pruebas](#pruebas) · [Atajos](#atajos-de-teclado) · [Licencia](#licencia)
+[Apoyar](#apoya-el-proyecto) · [Accesibilidad y rendimiento](#accesibilidad-seo-y-rendimiento) · [Tecnología](#tecnología) · [API](#api) · [Pruebas](#pruebas) · [Atajos](#atajos-de-teclado) · [Contribuir](#contribuir) · [Licencia](#licencia)
 
 ---
 
@@ -539,8 +541,29 @@ La compilación falla por debajo del 95 % de instrucciones / 85 % de ramas, y de
 | Tras el quiz | `Enter` sigue practicando · `Esc` termina |
 | Cualquier página | `Ctrl K` paleta · `/` buscar · `g` + `h` `r` `e` `s` `i` navegar · `?` ayuda |
 
+## Contribuir
+
+Las aportaciones son bienvenidas: lee la [guía para contribuir](.github/CONTRIBUTING.md) y el [código de conducta](.github/CODE_OF_CONDUCT.md).
+
+- 🐞 [Cuenta un fallo, propón una idea o pregunta](https://github.com/Josee9988/local-simple-lingo-app/issues/new/choose): hay una plantilla para cada caso.
+- 🔒 Los problemas de seguridad, mejor [en privado](.github/SECURITY.md).
+- 📜 Los cambios de cada versión están en el [CHANGELOG](CHANGELOG.md).
+
 ## Licencia
 
 [MIT](LICENSE): puedes usar, copiar, modificar y distribuir SimpleLingo, también con fines comerciales, si conservas el aviso de copyright. Se ofrece sin garantía.
 
 Las bibliotecas que usa conservan sus propias licencias. Los diccionarios opcionales de sugerencias se descargan aparte: son datos de FreeDict (WikDict), obtenidos de Wiktionary con licencia CC BY-SA.
+
+---
+
+## 🎉 ¿Te ha servido? Ayuda a que crezca
+
+[![Seguidores en GitHub](https://img.shields.io/github/followers/Josee9988.svg?style=social)](https://github.com/Josee9988)
+[![Estrellas](https://img.shields.io/github/stars/Josee9988/local-simple-lingo-app.svg?style=social)](https://github.com/Josee9988/local-simple-lingo-app/stargazers)
+[![Copias (forks)](https://img.shields.io/github/forks/Josee9988/local-simple-lingo-app.svg?style=social)](https://github.com/Josee9988/local-simple-lingo-app/network/members)
+[![Patrocinar](https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=github-sponsors&color=red&style=social)](https://github.com/sponsors/Josee9988)
+
+Repositorio generado a partir de *[Josee9988/project-template](https://github.com/Josee9988/project-template)* 📚
+
+_Hecho con mucho ❤️ por **[@Josee9988](https://github.com/Josee9988)**_

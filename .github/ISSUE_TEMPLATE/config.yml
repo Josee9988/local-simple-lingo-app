@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+    - name: 🔒 Report a security problem privately
+      url: https://github.com/Josee9988/local-simple-lingo-app/security/advisories/new
+      about: For anything that could put other people's installations or data at risk.
