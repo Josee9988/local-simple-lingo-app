@@ -125,8 +125,8 @@ kbd {
 .icon { width: 1.25em; height: 1.25em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 
 /* ---- Accessibility helpers ---------------------------------------------------------------------------- */
-.skip-link { position: absolute; left: .8rem; top: -4rem; z-index: 100; padding: .6rem 1rem; border-radius: 12px; background: var(--accent-fill); color: var(--on-accent); font-weight: 700; text-decoration: none; transition: top .15s; }
-.skip-link:focus { top: .6rem; }
+.skip-link { position: absolute; left: .8rem; top: -4rem; z-index: 100; padding: .6rem 1rem; border-radius: 12px; background: var(--accent-fill); color: var(--on-accent); font-weight: 700; text-decoration: none; transition: top .15s; opacity: 0; }
+.skip-link:focus { top: .6rem; opacity: 1; }
 main:focus { outline: none; }
 .h1 { font-size: clamp(1.8rem, 4vw + .6rem, 2.8rem); font-weight: 750; letter-spacing: -.02em; line-height: 1.15; margin: 0; }
 .stack { display: grid; gap: 1rem; }
@@ -172,12 +172,14 @@ main:focus { outline: none; }
     -webkit-backdrop-filter: blur(16px) saturate(1.4);
 }
 /* One row at normal text sizes: the links give way (icons only) before anything wraps. With much larger text it may wrap, as it must. */
-.nav { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .9rem; max-width: 1280px; min-height: var(--nav-h); margin: 0 auto; padding: .35rem 1.2rem; }
+/* One line whatever the font of the system measures: the words of the links give way. A second line only appears when
+   the links have less than 21rem, which happens with very large text. */
+.nav { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .9rem; max-width: 1360px; min-height: var(--nav-h); margin: 0 auto; padding: .35rem 1.2rem; }
 .brand { flex: none; display: flex; align-items: center; gap: .6rem; color: var(--text); font-weight: 750; letter-spacing: -.02em; text-decoration: none; }
 .brand-mark { flex: none; width: 37px; height: 44px; filter: drop-shadow(0 2px 3px color-mix(in oklab, #000 22%, transparent)); transition: transform .25s var(--ease-out); }
 .brand-mark { transform-origin: 50% 6%; }
 .brand:hover .brand-mark { animation: swing 1.3s ease-out; }
-.nav-links { display: flex; flex-wrap: wrap; flex: 1 1 auto; min-width: 0; gap: .15rem; margin: 0 auto 0 .4rem; padding: 0; list-style: none; }
+.nav-links { display: flex; flex: 1 1 21rem; min-width: 0; gap: .15rem; margin: 0 auto 0 .4rem; padding: 0; list-style: none; }
 .nav-links a {
     position: relative;
     display: flex; align-items: center; gap: .45rem;
@@ -188,10 +190,12 @@ main:focus { outline: none; }
     text-decoration: none;
     transition: color .15s, background .15s;
 }
+.nav-links li { min-width: 0; }
+.nav-links a span { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 .nav-links a:hover { color: var(--text); background: var(--surface-2); }
 .nav-links a.active { color: var(--accent-strong); background: var(--accent-soft); }
 .nav-tools { flex: none; display: flex; align-items: center; gap: .4rem; }
-.scope-select { max-width: 9.5rem; }
+.scope-select { min-height: 38px; max-width: 9.5rem; }
 .palette-trigger {
     display: flex; align-items: center; gap: .6rem;
     padding: .4rem .5rem .4rem .8rem;
@@ -200,6 +204,7 @@ main:focus { outline: none; }
     font-size: .88rem; white-space: nowrap;
     transition: border-color .15s, box-shadow .15s;
 }
+.nav-links .icon { flex: none; }
 .palette-trigger kbd { white-space: nowrap; }
 .palette-trigger:hover { border-color: var(--border-strong); box-shadow: var(--shadow-sm); }
 .icon-btn {
