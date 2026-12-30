@@ -1,7 +1,7 @@
 import {useEffect, useState} from 'react';
 import {Link, NavLink, Outlet, useLocation} from 'react-router-dom';
 import {ShowcaseBanner, ShowcaseGate} from './ShowcaseGate';
-import {SHOWCASE} from '../lib/showcase';
+import {HOME, SHOWCASE} from '../lib/showcase';
 import {useApp} from '../context/AppContext';
 import {Icon, Sprite} from './Icon';
 import {Palette, openPalette} from './Palette';
@@ -94,7 +94,7 @@ export function Layout() {
                     </Link>
                     {!welcome && (
                         <ul className="nav-links">
-                            {link('/', 'home', t('nav.home'), true)}
+                            {link(HOME, 'home', t('nav.home'), true)}
                             {link('/session', 'play', t('nav.session'))}
                             {link('/entries', 'list', t('nav.entries'))}
                             {link('/stats', 'chart', t('nav.stats'))}
@@ -137,7 +137,7 @@ export function Layout() {
             <p className="sr-only" role="status">{announcement}</p>
             <Palette />
             <Shortcuts />
-            {!welcome && !SHOWCASE && <Tour />}
+            {!welcome && <Tour />}
         </>
     );
 }

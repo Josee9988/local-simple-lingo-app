@@ -1,12 +1,13 @@
 import {useEffect, useRef, useState} from 'react';
 import {useLocation} from 'react-router-dom';
 import {useApp} from '../context/AppContext';
+import {HOME} from '../lib/showcase';
 import {finishTour, useTourDone} from '../lib/tour';
 import {Icon} from './Icon';
 
 /** The places the tour points at, in the order it visits them. */
 export const TOUR_STEPS = [
-    {key: 'home', href: '/'},
+    {key: 'home', href: HOME},
     {key: 'entries', href: '/entries'},
     {key: 'session', href: '/session'},
     {key: 'stats', href: '/stats'},
@@ -19,12 +20,12 @@ export function Tour() {
     const {pathname} = useLocation();
     const [step, setStep] = useState(0);
     const next = useRef<HTMLButtonElement>(null);
-    const open = !done && pathname === '/';
+    const open = !done && pathname === HOME;
     const current = TOUR_STEPS[step];
 
     useEffect(() => {
         if (!open) return;
-        const link = document.querySelector<HTMLElement>(`.nav-links a[href="${current.href}"]`);
+        const link = document.querySelector<HTMLElement>(`.nav-links a[href$="${current.href}"]`);
         link?.classList.add('tour-spot');
         return () => link?.classList.remove('tour-spot');
     }, [open, current.href]);

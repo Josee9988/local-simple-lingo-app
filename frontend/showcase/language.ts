@@ -8,3 +8,6 @@ export function pickLanguage(search: string, preferred: readonly string[]): stri
     if (asked && SUPPORTED.includes(asked)) return asked;
     return preferred.map((tag) => tag.slice(0, 2).toLowerCase()).find((code) => SUPPORTED.includes(code)) ?? 'en';
 }
+
+/** Where the demo remembers the language chosen in Settings, for as long as the tab is open. */
+export const LANGUAGE_KEY = 'simplelingo.demo.language';

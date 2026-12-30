@@ -10,16 +10,17 @@ async function load() {
     return {renderApp, Landing};
 }
 
-describe('the landing in the GitHub Pages demo', () => {
-    it('sends its main buttons to the installation steps, with a relative link, instead of starting the app', async () => {
+describe('the landing in the demo', () => {
+    it('invites to walk around the demo and to install the real app, instead of starting it', async () => {
         const {renderApp, Landing} = await load();
         const {container} = renderApp(<Landing />, {languages: [], onboarded: false});
-        const buttons = container.querySelectorAll<HTMLAnchorElement>('#landing-start, .lp-cta .btn-primary');
-        expect(buttons).toHaveLength(2);
-        buttons.forEach((button) => {
-            expect(button.getAttribute('href')).toBe('#install');
-            expect(button.textContent).toContain('Cómo instalarla');
+        const explore = container.querySelectorAll<HTMLAnchorElement>('#landing-start, .lp-cta .btn-primary');
+        expect(explore).toHaveLength(2);
+        explore.forEach((button) => {
+            expect(button.getAttribute('href')).toBe('/today');
+            expect(button.textContent).toContain('Probar la demo');
         });
+        expect(container.querySelectorAll('.hero-actions a[href="#install"]')).toHaveLength(2);
         expect(container.querySelector('#install')).not.toBeNull();
     });
 
@@ -36,5 +37,17 @@ describe('the landing in the GitHub Pages demo', () => {
         const {assetUrl} = await import('../lib/showcase');
         expect(assetUrl('/pics/landing-en-fruit.webp')).toBe('/pics/landing-en-fruit.webp'); // BASE_URL is "/" under test
         vi.stubEnv('VITE_SHOWCASE', '');
+    });
+});
+
+describe('messages in the demo', () => {
+    it('do not repeat as an error what the demo has just said', async () => {
+        vi.stubEnv('VITE_SHOWCASE', 'true');
+        vi.resetModules();
+        const {isBlockedText, setBlockedText} = await import('../lib/showcase');
+        expect(isBlockedText('No se pudo borrar: anything')).toBe(false); // nothing set yet
+        setBlockedText('Esto es una demo');
+        expect(isBlockedText('No se pudo borrar: Esto es una demo')).toBe(true);
+        expect(isBlockedText('Sin conexión')).toBe(false);
     });
 });

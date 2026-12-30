@@ -8,6 +8,7 @@ import {api} from '../lib/api';
 import {setAutoSpeak, useAutoSpeak} from '../lib/speech';
 import {copyText} from './Landing';
 import {ACCENTS, FONTS, currentAccent, currentFont, setAccent, setFont, subscribeAppearance, type Accent, type Font} from '../lib/theme';
+import {HOME} from '../lib/showcase';
 import {restartTour} from '../lib/tour';
 import {ISSUES, RELEASES, REPO, SPONSORS} from '../lib/links';
 import type {About as AboutInfo, Backup, Profile} from '../lib/types';
@@ -85,7 +86,7 @@ export function Appearance() {
             </div>
             <p className="muted small" style={{marginTop: '.5rem'}}>{hasVoices ? t('settings.speak.text') : t('settings.speak.none')}</p>
             <p style={{marginTop: '1rem'}}>
-                <button id="restart-tour" type="button" className="btn" onClick={() => { restartTour(); navigate('/', {viewTransition: true}); }}><Icon name="sparkle" /> <span>{t('settings.tour')}</span></button>
+                <button id="restart-tour" type="button" className="btn" onClick={() => { restartTour(); navigate(HOME, {viewTransition: true}); }}><Icon name="sparkle" /> <span>{t('settings.tour')}</span></button>
             </p>
         </section>
     );

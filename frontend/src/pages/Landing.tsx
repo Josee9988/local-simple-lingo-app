@@ -10,7 +10,7 @@ import {burstFrom} from '../lib/fx';
 import {formatNext} from '../lib/format';
 import demo from './landing-demo.json';
 import {ISSUES, PAYPAL, RELEASES, REPO, SPONSORS} from '../lib/links';
-import {SHOWCASE, assetUrl} from '../lib/showcase';
+import {HOME, SHOWCASE, assetUrl} from '../lib/showcase';
 
 const download = (file: string) => `${RELEASES}/download/${file}`;
 /** The installers of every release (see .github/workflows/release.yml), by system. */
@@ -155,8 +155,11 @@ export function Landing() {
     const language: Demo = base === 'en' ? 'es' : 'en'; // English is the most common language to learn; an English speaker is shown Spanish
     const fresh = !onboarded || languages.length === 0;
     const go = (id?: string) => SHOWCASE ? (
-        // the demo cannot start anything: its main button leads to the steps to install the real app
-        <a className="btn btn-primary btn-xl" id={id} data-magnetic href="#install"><Icon name="download" /> <span>{t('showcase.install')}</span></a>
+        // in the demo there is nothing to start: walk around with an invented learner, or get the real thing
+        <>
+            <Link className="btn btn-primary btn-xl" id={id} data-magnetic to={HOME} viewTransition><Icon name="play" /> <span>{t('showcase.explore')}</span></Link>
+            <a className="btn btn-xl" href="#install"><Icon name="download" /> <span>{t('showcase.install')}</span></a>
+        </>
     ) : (
         <Link className="btn btn-primary btn-xl" id={id} data-magnetic to={fresh ? '/welcome' : '/'} viewTransition>
             <Icon name="play" /> <span>{fresh ? t('landing.start') : t('landing.continue')}</span>
@@ -174,7 +177,7 @@ export function Landing() {
                     <p className="lp-sub muted rise" style={rise(2)}>{t('landing.sub')}</p>
                     <div className="hero-actions lp-actions rise" style={rise(3)}>
                         {go('landing-start')}
-                        <a className="btn btn-xl" href="#how"><span>{t('landing.how')}</span></a>
+                        {!SHOWCASE && <a className="btn btn-xl" href="#how"><span>{t('landing.how')}</span></a>}
                     </div>
                 </div>
                 <div className="lp-play rise" style={rise(2)}>

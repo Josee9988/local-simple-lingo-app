@@ -9,6 +9,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) 
 
 ## [**Unreleased**]
 
+### Added
+
+* The web demo is now the whole application with made-up data, not only the landing page, at **[simplelingo.jgracia.es](https://simplelingo.jgracia.es)**. Whatever would save, delete or download something says that it is a demo.
+
 ---
 
 ## [**1.0.0**] - 2026-12-30

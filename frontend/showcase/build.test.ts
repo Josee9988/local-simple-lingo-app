@@ -4,12 +4,15 @@ import {tmpdir} from 'node:os';
 import {join, resolve} from 'node:path';
 import {afterAll, beforeAll, describe, expect, it} from 'vitest';
 
+/** The addresses of the sections, as App.tsx has them in the demo (this file runs without the flag that turns the demo on). */
+const SECTIONS = {'/today': 1, '/session': 1, '/entries': 1, '/stats': 1, '/import': 1, '/settings': 1, '/welcome': 1};
+
 const root = resolve(process.cwd());
 const out = mkdtempSync(join(tmpdir(), 'showcase-'));
 const env = {...process.env, SHOWCASE_OUT: out, SHOWCASE_BASE: '/demo/', SHOWCASE_URL: 'https://example.test/demo/'};
 const read = (file: string) => readFileSync(join(out, file), 'utf8');
 
-describe('the GitHub Pages demo (make docs)', () => {
+describe('the demo on the web (make docs)', () => {
     beforeAll(() => {
         execFileSync(process.execPath, [join(root, 'node_modules/vite/bin/vite.js'), 'build', '-c', 'vite.showcase.config.ts'], {cwd: root, env, stdio: 'pipe'});
         execFileSync(process.execPath, [join(root, 'showcase/assets.mjs')], {cwd: root, env, stdio: 'pipe'});
@@ -43,12 +46,22 @@ describe('the GitHub Pages demo (make docs)', () => {
         expect(read('sitemap.xml')).toContain('<loc>https://example.test/demo/</loc>');
     });
 
-    it('is the limited version: no service worker, no sections, and the guard is inside', () => {
-        const script = readdirSync(join(out, 'assets')).find((f) => f.endsWith('.js'))!;
-        const code = readFileSync(join(out, 'assets', script), 'utf8');
-        expect(readdirSync(join(out, 'assets')).filter((f) => f.endsWith('.js'))).toHaveLength(1); // no chunk per language
-        expect(code).toContain('showcase:blocked');
-        expect(code).not.toContain('serviceWorker.register');
-        expect(code).not.toContain('Practicar lo que fallo'); // texts of the app's sections come from files, never bundled
+    it('gives every section its own file, and says which domain it is published at', () => {
+        for (const path of Object.keys(SECTIONS)) expect(read(`${path.slice(1)}.html`)).toBe(read('index.html'));
+        expect(read('CNAME')).toBe('example.test\n');
+    });
+
+    it('is light at the front door: the sections and the invented learner are loaded apart, and there is no service worker', () => {
+        const scripts = readdirSync(join(out, 'assets')).filter((f) => f.endsWith('.js'));
+        const code = Object.fromEntries(scripts.map((f) => [f, readFileSync(join(out, 'assets', f), 'utf8')]));
+        const main = code[scripts.find((f) => f.startsWith('index-'))!];
+        const sections = code[scripts.find((f) => f.startsWith('sections-'))!];
+        expect(scripts).toHaveLength(2); // no chunk per language
+        expect(main).toContain('showcase:blocked');
+        expect(main).not.toContain('la mariposa');
+        expect(sections).toContain('la mariposa');
+        expect(sections.length).toBeLessThan(400_000);
+        expect(Object.values(code).join('')).not.toContain('serviceWorker.register');
+        expect(main).not.toContain('Practicar lo que fallo'); // the texts come from files, never bundled
     });
 });

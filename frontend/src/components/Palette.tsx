@@ -5,7 +5,7 @@ import {useColumns} from '../context/Columns';
 import {useInstall} from '../context/Install';
 import {api, queryString} from '../lib/api';
 import {fold} from '../lib/format';
-import {notifyBlocked, SHOWCASE} from '../lib/showcase';
+import {HOME, notifyBlocked, SHOWCASE} from '../lib/showcase';
 import {toggleTheme} from '../lib/theme';
 import type {Entry} from '../lib/types';
 import {Icon} from './Icon';
@@ -93,7 +93,7 @@ export function Palette() {
     const commands: Row[] = ([
         ['start', 'play', 'g r', go('/session')],
         ['failed', 'target', null, go('/session?mode=failed')],
-        ['home', 'home', 'g h', go('/')],
+        ['home', 'home', 'g h', go(HOME)],
         ['entries', 'list', 'g e', go('/entries')],
         ['stats', 'chart', 'g s', go('/stats')],
         ['import', 'upload', 'g i', go('/import')],

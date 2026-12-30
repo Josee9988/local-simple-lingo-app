@@ -1,60 +1,58 @@
-import {act} from '@testing-library/react';
+import {act, fireEvent} from '@testing-library/react';
 import {useLocation} from 'react-router-dom';
-import {afterEach, beforeAll, describe, expect, it, vi} from 'vitest';
+import {afterEach, describe, expect, it, vi} from 'vitest';
 import {renderApp} from '../test-utils';
 import {notifyBlocked} from '../lib/showcase';
-import {ShowcaseBanner, ShowcaseBlocked, ShowcaseGate} from './ShowcaseGate';
+import {ShowcaseBanner, ShowcaseGate} from './ShowcaseGate';
 
-beforeAll(() => {
-    // jsdom does not draw dialogs
-    HTMLDialogElement.prototype.showModal ??= function showModal(this: HTMLDialogElement) { this.setAttribute('open', ''); };
-    HTMLDialogElement.prototype.close ??= function close(this: HTMLDialogElement) { this.removeAttribute('open'); this.dispatchEvent(new Event('close')); };
-});
-afterEach(() => vi.unstubAllEnvs());
+afterEach(() => vi.useRealTimers());
 
 function Where() {
     const {pathname, hash} = useLocation();
     return <output id="where">{pathname}{hash}</output>;
 }
+const toasts = () => document.querySelectorAll<HTMLElement>('.toast');
 
-describe('the demo asks you to install the app', () => {
-    it('says this is a demo when something only the installed app can do is asked, and accepting leads to the installation steps', async () => {
-        const {container} = renderApp(<><ShowcaseGate /><Where /></>, {route: '/landing'});
-        expect(container.querySelector('dialog')).toBeNull();
-        act(() => { notifyBlocked(); });
-        const dialog = container.ownerDocument.querySelector('dialog')!;
-        expect(dialog.textContent).toContain('Esto es una demo');
-        expect(dialog.textContent).toContain('instálala en tu equipo');
-        expect([...dialog.querySelectorAll('button')].map((b) => b.textContent)).toEqual(['Cancelar', 'Ver cómo instalarla']);
-        dialog.returnValue = 'ok'; // what pressing the second button does
-        await act(async () => { dialog.dispatchEvent(new Event('close')); });
+describe('the demo says so when something needs the real app', () => {
+    it('shows a short message at the bottom, without taking the visitor anywhere', () => {
+        const {container} = renderApp(<><ShowcaseGate /><Where /></>, {route: '/entries'});
+        expect(toasts()).toHaveLength(0);
+        act(() => notifyBlocked());
+        expect(toasts()).toHaveLength(1);
+        expect(toasts()[0].textContent).toContain('no se puede hacer en la demo');
+        expect(document.querySelector('dialog')).toBeNull();
+        expect(container.querySelector('#where')!.textContent).toBe('/entries');
+    });
+
+    it('has a button that leads to the installation steps', () => {
+        const {container} = renderApp(<><ShowcaseGate /><Where /></>, {route: '/entries'});
+        act(() => notifyBlocked());
+        const button = toasts()[0].querySelector('button')!;
+        expect(button.textContent).toBe('Cómo instalarla');
+        fireEvent.click(button);
         expect(container.querySelector('#where')!.textContent).toBe('/#install');
     });
 
-    it('stays where it is when you decline', async () => {
-        const {container} = renderApp(<><ShowcaseGate /><Where /></>, {route: '/landing'});
-        act(() => { notifyBlocked(); });
-        const dialog = container.ownerDocument.querySelector('dialog')!;
-        dialog.returnValue = 'cancel';
-        await act(async () => { dialog.dispatchEvent(new Event('close')); });
-        expect(container.querySelector('#where')!.textContent).toBe('/landing');
-    });
-
-    it('shows one pop-up however many times it is asked', () => {
-        const {container} = renderApp(<ShowcaseGate />);
+    it('is said once while it is on screen, and again afterwards', () => {
+        vi.useFakeTimers();
+        renderApp(<ShowcaseGate />);
         act(() => { notifyBlocked(); notifyBlocked(); notifyBlocked(); });
-        expect(container.ownerDocument.querySelectorAll('dialog')).toHaveLength(1);
+        expect(toasts()).toHaveLength(1);
+        act(() => { vi.advanceTimersByTime(7000); });
+        expect(toasts()).toHaveLength(0);
+        act(() => notifyBlocked());
+        expect(toasts()).toHaveLength(1);
     });
+});
 
-    it('sends a section that only exists in the installed app back to the landing, with the explanation', () => {
-        const {container} = renderApp(<><ShowcaseGate /><ShowcaseBlocked /><Where /></>, {route: '/entries'});
-        expect(container.querySelector('#where')!.textContent).toBe('/');
-        expect(container.ownerDocument.querySelector('dialog')!.textContent).toContain('Esto es una demo');
-    });
-
-    it('has a banner with a relative link to the installation steps', () => {
+describe('the strip at the top of the demo', () => {
+    it('says it is the demo version, and links to the project and to how to install it', () => {
         const {container} = renderApp(<ShowcaseBanner />);
-        expect(container.querySelector('.showcase-banner')!.textContent).toContain('Esta aplicación es una demo');
-        expect(container.querySelector('a')!.getAttribute('href')).toBe('/#install');
+        const banner = container.querySelector('.showcase-banner')!;
+        expect(banner.querySelector('strong')!.textContent).toBe('Versión demo');
+        const [repo, install] = banner.querySelectorAll('a');
+        expect(repo.getAttribute('href')).toBe('https://github.com/josee9988/local-simple-lingo-app');
+        expect(repo.getAttribute('rel')).toBe('noopener noreferrer');
+        expect(install.getAttribute('href')).toBe('/#install');
     });
 });

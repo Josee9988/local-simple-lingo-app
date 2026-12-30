@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://josee9988.github.io/local-simple-lingo-app/sitemap.xml
+Sitemap: https://simplelingo.jgracia.es/sitemap.xml

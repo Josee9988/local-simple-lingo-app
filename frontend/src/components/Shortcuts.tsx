@@ -2,9 +2,10 @@ import {useEffect, useRef, useState, type ReactNode} from 'react';
 import {useNavigate} from 'react-router-dom';
 import {useApp} from '../context/AppContext';
 import {dialogOpen, isTyping} from '../lib/text';
+import {HOME} from '../lib/showcase';
 import {openPalette} from './Palette';
 
-const GO: Record<string, string> = {h: '/', r: '/session', e: '/entries', s: '/stats', i: '/import'};
+const GO: Record<string, string> = {h: HOME, r: '/session', e: '/entries', s: '/stats', i: '/import'};
 
 export const SHOW_SHORTCUTS = 'show-shortcuts';
 

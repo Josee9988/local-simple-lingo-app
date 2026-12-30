@@ -18,7 +18,7 @@
   <img alt="PWA instalable" src="https://img.shields.io/badge/PWA-instalable-5a0fc8">
   <img alt="WCAG 2.1 AA" src="https://img.shields.io/badge/WCAG-2.1%20AA-005a9c">
   <img alt="Lighthouse 100" src="https://img.shields.io/badge/Lighthouse-100%C2%B7100%C2%B7100%C2%B7100-brightgreen">
-  <img alt="Tests" src="https://img.shields.io/badge/tests-965-brightgreen">
+  <img alt="Tests" src="https://img.shields.io/badge/tests-1004-brightgreen">
   <a href="LICENSE"><img alt="Licencia MIT" src="https://img.shields.io/badge/licencia-MIT-blue"></a>
   <a href="https://github.com/Josee9988/local-simple-lingo-app/issues"><img alt="Incidencias abiertas" src="https://img.shields.io/github/issues/Josee9988/local-simple-lingo-app?color=0088ff&logo=github&label=incidencias"></a>
   <a href="https://github.com/Josee9988/local-simple-lingo-app/pulls"><img alt="Pull requests abiertos" src="https://img.shields.io/github/issues-pr/Josee9988/local-simple-lingo-app?color=0088ff&logo=github&label=pull%20requests"></a>
@@ -103,22 +103,21 @@ Abre <http://localhost:65517> en Chrome, Edge o Brave y pulsa **Instalar la app*
 
 ## Demo en GitHub Pages (`make docs`)
 
-Una **versión muy limitada, solo la landing**, para publicar sin servidor ni base de datos.
+**<https://simplelingo.jgracia.es>**: la landing y **la aplicación entera para pasear por ella**, sin instalar nada y sin servidor.
 
 ```bash
 make docs        # genera la demo en docs/
 git add docs && git commit -m "Actualiza la demo" && git push
 ```
 
-En GitHub: *Settings → Pages → Deploy from a branch → `master` / `/docs`* → <https://josee9988.github.io/local-simple-lingo-app/>
-(otra ruta: `SHOWCASE_BASE=/mi-ruta/ SHOWCASE_URL=https://… make docs`). La documentación que había en `docs/` está ahora en [`documentation/`](documentation).
+- **Las mismas pantallas que la app** (mismo código, con `VITE_SHOWCASE=true`): Hoy, Repasar, Entradas, Estadísticas, Importar y Ajustes, con la visita guiada. *Hoy* vive en `/today`, porque la portada es siempre la landing.
+- **Con una persona inventada**: 76 entradas y unos cinco meses de repasos, traducidos al idioma de quien la visita. Un servidor de mentira dentro de la página ([`showcase/server.ts`](frontend/showcase/server.ts)) contesta a la API: repasar, buscar, filtrar y ver estadísticas funciona; al recargar, todo vuelve a empezar.
+- **Lo que guardaría, borraría o descargaría algo** no se hace: un mensaje breve abajo lo dice y lleva a *Cómo instalarla*. Arriba del todo, la franja **Versión demo** enlaza con este repositorio.
+- **Nada sale de la página** y no registra service worker. Cada sección tiene su propio archivo (`stats.html`…), así que se puede abrir, recargar y compartir su dirección.
+- Incluye `CNAME`, `404.html`, `robots.txt`, `sitemap.xml`, `canonical`, Open Graph y datos estructurados. Textos en 6 idiomas (el del navegador, o `?lang=fr`).
 
-- **Misma landing que la app** (mismo código, con `VITE_SHOWCASE=true`): tarjeta de prueba, funciones, mascotas y huevos de Pascua.
-- Franja *«Esta aplicación es una demo. Para instalarla, ve aquí»* (enlace relativo `#install`) y botón principal hacia **Instalar en 3 pasos**.
-- **Ninguna otra sección existe**: ir a Hoy, Repasar, Entradas… vuelve a la landing con un aviso que lleva a las instrucciones.
-- **Sin backend**: la demo contesta ella misma a la API con *503* (y abre el aviso si intentas modificar algo); no registra service worker, así que arranca sin errores.
-- Incluye `404.html`, `robots.txt`, `sitemap.xml`, `canonical`, Open Graph y datos estructurados. Textos en 6 idiomas (el del navegador, o `?lang=fr`).
-- **Lighthouse** (móvil): demo **98 · 100 · 100 · 100**; landing de la app **94 · 100 · 100 · 100** (rendimiento · accesibilidad · buenas prácticas · SEO).
+**Publicarla:** en GitHub, *Settings → Pages → Deploy from a branch → `master` / `/docs`*, y en el DNS del dominio un registro `CNAME` de `simplelingo` a `josee9988.github.io`.
+Para otra dirección: `SHOWCASE_BASE=/mi-ruta/ SHOWCASE_URL=https://… make docs`. La documentación del proyecto está en [`documentation/`](documentation).
 
 ---
 
@@ -504,7 +503,7 @@ Errores como `application/problem+json` en tu idioma; las respuestas del repaso 
 
 ## Pruebas
 
-**965 pruebas** (651 de Java, con las de navegador, y 314 de la SPA con Vitest) y **96 % de líneas** (88 % de ramas) en el servidor.
+**1004 pruebas** (651 de Java, con las de navegador, y 353 de la SPA y su demo con Vitest) y **96 % de líneas** (88 % de ramas) en el servidor.
 En paralelo: `./mvnw verify -Dtest.forks=3` (cada proceso con su base de datos y sus carpetas).
 La compilación falla por debajo del 95 % de instrucciones / 85 % de ramas, y del 98 % de líneas en las clases de dominio.
 

@@ -325,6 +325,10 @@ input.invalid { border-color: var(--bad); box-shadow: 0 0 0 4px var(--bad-soft);
 .toast.out { animation: toast-out .25s ease-in both; }
 .toast .icon { color: var(--good); }
 .toast.error .icon { color: var(--bad); }
+.toast.info .icon { color: var(--accent); }
+.toast.info { flex-wrap: wrap; }
+.toast.info > span { flex: 1 1 13rem; }
+.toast-action { flex: none; margin-left: auto; }
 @keyframes toast-in { from { opacity: 0; transform: translateY(16px) scale(.95); } }
 @keyframes toast-out { to { opacity: 0; transform: translateY(8px) scale(.97); } }
 
@@ -1264,6 +1268,10 @@ html[data-vt="theme"]::view-transition-new(root) { z-index: 9999; }
 
 /* The demo published on GitHub Pages */
 .showcase-banner { margin: 0; padding: .55rem 1rem; text-align: center; font-size: .92rem; font-weight: 600; background: var(--accent-fill); color: var(--on-accent); }
+.showcase-banner { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .2rem .9rem; }
+.showcase-banner a, .showcase-banner strong { white-space: nowrap; }
+@media (max-width: 640px) { .showcase-banner .showcase-note + a + a { display: none; } } /* on a phone, what matters: that it is a demo, and where the real one is */
+.showcase-banner strong { padding: .1rem .6rem; border: 1px solid currentColor; border-radius: 999px; }
 .showcase-banner a { color: var(--on-accent); text-decoration: underline; text-underline-offset: 3px; }
 .showcase-banner a:focus-visible { outline-color: var(--on-accent); }
 

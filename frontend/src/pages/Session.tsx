@@ -13,6 +13,7 @@ import {Sprout} from '../fun/Sprout';
 import {Pet, type PetReaction} from '../fun/Pet';
 import {dueLabel, formatNext} from '../lib/format';
 import {SessionEngine, threeLevels, type Kind} from '../lib/session-engine';
+import {HOME} from '../lib/showcase';
 import {dialogOpen} from '../lib/text';
 import type {Result, SessionMode, Stats, StudyCard} from '../lib/types';
 import {Lightbox} from './entries/Dialogs';
@@ -164,7 +165,7 @@ export function Session() {
             const key = event.key;
             if (key === 'Escape') { // Esc always leaves the review: every answer is already saved
                 event.preventDefault();
-                navigate('/', {viewTransition: true});
+                navigate(HOME, {viewTransition: true});
                 return;
             }
             const target = event.target as HTMLElement | null;
@@ -315,7 +316,7 @@ export function Session() {
             </section>
 
             <div className="session-top" id="top" hidden={!onCard}>
-                <Link className="icon-btn" to="/" viewTransition aria-label={t('session.exit')} title={t('session.exit')}><Icon name="x" /></Link>
+                <Link className="icon-btn" to={HOME} viewTransition aria-label={t('session.exit')} title={t('session.exit')}><Icon name="x" /></Link>
                 <div id="segments" className="segments" role="progressbar" aria-label={t('session.progress')} aria-valuemin={0} hidden={snap.quizDone}
                      aria-valuemax={snap.segments.length} aria-valuenow={snap.segments.filter((s) => s === 'good' || s === 'bad').length}>
                     {snap.segments.map((status, i) => <i key={i} className={status === 'pending' ? '' : status} />)}
@@ -414,7 +415,7 @@ export function Session() {
                         <Icon name="play" /> <span>{t('session.keepGoing')}</span> <kbd>Enter</kbd>
                     </button>
                     <Link className="btn btn-xl" id="more-packs-done" to="/settings#starter" viewTransition><Icon name="sparkle" /> <span>{t('session.morePacks')}</span></Link>
-                    <Link className="btn btn-ghost btn-xl" to="/" viewTransition><span>{t('session.finish')}</span> <kbd>Esc</kbd></Link>
+                    <Link className="btn btn-ghost btn-xl" to={HOME} viewTransition><span>{t('session.finish')}</span> <kbd>Esc</kbd></Link>
                 </div>
                 <p className="muted small">{t('session.allSaved')}</p>
             </section>

@@ -5,13 +5,13 @@ import {defineConfig} from 'vite';
 const here = fileURLToPath(new URL('.', import.meta.url));
 
 /**
- * The GitHub Pages version: only the landing page, built from the same sources with `VITE_SHOWCASE` on. It goes to ../docs (the folder GitHub
- * Pages publishes) and is served from a sub-folder (`/local-simple-lingo-app/`), so every address is relative to `base`.
+ * The demo on the web: the landing and the real pages with an invented learner, built from the same sources with `VITE_SHOWCASE` on. It goes
+ * to ../docs (the folder GitHub Pages publishes) and is served from the root of its own domain; every address is relative to `base`.
  * `SHOWCASE_BASE` and `SHOWCASE_OUT` change where it is published and where it is written (the tests build into a temporary folder).
  */
 export default defineConfig({
     root: fileURLToPath(new URL('./showcase/', import.meta.url)),
-    base: process.env.SHOWCASE_BASE ?? '/local-simple-lingo-app/',
+    base: process.env.SHOWCASE_BASE ?? '/',
     plugins: [react()],
     define: {'import.meta.env.VITE_SHOWCASE': JSON.stringify('true')},
     build: {

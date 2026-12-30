@@ -76,6 +76,6 @@ install-desktop:    ## Daily desktop notification at login (systemd user timer)
 uninstall-desktop:
 	./scripts/install-desktop.sh --uninstall
 
-docs:          ## Build the limited demo (landing only) for GitHub Pages into docs/
+docs:          ## Build the demo (the whole app with made-up data) for GitHub Pages into docs/
 	npm --prefix frontend ci
 	npm --prefix frontend run build:showcase
