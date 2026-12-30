@@ -1,0 +1,383 @@
+{
+  "id": "it-b1-reggenze",
+  "language": "it",
+  "level": "B1",
+  "title": {
+    "es": "Italiano B1: Verbos con preposición y construcciones útiles",
+    "en": "Italian B1: Verbs with prepositions and useful constructions"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Penso di andare in Italia.",
+      "back": {
+        "es": "Pienso ir a Italia.",
+        "en": "I'm thinking of going to Italy."
+      }
+    },
+    {
+      "front": "Ho deciso di restare.",
+      "back": {
+        "es": "He decidido quedarme.",
+        "en": "I have decided to stay."
+      }
+    },
+    {
+      "front": "Spero di vederti presto.",
+      "back": {
+        "es": "Espero verte pronto.",
+        "en": "I hope to see you soon."
+      }
+    },
+    {
+      "front": "Ho dimenticato di chiamarti.",
+      "back": {
+        "es": "Olvidé llamarte.",
+        "en": "I forgot to call you."
+      }
+    },
+    {
+      "front": "Cerco di capire.",
+      "back": {
+        "es": "Intento entender.",
+        "en": "I'm trying to understand."
+      }
+    },
+    {
+      "front": "Provo a cucinare un piatto nuovo.",
+      "back": {
+        "es": "Intento cocinar un plato nuevo.",
+        "en": "I'm trying to cook a new dish."
+      }
+    },
+    {
+      "front": "Ho iniziato a studiare russo.",
+      "back": {
+        "es": "He empezado a estudiar ruso.",
+        "en": "I have started studying Russian."
+      }
+    },
+    {
+      "front": "Continuo a lavorare fino a tardi.",
+      "back": {
+        "es": "Sigo trabajando hasta tarde.",
+        "en": "I keep working until late."
+      }
+    },
+    {
+      "front": "Ho smesso di fumare.",
+      "back": {
+        "es": "He dejado de fumar.",
+        "en": "I have given up smoking."
+      }
+    },
+    {
+      "front": "Mi sono abituato a svegliarmi presto.",
+      "back": {
+        "es": "Me he acostumbrado a madrugar.",
+        "en": "I have got used to waking up early."
+      }
+    },
+    {
+      "front": "Imparo a suonare la chitarra.",
+      "back": {
+        "es": "Aprendo a tocar la guitarra.",
+        "en": "I am learning to play the guitar."
+      }
+    },
+    {
+      "front": "Mi aiuti a portare la spesa?",
+      "back": {
+        "es": "¿Me ayudas a llevar la compra?",
+        "en": "Will you help me carry the shopping?"
+      }
+    },
+    {
+      "front": "Riesco a capire quasi tutto.",
+      "back": {
+        "es": "Consigo entender casi todo.",
+        "en": "I manage to understand almost everything."
+      }
+    },
+    {
+      "front": "Non vedo l'ora di partire.",
+      "back": {
+        "es": "Tengo ganas de salir.",
+        "en": "I can't wait to leave."
+      }
+    },
+    {
+      "front": "Ho voglia di mangiare qualcosa di dolce.",
+      "back": {
+        "es": "Tengo ganas de comer algo dulce.",
+        "en": "I feel like eating something sweet."
+      }
+    },
+    {
+      "front": "Ho bisogno di riposare.",
+      "back": {
+        "es": "Necesito descansar.",
+        "en": "I need to rest."
+      }
+    },
+    {
+      "front": "Ho paura di sbagliare.",
+      "back": {
+        "es": "Tengo miedo de equivocarme.",
+        "en": "I'm afraid of making a mistake."
+      }
+    },
+    {
+      "front": "Ho intenzione di cambiare lavoro.",
+      "back": {
+        "es": "Tengo intención de cambiar de trabajo.",
+        "en": "I intend to change jobs."
+      }
+    },
+    {
+      "front": "Sono pronto a ricominciare.",
+      "back": {
+        "es": "Estoy listo para empezar de nuevo.",
+        "en": "I am ready to start again."
+      }
+    },
+    {
+      "front": "Sono capace di farlo da solo.",
+      "back": {
+        "es": "Soy capaz de hacerlo yo solo.",
+        "en": "I am able to do it by myself."
+      }
+    },
+    {
+      "front": "Dipende da te.",
+      "back": {
+        "es": "Depende de ti.",
+        "en": "It depends on you."
+      }
+    },
+    {
+      "front": "Mi occupo di marketing.",
+      "back": {
+        "es": "Me ocupo de marketing.",
+        "en": "I work in marketing."
+      }
+    },
+    {
+      "front": "Si tratta di un malinteso.",
+      "back": {
+        "es": "Se trata de un malentendido.",
+        "en": "It is a misunderstanding."
+      }
+    },
+    {
+      "front": "Parliamo di film e di libri.",
+      "back": {
+        "es": "Hablamos de películas y libros.",
+        "en": "We talk about films and books."
+      }
+    },
+    {
+      "front": "Penso spesso a mia nonna.",
+      "back": {
+        "es": "Pienso a menudo en mi abuela.",
+        "en": "I often think about my grandmother."
+      }
+    },
+    {
+      "front": "Credo in te.",
+      "back": {
+        "es": "Creo en ti.",
+        "en": "I believe in you."
+      }
+    },
+    {
+      "front": "Mi interesso di storia.",
+      "back": {
+        "es": "Me interesa la historia.",
+        "en": "I'm interested in history."
+      }
+    },
+    {
+      "front": "Sono interessato all'arte moderna.",
+      "back": {
+        "es": "Estoy interesado en el arte moderno.",
+        "en": "I'm interested in modern art."
+      }
+    },
+    {
+      "front": "Sono appassionato di cucina.",
+      "back": {
+        "es": "Soy un apasionado de la cocina.",
+        "en": "I'm passionate about cooking."
+      }
+    },
+    {
+      "front": "Sono bravo in matematica.",
+      "back": {
+        "es": "Soy bueno en matemáticas.",
+        "en": "I'm good at maths."
+      }
+    },
+    {
+      "front": "Sono geloso di lui.",
+      "back": {
+        "es": "Tengo celos de él.",
+        "en": "I'm jealous of him."
+      }
+    },
+    {
+      "front": "Sono contento del risultato.",
+      "back": {
+        "es": "Estoy contento con el resultado.",
+        "en": "I'm happy with the result."
+      }
+    },
+    {
+      "front": "Sono stufo di aspettare.",
+      "back": {
+        "es": "Estoy harto de esperar.",
+        "en": "I'm fed up with waiting."
+      }
+    },
+    {
+      "front": "Sono in ritardo per la lezione.",
+      "back": {
+        "es": "Llego tarde a la clase.",
+        "en": "I'm late for the lesson."
+      }
+    },
+    {
+      "front": "Sono in grado di rispondere.",
+      "back": {
+        "es": "Estoy en condiciones de responder.",
+        "en": "I'm able to answer."
+      }
+    },
+    {
+      "front": "Pensare di sì / pensare di no.",
+      "back": {
+        "es": "Pensar que sí / pensar que no.",
+        "en": "To think so / to think not."
+      }
+    },
+    {
+      "front": "Credo di sì.",
+      "back": {
+        "es": "Creo que sí.",
+        "en": "I think so."
+      }
+    },
+    {
+      "front": "Spero di no.",
+      "back": {
+        "es": "Espero que no.",
+        "en": "I hope not."
+      }
+    },
+    {
+      "front": "Dipende da come va.",
+      "back": {
+        "es": "Depende de cómo vaya.",
+        "en": "It depends on how it goes."
+      }
+    },
+    {
+      "front": "Si dice che sia un bravo cuoco.",
+      "back": {
+        "es": "Se dice que es un buen cocinero.",
+        "en": "They say he is a good cook."
+      }
+    },
+    {
+      "front": "Si mangia bene in questa trattoria.",
+      "back": {
+        "es": "Se come bien en esta trattoria.",
+        "en": "The food is good in this trattoria."
+      }
+    },
+    {
+      "front": "Si parla italiano qui.",
+      "back": {
+        "es": "Aquí se habla italiano.",
+        "en": "Italian is spoken here."
+      }
+    },
+    {
+      "front": "Qui non si può fumare.",
+      "back": {
+        "es": "Aquí no se puede fumar.",
+        "en": "You can't smoke here."
+      }
+    },
+    {
+      "front": "Si sta bene qui.",
+      "back": {
+        "es": "Se está bien aquí.",
+        "en": "It's nice here."
+      }
+    },
+    {
+      "front": "Vale la pena di visitarlo.",
+      "back": {
+        "es": "Vale la pena visitarlo.",
+        "en": "It is worth visiting."
+      }
+    },
+    {
+      "front": "Conviene partire presto.",
+      "back": {
+        "es": "Conviene salir pronto.",
+        "en": "It is best to leave early."
+      }
+    },
+    {
+      "front": "Basta chiedere.",
+      "back": {
+        "es": "Basta con preguntar.",
+        "en": "You only have to ask."
+      }
+    },
+    {
+      "front": "Bisogna prenotare con anticipo.",
+      "back": {
+        "es": "Hay que reservar con antelación.",
+        "en": "You have to book in advance."
+      }
+    },
+    {
+      "front": "Mi serve una penna.",
+      "back": {
+        "es": "Necesito un bolígrafo.",
+        "en": "I need a pen."
+      }
+    },
+    {
+      "front": "Mi manca la mia famiglia.",
+      "back": {
+        "es": "Echo de menos a mi familia.",
+        "en": "I miss my family."
+      }
+    },
+    {
+      "front": "Mi mancano due euro.",
+      "back": {
+        "es": "Me faltan dos euros.",
+        "en": "I'm two euros short."
+      }
+    },
+    {
+      "front": "Mi è venuta un'idea.",
+      "back": {
+        "es": "Se me ha ocurrido una idea.",
+        "en": "I've had an idea."
+      }
+    },
+    {
+      "front": "Mi è capitato di incontrarlo.",
+      "back": {
+        "es": "Me ocurrió encontrármelo.",
+        "en": "I happened to meet him."
+      }
+    }
+  ]
+}

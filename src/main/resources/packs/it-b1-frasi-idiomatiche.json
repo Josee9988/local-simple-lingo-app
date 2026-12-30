@@ -1,0 +1,376 @@
+{
+  "id": "it-b1-frasi-idiomatiche",
+  "language": "it",
+  "level": "B1",
+  "title": {
+    "es": "Italiano B1: Frases hechas del día a día",
+    "en": "Italian B1: Everyday set phrases"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Che cosa c'è di nuovo?",
+      "back": {
+        "es": "¿Qué hay de nuevo?",
+        "en": "What's new?"
+      }
+    },
+    {
+      "front": "Tutto a posto?",
+      "back": {
+        "es": "¿Todo en orden?",
+        "en": "Everything OK?"
+      }
+    },
+    {
+      "front": "Non c'è problema.",
+      "back": {
+        "es": "No hay problema.",
+        "en": "No problem."
+      }
+    },
+    {
+      "front": "Fa lo stesso.",
+      "back": {
+        "es": "Da igual.",
+        "en": "It makes no difference."
+      }
+    },
+    {
+      "front": "Per me va bene.",
+      "back": {
+        "es": "Por mí, bien.",
+        "en": "That's fine with me."
+      }
+    },
+    {
+      "front": "Che ne dici?",
+      "back": {
+        "es": "¿Qué te parece?",
+        "en": "What do you say?"
+      }
+    },
+    {
+      "front": "Mi sembra una buona idea.",
+      "back": {
+        "es": "Me parece una buena idea.",
+        "en": "It seems like a good idea to me."
+      }
+    },
+    {
+      "front": "Dipende dai punti di vista.",
+      "back": {
+        "es": "Depende del punto de vista.",
+        "en": "It depends on the point of view."
+      }
+    },
+    {
+      "front": "A dire la verità, non lo so.",
+      "back": {
+        "es": "A decir verdad, no lo sé.",
+        "en": "To tell the truth, I don't know."
+      }
+    },
+    {
+      "front": "In ogni caso, ci proverò.",
+      "back": {
+        "es": "En cualquier caso, lo intentaré.",
+        "en": "In any case, I'll try."
+      }
+    },
+    {
+      "front": "Comunque sia, grazie.",
+      "back": {
+        "es": "Sea como sea, gracias.",
+        "en": "Be that as it may, thank you."
+      }
+    },
+    {
+      "front": "Per fortuna è andato tutto bene.",
+      "back": {
+        "es": "Por suerte todo salió bien.",
+        "en": "Luckily everything went well."
+      }
+    },
+    {
+      "front": "Purtroppo non posso venire.",
+      "back": {
+        "es": "Por desgracia no puedo ir.",
+        "en": "Unfortunately I can't come."
+      }
+    },
+    {
+      "front": "Meglio tardi che mai.",
+      "back": {
+        "es": "Más vale tarde que nunca.",
+        "en": "Better late than never."
+      }
+    },
+    {
+      "front": "Non ti preoccupare.",
+      "back": {
+        "es": "No te preocupes.",
+        "en": "Don't worry."
+      }
+    },
+    {
+      "front": "Calmati, non è successo niente.",
+      "back": {
+        "es": "Tranquilízate, no ha pasado nada.",
+        "en": "Calm down, nothing happened."
+      }
+    },
+    {
+      "front": "Sono al settimo cielo.",
+      "back": {
+        "es": "Estoy en el séptimo cielo.",
+        "en": "I am over the moon."
+      }
+    },
+    {
+      "front": "Sono a pezzi.",
+      "back": {
+        "es": "Estoy hecho polvo.",
+        "en": "I am shattered."
+      }
+    },
+    {
+      "front": "Sono al verde.",
+      "back": {
+        "es": "Estoy sin blanca.",
+        "en": "I am broke."
+      }
+    },
+    {
+      "front": "Ho una fame da lupo.",
+      "back": {
+        "es": "Tengo un hambre de lobo.",
+        "en": "I am ravenous."
+      }
+    },
+    {
+      "front": "Muoio di sonno.",
+      "back": {
+        "es": "Me muero de sueño.",
+        "en": "I am dying of sleepiness."
+      }
+    },
+    {
+      "front": "Fa un freddo cane.",
+      "back": {
+        "es": "Hace un frío que pela.",
+        "en": "It is freezing cold."
+      }
+    },
+    {
+      "front": "Piove a dirotto.",
+      "back": {
+        "es": "Llueve a cántaros.",
+        "en": "It is pouring with rain."
+      }
+    },
+    {
+      "front": "Costa un occhio della testa.",
+      "back": {
+        "es": "Cuesta un ojo de la cara.",
+        "en": "It costs an arm and a leg."
+      }
+    },
+    {
+      "front": "È un affare!",
+      "back": {
+        "es": "¡Es una ganga!",
+        "en": "It's a bargain!"
+      }
+    },
+    {
+      "front": "Ho fatto un affare.",
+      "back": {
+        "es": "He hecho un buen negocio.",
+        "en": "I got a good deal."
+      }
+    },
+    {
+      "front": "Mi sono alzato con il piede sbagliato.",
+      "back": {
+        "es": "Me he levantado con el pie izquierdo.",
+        "en": "I got up on the wrong side of the bed."
+      }
+    },
+    {
+      "front": "Ho la testa tra le nuvole.",
+      "back": {
+        "es": "Estoy en las nubes.",
+        "en": "I have my head in the clouds."
+      }
+    },
+    {
+      "front": "Non vedo l'ora che arrivi il weekend.",
+      "back": {
+        "es": "Tengo ganas de que llegue el fin de semana.",
+        "en": "I can't wait for the weekend."
+      }
+    },
+    {
+      "front": "Ho le mani in pasta.",
+      "back": {
+        "es": "Estoy metido en el asunto.",
+        "en": "I have a hand in it."
+      }
+    },
+    {
+      "front": "Mi ha dato buca.",
+      "back": {
+        "es": "Me dejó plantado.",
+        "en": "He stood me up."
+      }
+    },
+    {
+      "front": "Ho fatto una figuraccia.",
+      "back": {
+        "es": "Quedé fatal.",
+        "en": "I made a fool of myself."
+      }
+    },
+    {
+      "front": "Prendere due piccioni con una fava.",
+      "back": {
+        "es": "Matar dos pájaros de un tiro.",
+        "en": "To kill two birds with one stone."
+      }
+    },
+    {
+      "front": "Fare di necessità virtù.",
+      "back": {
+        "es": "Hacer de la necesidad virtud.",
+        "en": "To make a virtue of necessity."
+      }
+    },
+    {
+      "front": "Avere un asso nella manica.",
+      "back": {
+        "es": "Tener un as en la manga.",
+        "en": "To have an ace up one's sleeve."
+      }
+    },
+    {
+      "front": "Essere in gamba.",
+      "back": {
+        "es": "Ser muy válido / espabilado.",
+        "en": "To be a sharp, capable person."
+      }
+    },
+    {
+      "front": "Dare una mano a qualcuno.",
+      "back": {
+        "es": "Echar una mano a alguien.",
+        "en": "To give someone a hand."
+      }
+    },
+    {
+      "front": "Tenere a mente.",
+      "back": {
+        "es": "Tener presente.",
+        "en": "To keep in mind."
+      }
+    },
+    {
+      "front": "Perdere la pazienza.",
+      "back": {
+        "es": "Perder la paciencia.",
+        "en": "To lose patience."
+      }
+    },
+    {
+      "front": "Prendere una decisione.",
+      "back": {
+        "es": "Tomar una decisión.",
+        "en": "To make a decision."
+      }
+    },
+    {
+      "front": "Fare una pausa.",
+      "back": {
+        "es": "Hacer una pausa.",
+        "en": "To take a break."
+      }
+    },
+    {
+      "front": "Fare un giro in centro.",
+      "back": {
+        "es": "Dar una vuelta por el centro.",
+        "en": "To take a stroll around the centre."
+      }
+    },
+    {
+      "front": "Fare due chiacchiere.",
+      "back": {
+        "es": "Charlar un rato.",
+        "en": "To have a little chat."
+      }
+    },
+    {
+      "front": "Fare la fila.",
+      "back": {
+        "es": "Hacer cola.",
+        "en": "To queue."
+      }
+    },
+    {
+      "front": "Fare i compiti.",
+      "back": {
+        "es": "Hacer los deberes.",
+        "en": "To do homework."
+      }
+    },
+    {
+      "front": "Fare la spesa.",
+      "back": {
+        "es": "Hacer la compra.",
+        "en": "To do the shopping."
+      }
+    },
+    {
+      "front": "Avere voglia di qualcosa.",
+      "back": {
+        "es": "Tener ganas de algo.",
+        "en": "To feel like something."
+      }
+    },
+    {
+      "front": "Avere fretta.",
+      "back": {
+        "es": "Tener prisa.",
+        "en": "To be in a hurry."
+      }
+    },
+    {
+      "front": "Avere ragione / avere torto.",
+      "back": {
+        "es": "Tener razón / no tener razón.",
+        "en": "To be right / to be wrong."
+      }
+    },
+    {
+      "front": "Avere paura di qualcosa.",
+      "back": {
+        "es": "Tener miedo de algo.",
+        "en": "To be afraid of something."
+      }
+    },
+    {
+      "front": "Essere d'accordo con qualcuno.",
+      "back": {
+        "es": "Estar de acuerdo con alguien.",
+        "en": "To agree with someone."
+      }
+    },
+    {
+      "front": "Mettersi d'accordo.",
+      "back": {
+        "es": "Ponerse de acuerdo.",
+        "en": "To come to an agreement."
+      }
+    }
+  ]
+}

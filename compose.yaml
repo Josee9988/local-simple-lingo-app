@@ -1,0 +1,63 @@
+# Production-like stack: `make up` (or `docker compose up -d --build`).
+# Both services restart with Docker (enabled at boot), so the app is there whenever the machine is on.
+# `scripts/autostart.sh --check` verifies the whole chain; `--install` adds a systemd unit as a safety net.
+name: simplelingo
+
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: simplelingo
+      POSTGRES_USER: simplelingo
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-simplelingo}
+      TZ: ${TZ:-Europe/Madrid}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U simplelingo -d simplelingo"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  app:
+    build:
+      context: .
+      args:
+        BUILD_COMMIT: ${BUILD_COMMIT:-unknown} # shown in Settings > About; `make up` passes it
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/simplelingo
+      SPRING_DATASOURCE_USERNAME: simplelingo
+      SPRING_DATASOURCE_PASSWORD: ${DB_PASSWORD:-simplelingo}
+      SERVER_ADDRESS: 0.0.0.0
+      # Translation suggestions: free dictionaries (FreeDict) are downloaded once per pair of languages and kept here.
+      # Set SIMPLELINGO_DICTIONARY_DOWNLOAD=false to never download anything.
+      SIMPLELINGO_DICTIONARY_DIR: /data/dictionaries
+      SIMPLELINGO_DICTIONARY_DOWNLOAD: ${SIMPLELINGO_DICTIONARY_DOWNLOAD:-true}
+      # A copy of everything is made about once a day and the last 14 are kept here (Settings > Backups shows and restores them).
+      SIMPLELINGO_BACKUP_DIR: /data/backups
+      # Names it answers to besides localhost: only needed if you put it behind a domain of your own.
+      SIMPLELINGO_ALLOWED_HOSTS: ${SIMPLELINGO_ALLOWED_HOSTS:-}
+      # "Today" (new-card quota, session boundaries) follows your timezone.
+      TZ: ${TZ:-Europe/Madrid}
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8080/actuator/health"]
+      interval: 15s
+      timeout: 5s
+      start_period: 40s
+      retries: 5
+    volumes:
+      - dictionaries:/data/dictionaries
+      - backups:/data/backups
+    ports:
+      # Always at http://localhost:65517 (change it with SIMPLELINGO_PORT). Local only: nothing outside this machine can reach it.
+      - "127.0.0.1:${SIMPLELINGO_PORT:-65517}:8080"
+
+volumes:
+  pgdata:
+  dictionaries:
+  backups:

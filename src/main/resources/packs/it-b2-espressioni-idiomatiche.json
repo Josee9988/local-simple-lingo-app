@@ -1,0 +1,376 @@
+{
+  "id": "it-b2-espressioni-idiomatiche",
+  "language": "it",
+  "level": "B2",
+  "title": {
+    "es": "Italiano B2: Expresiones idiomáticas y colocaciones",
+    "en": "Italian B2: Idiomatic expressions and collocations"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Essere al corrente di qualcosa.",
+      "back": {
+        "es": "Estar al corriente de algo.",
+        "en": "To be aware of something."
+      }
+    },
+    {
+      "front": "Mettere al corrente qualcuno.",
+      "back": {
+        "es": "Poner al corriente a alguien.",
+        "en": "To fill someone in."
+      }
+    },
+    {
+      "front": "Tenere d'occhio la situazione.",
+      "back": {
+        "es": "Vigilar la situación.",
+        "en": "To keep an eye on the situation."
+      }
+    },
+    {
+      "front": "Dare nell'occhio.",
+      "back": {
+        "es": "Llamar la atención.",
+        "en": "To stand out."
+      }
+    },
+    {
+      "front": "Mettere le cose in chiaro.",
+      "back": {
+        "es": "Dejar las cosas claras.",
+        "en": "To set things straight."
+      }
+    },
+    {
+      "front": "Andare a gonfie vele.",
+      "back": {
+        "es": "Ir viento en popa.",
+        "en": "To go swimmingly."
+      }
+    },
+    {
+      "front": "Essere sulla stessa barca.",
+      "back": {
+        "es": "Estar en el mismo barco.",
+        "en": "To be in the same boat."
+      }
+    },
+    {
+      "front": "Avere il coltello dalla parte del manico.",
+      "back": {
+        "es": "Tener la sartén por el mango.",
+        "en": "To have the upper hand."
+      }
+    },
+    {
+      "front": "Rompere il ghiaccio.",
+      "back": {
+        "es": "Romper el hielo.",
+        "en": "To break the ice."
+      }
+    },
+    {
+      "front": "Parlare del più e del meno.",
+      "back": {
+        "es": "Hablar de cosas sin importancia.",
+        "en": "To chat about this and that."
+      }
+    },
+    {
+      "front": "Menare il can per l'aia.",
+      "back": {
+        "es": "Andarse por las ramas.",
+        "en": "To beat around the bush."
+      }
+    },
+    {
+      "front": "Andare dritto al punto.",
+      "back": {
+        "es": "Ir directo al grano.",
+        "en": "To get straight to the point."
+      }
+    },
+    {
+      "front": "Tagliare la testa al toro.",
+      "back": {
+        "es": "Zanjar el asunto.",
+        "en": "To settle the matter once and for all."
+      }
+    },
+    {
+      "front": "Non avere peli sulla lingua.",
+      "back": {
+        "es": "No tener pelos en la lengua.",
+        "en": "To speak one's mind."
+      }
+    },
+    {
+      "front": "Mordersi la lingua.",
+      "back": {
+        "es": "Morderse la lengua.",
+        "en": "To bite one's tongue."
+      }
+    },
+    {
+      "front": "Rimanere a bocca aperta.",
+      "back": {
+        "es": "Quedarse boquiabierto.",
+        "en": "To be left open-mouthed."
+      }
+    },
+    {
+      "front": "Cadere dalle nuvole.",
+      "back": {
+        "es": "Caerse del guindo.",
+        "en": "To fall from the clouds (to be taken aback)."
+      }
+    },
+    {
+      "front": "Toccare ferro.",
+      "back": {
+        "es": "Tocar madera.",
+        "en": "To touch wood."
+      }
+    },
+    {
+      "front": "Essere con le spalle al muro.",
+      "back": {
+        "es": "Estar entre la espada y la pared.",
+        "en": "To have one's back to the wall."
+      }
+    },
+    {
+      "front": "Fare buon viso a cattivo gioco.",
+      "back": {
+        "es": "Poner al mal tiempo buena cara.",
+        "en": "To put a brave face on it."
+      }
+    },
+    {
+      "front": "Avere la coscienza pulita.",
+      "back": {
+        "es": "Tener la conciencia tranquila.",
+        "en": "To have a clear conscience."
+      }
+    },
+    {
+      "front": "Rimboccarsi le maniche.",
+      "back": {
+        "es": "Arremangarse.",
+        "en": "To roll up one's sleeves."
+      }
+    },
+    {
+      "front": "Mettersi in gioco.",
+      "back": {
+        "es": "Ponerse a prueba / implicarse.",
+        "en": "To put oneself on the line."
+      }
+    },
+    {
+      "front": "Tirare avanti.",
+      "back": {
+        "es": "Ir tirando.",
+        "en": "To get by."
+      }
+    },
+    {
+      "front": "Cavarsela.",
+      "back": {
+        "es": "Arreglárselas.",
+        "en": "To get by / to cope."
+      }
+    },
+    {
+      "front": "Farcela.",
+      "back": {
+        "es": "Lograrlo.",
+        "en": "To make it."
+      }
+    },
+    {
+      "front": "Lasciar perdere.",
+      "back": {
+        "es": "Dejarlo estar.",
+        "en": "To let it go."
+      }
+    },
+    {
+      "front": "Darsi per vinto.",
+      "back": {
+        "es": "Darse por vencido.",
+        "en": "To give up."
+      }
+    },
+    {
+      "front": "Non darsi pace.",
+      "back": {
+        "es": "No encontrar consuelo.",
+        "en": "To be unable to rest easy."
+      }
+    },
+    {
+      "front": "Prendere sul serio.",
+      "back": {
+        "es": "Tomar en serio.",
+        "en": "To take seriously."
+      }
+    },
+    {
+      "front": "Prendere alla leggera.",
+      "back": {
+        "es": "Tomar a la ligera.",
+        "en": "To take lightly."
+      }
+    },
+    {
+      "front": "Prendersela con qualcuno.",
+      "back": {
+        "es": "Tomarla con alguien.",
+        "en": "To take it out on someone."
+      }
+    },
+    {
+      "front": "Prendersela comoda.",
+      "back": {
+        "es": "Tomárselo con calma.",
+        "en": "To take it easy."
+      }
+    },
+    {
+      "front": "Farsi in quattro per qualcuno.",
+      "back": {
+        "es": "Desvivirse por alguien.",
+        "en": "To bend over backwards for someone."
+      }
+    },
+    {
+      "front": "Fare finta di niente.",
+      "back": {
+        "es": "Hacer como si nada.",
+        "en": "To pretend nothing is wrong."
+      }
+    },
+    {
+      "front": "Fare la voce grossa.",
+      "back": {
+        "es": "Alzar la voz / imponerse.",
+        "en": "To throw one's weight around."
+      }
+    },
+    {
+      "front": "Fare orecchie da mercante.",
+      "back": {
+        "es": "Hacerse el sordo.",
+        "en": "To turn a deaf ear."
+      }
+    },
+    {
+      "front": "Fare un passo indietro.",
+      "back": {
+        "es": "Dar un paso atrás.",
+        "en": "To take a step back."
+      }
+    },
+    {
+      "front": "Fare conto su qualcuno.",
+      "back": {
+        "es": "Contar con alguien.",
+        "en": "To count on someone."
+      }
+    },
+    {
+      "front": "Fare il possibile.",
+      "back": {
+        "es": "Hacer todo lo posible.",
+        "en": "To do one's best."
+      }
+    },
+    {
+      "front": "Fare del proprio meglio.",
+      "back": {
+        "es": "Hacer lo mejor posible.",
+        "en": "To do one's best."
+      }
+    },
+    {
+      "front": "Fare caso a qualcosa.",
+      "back": {
+        "es": "Prestar atención a algo.",
+        "en": "To pay attention to something."
+      }
+    },
+    {
+      "front": "Fare la differenza.",
+      "back": {
+        "es": "Marcar la diferencia.",
+        "en": "To make a difference."
+      }
+    },
+    {
+      "front": "Fare i conti con la realtà.",
+      "back": {
+        "es": "Enfrentarse a la realidad.",
+        "en": "To come to terms with reality."
+      }
+    },
+    {
+      "front": "Avere a che fare con qualcuno.",
+      "back": {
+        "es": "Tener que ver / tratar con alguien.",
+        "en": "To have dealings with someone."
+      }
+    },
+    {
+      "front": "Non c'entra niente.",
+      "back": {
+        "es": "No tiene nada que ver.",
+        "en": "It has nothing to do with it."
+      }
+    },
+    {
+      "front": "Che c'entra?",
+      "back": {
+        "es": "¿Qué tiene que ver?",
+        "en": "What has that got to do with it?"
+      }
+    },
+    {
+      "front": "È questione di tempo.",
+      "back": {
+        "es": "Es cuestión de tiempo.",
+        "en": "It is a matter of time."
+      }
+    },
+    {
+      "front": "Ne vale la pena.",
+      "back": {
+        "es": "Merece la pena.",
+        "en": "It is worth it."
+      }
+    },
+    {
+      "front": "Ci mancava solo questa!",
+      "back": {
+        "es": "¡Solo faltaba esto!",
+        "en": "That's all we needed!"
+      }
+    },
+    {
+      "front": "Meno male!",
+      "back": {
+        "es": "¡Menos mal!",
+        "en": "Thank goodness!"
+      }
+    },
+    {
+      "front": "Pazienza!",
+      "back": {
+        "es": "¡Paciencia! / ¡Qué se le va a hacer!",
+        "en": "Never mind!"
+      }
+    }
+  ]
+}

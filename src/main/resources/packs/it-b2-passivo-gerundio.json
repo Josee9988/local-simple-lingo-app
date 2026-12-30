@@ -1,0 +1,390 @@
+{
+  "id": "it-b2-passivo-gerundio",
+  "language": "it",
+  "level": "B2",
+  "title": {
+    "es": "Italiano B2: Pasiva, gerundio, participio e infinitivo",
+    "en": "Italian B2: Passive, gerund, participle and infinitive"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Il libro è stato scritto da un autore sconosciuto.",
+      "back": {
+        "es": "El libro fue escrito por un autor desconocido.",
+        "en": "The book was written by an unknown author."
+      }
+    },
+    {
+      "front": "La casa viene venduta domani.",
+      "back": {
+        "es": "La casa se vende mañana.",
+        "en": "The house is being sold tomorrow."
+      }
+    },
+    {
+      "front": "Il ponte fu costruito nel Duecento.",
+      "back": {
+        "es": "El puente fue construido en el siglo XIII.",
+        "en": "The bridge was built in the thirteenth century."
+      }
+    },
+    {
+      "front": "Queste regole vanno rispettate.",
+      "back": {
+        "es": "Estas normas deben respetarse.",
+        "en": "These rules must be respected."
+      }
+    },
+    {
+      "front": "Il modulo va compilato in stampatello.",
+      "back": {
+        "es": "El formulario debe rellenarse en mayúsculas.",
+        "en": "The form must be filled in in capital letters."
+      }
+    },
+    {
+      "front": "La riunione è stata rimandata a lunedì.",
+      "back": {
+        "es": "La reunión se ha aplazado al lunes.",
+        "en": "The meeting has been postponed to Monday."
+      }
+    },
+    {
+      "front": "Sono stato invitato a una conferenza.",
+      "back": {
+        "es": "Me han invitado a una conferencia.",
+        "en": "I have been invited to a conference."
+      }
+    },
+    {
+      "front": "Si vendono biglietti qui.",
+      "back": {
+        "es": "Aquí se venden entradas.",
+        "en": "Tickets are sold here."
+      }
+    },
+    {
+      "front": "Si è parlato molto di questo problema.",
+      "back": {
+        "es": "Se ha hablado mucho de este problema.",
+        "en": "There has been a lot of talk about this problem."
+      }
+    },
+    {
+      "front": "Qui si lavora dalle nove alle sei.",
+      "back": {
+        "es": "Aquí se trabaja de nueve a seis.",
+        "en": "People work here from nine to six."
+      }
+    },
+    {
+      "front": "Si è sempre stanchi dopo un viaggio.",
+      "back": {
+        "es": "Uno siempre está cansado después de un viaje.",
+        "en": "One is always tired after a journey."
+      }
+    },
+    {
+      "front": "Ci si vede domani.",
+      "back": {
+        "es": "Nos vemos mañana.",
+        "en": "See you tomorrow."
+      }
+    },
+    {
+      "front": "Leggendo si impara molto.",
+      "back": {
+        "es": "Leyendo se aprende mucho.",
+        "en": "You learn a lot by reading."
+      }
+    },
+    {
+      "front": "Sbagliando s'impara.",
+      "back": {
+        "es": "Equivocándose se aprende.",
+        "en": "You learn by making mistakes."
+      }
+    },
+    {
+      "front": "Ho incontrato Paolo tornando a casa.",
+      "back": {
+        "es": "Me encontré con Paolo volviendo a casa.",
+        "en": "I met Paolo on my way home."
+      }
+    },
+    {
+      "front": "Pur lavorando molto, guadagna poco.",
+      "back": {
+        "es": "Aunque trabaja mucho, gana poco.",
+        "en": "Although he works a lot, he earns little."
+      }
+    },
+    {
+      "front": "Avendo finito il lavoro, sono uscito.",
+      "back": {
+        "es": "Habiendo terminado el trabajo, salí.",
+        "en": "Having finished work, I went out."
+      }
+    },
+    {
+      "front": "Essendo stanco, sono andato a letto.",
+      "back": {
+        "es": "Estando cansado, me fui a la cama.",
+        "en": "Being tired, I went to bed."
+      }
+    },
+    {
+      "front": "Non avendo il biglietto, non è potuto entrare.",
+      "back": {
+        "es": "No teniendo la entrada, no pudo entrar.",
+        "en": "Not having the ticket, he couldn't get in."
+      }
+    },
+    {
+      "front": "Stando così le cose, non ci resta che aspettare.",
+      "back": {
+        "es": "Siendo así las cosas, solo nos queda esperar.",
+        "en": "Things being as they are, all we can do is wait."
+      }
+    },
+    {
+      "front": "Finito il lavoro, è tornato a casa.",
+      "back": {
+        "es": "Terminado el trabajo, volvió a casa.",
+        "en": "Once the work was finished, he went home."
+      }
+    },
+    {
+      "front": "Arrivati a Roma, abbiamo preso un taxi.",
+      "back": {
+        "es": "Una vez en Roma, cogimos un taxi.",
+        "en": "Once we arrived in Rome, we took a taxi."
+      }
+    },
+    {
+      "front": "Dette queste cose, se ne andò.",
+      "back": {
+        "es": "Dicho esto, se fue.",
+        "en": "Having said these things, he left."
+      }
+    },
+    {
+      "front": "Una volta tornato, ti chiamo.",
+      "back": {
+        "es": "Una vez que vuelva, te llamo.",
+        "en": "Once I'm back, I'll call you."
+      }
+    },
+    {
+      "front": "Una persona stanca sbaglia più facilmente.",
+      "back": {
+        "es": "Una persona cansada se equivoca con más facilidad.",
+        "en": "A tired person makes mistakes more easily."
+      }
+    },
+    {
+      "front": "Una porta chiusa a chiave.",
+      "back": {
+        "es": "Una puerta cerrada con llave.",
+        "en": "A locked door."
+      }
+    },
+    {
+      "front": "Una lettera scritta a mano.",
+      "back": {
+        "es": "Una carta escrita a mano.",
+        "en": "A handwritten letter."
+      }
+    },
+    {
+      "front": "Una persona dormiente.",
+      "back": {
+        "es": "Una persona durmiente.",
+        "en": "A sleeping person."
+      }
+    },
+    {
+      "front": "L'acqua bollente è pericolosa.",
+      "back": {
+        "es": "El agua hirviendo es peligrosa.",
+        "en": "Boiling water is dangerous."
+      }
+    },
+    {
+      "front": "Ho visto un uomo che correva.",
+      "back": {
+        "es": "Vi a un hombre que corría.",
+        "en": "I saw a man running."
+      }
+    },
+    {
+      "front": "Ho sentito suonare il campanello.",
+      "back": {
+        "es": "He oído sonar el timbre.",
+        "en": "I heard the doorbell ring."
+      }
+    },
+    {
+      "front": "Lo vedo spesso parlare con il vicino.",
+      "back": {
+        "es": "Lo veo a menudo hablando con el vecino.",
+        "en": "I often see him talking to the neighbour."
+      }
+    },
+    {
+      "front": "Mi fa ridere.",
+      "back": {
+        "es": "Me hace reír.",
+        "en": "He makes me laugh."
+      }
+    },
+    {
+      "front": "Mi ha fatto aspettare un'ora.",
+      "back": {
+        "es": "Me hizo esperar una hora.",
+        "en": "He made me wait an hour."
+      }
+    },
+    {
+      "front": "Lasciami finire!",
+      "back": {
+        "es": "¡Déjame terminar!",
+        "en": "Let me finish!"
+      }
+    },
+    {
+      "front": "Fammi sapere quando arrivi.",
+      "back": {
+        "es": "Avísame cuando llegues.",
+        "en": "Let me know when you arrive."
+      }
+    },
+    {
+      "front": "Mi sono fatto tagliare i capelli.",
+      "back": {
+        "es": "Me he cortado el pelo (en la peluquería).",
+        "en": "I had my hair cut."
+      }
+    },
+    {
+      "front": "Ho fatto riparare la bici.",
+      "back": {
+        "es": "He mandado arreglar la bici.",
+        "en": "I had the bike repaired."
+      }
+    },
+    {
+      "front": "Farò venire un tecnico.",
+      "back": {
+        "es": "Haré venir a un técnico.",
+        "en": "I'll have a technician come."
+      }
+    },
+    {
+      "front": "Non mi lascio convincere facilmente.",
+      "back": {
+        "es": "No me dejo convencer fácilmente.",
+        "en": "I don't let myself be convinced easily."
+      }
+    },
+    {
+      "front": "Sta per piovere.",
+      "back": {
+        "es": "Está a punto de llover.",
+        "en": "It is about to rain."
+      }
+    },
+    {
+      "front": "Stavo per telefonarti.",
+      "back": {
+        "es": "Estaba a punto de llamarte.",
+        "en": "I was about to call you."
+      }
+    },
+    {
+      "front": "Stava cominciando a nevicare.",
+      "back": {
+        "es": "Estaba empezando a nevar.",
+        "en": "It was starting to snow."
+      }
+    },
+    {
+      "front": "Sto imparando a guidare.",
+      "back": {
+        "es": "Estoy aprendiendo a conducir.",
+        "en": "I am learning to drive."
+      }
+    },
+    {
+      "front": "Andare in bicicletta fa bene.",
+      "back": {
+        "es": "Ir en bicicleta es bueno para la salud.",
+        "en": "Cycling is good for you."
+      }
+    },
+    {
+      "front": "Mangiare sano è importante.",
+      "back": {
+        "es": "Comer sano es importante.",
+        "en": "Eating healthily is important."
+      }
+    },
+    {
+      "front": "È difficile da spiegare.",
+      "back": {
+        "es": "Es difícil de explicar.",
+        "en": "It is hard to explain."
+      }
+    },
+    {
+      "front": "Una casa da vendere.",
+      "back": {
+        "es": "Una casa en venta.",
+        "en": "A house for sale."
+      }
+    },
+    {
+      "front": "Non c'è niente da fare.",
+      "back": {
+        "es": "No hay nada que hacer.",
+        "en": "There is nothing to be done."
+      }
+    },
+    {
+      "front": "Ho molto da fare.",
+      "back": {
+        "es": "Tengo mucho que hacer.",
+        "en": "I have a lot to do."
+      }
+    },
+    {
+      "front": "Dopo aver letto il contratto, l'ha firmato.",
+      "back": {
+        "es": "Tras leer el contrato, lo firmó.",
+        "en": "After reading the contract, he signed it."
+      }
+    },
+    {
+      "front": "Senza dire una parola, se ne andò.",
+      "back": {
+        "es": "Sin decir palabra, se fue.",
+        "en": "Without saying a word, he left."
+      }
+    },
+    {
+      "front": "A giudicare dal cielo, pioverà.",
+      "back": {
+        "es": "A juzgar por el cielo, lloverá.",
+        "en": "Judging by the sky, it will rain."
+      }
+    },
+    {
+      "front": "A quanto pare, hanno rimandato il volo.",
+      "back": {
+        "es": "Al parecer, han aplazado el vuelo.",
+        "en": "Apparently they have postponed the flight."
+      }
+    }
+  ]
+}

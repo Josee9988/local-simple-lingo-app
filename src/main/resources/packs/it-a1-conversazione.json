@@ -1,0 +1,376 @@
+{
+  "id": "it-a1-conversazione",
+  "language": "it",
+  "level": "A1",
+  "title": {
+    "es": "Italiano A1: Conversación básica: frases útiles",
+    "en": "Italian A1: Basic conversation: useful sentences"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Mi chiamo Marco e sono spagnolo.",
+      "back": {
+        "es": "Me llamo Marco y soy español.",
+        "en": "My name is Marco and I am Spanish."
+      }
+    },
+    {
+      "front": "Come ti chiami?",
+      "back": {
+        "es": "¿Cómo te llamas?",
+        "en": "What is your name?"
+      }
+    },
+    {
+      "front": "Di dove sei?",
+      "back": {
+        "es": "¿De dónde eres?",
+        "en": "Where are you from?"
+      }
+    },
+    {
+      "front": "Sono di Madrid, ma vivo a Roma.",
+      "back": {
+        "es": "Soy de Madrid, pero vivo en Roma.",
+        "en": "I am from Madrid, but I live in Rome."
+      }
+    },
+    {
+      "front": "Quanti anni hai?",
+      "back": {
+        "es": "¿Cuántos años tienes?",
+        "en": "How old are you?"
+      }
+    },
+    {
+      "front": "Ho trent'anni.",
+      "back": {
+        "es": "Tengo treinta años.",
+        "en": "I am thirty years old."
+      }
+    },
+    {
+      "front": "Che lavoro fai?",
+      "back": {
+        "es": "¿A qué te dedicas?",
+        "en": "What do you do for a living?"
+      }
+    },
+    {
+      "front": "Faccio l'ingegnere.",
+      "back": {
+        "es": "Soy ingeniero.",
+        "en": "I am an engineer."
+      }
+    },
+    {
+      "front": "Parli inglese?",
+      "back": {
+        "es": "¿Hablas inglés?",
+        "en": "Do you speak English?"
+      }
+    },
+    {
+      "front": "Parlo un po' d'italiano.",
+      "back": {
+        "es": "Hablo un poco de italiano.",
+        "en": "I speak a little Italian."
+      }
+    },
+    {
+      "front": "Non capisco, puoi ripetere?",
+      "back": {
+        "es": "No entiendo, ¿puedes repetir?",
+        "en": "I don't understand, can you repeat?"
+      }
+    },
+    {
+      "front": "Parla più piano, per favore.",
+      "back": {
+        "es": "Habla más despacio, por favor.",
+        "en": "Speak more slowly, please."
+      }
+    },
+    {
+      "front": "Come si dice \"mesa\" in italiano?",
+      "back": {
+        "es": "¿Cómo se dice \"mesa\" en italiano?",
+        "en": "How do you say \"mesa\" in Italian?"
+      }
+    },
+    {
+      "front": "Che cosa significa questa parola?",
+      "back": {
+        "es": "¿Qué significa esta palabra?",
+        "en": "What does this word mean?"
+      }
+    },
+    {
+      "front": "Piacere di conoscerti!",
+      "back": {
+        "es": "¡Encantado de conocerte!",
+        "en": "Nice to meet you!"
+      }
+    },
+    {
+      "front": "Come stai oggi?",
+      "back": {
+        "es": "¿Cómo estás hoy?",
+        "en": "How are you today?"
+      }
+    },
+    {
+      "front": "Sto bene, grazie, e tu?",
+      "back": {
+        "es": "Estoy bien, gracias, ¿y tú?",
+        "en": "I am fine, thank you, and you?"
+      }
+    },
+    {
+      "front": "Non sto molto bene.",
+      "back": {
+        "es": "No me encuentro muy bien.",
+        "en": "I don't feel very well."
+      }
+    },
+    {
+      "front": "Che ore sono?",
+      "back": {
+        "es": "¿Qué hora es?",
+        "en": "What time is it?"
+      }
+    },
+    {
+      "front": "Sono le tre e mezza.",
+      "back": {
+        "es": "Son las tres y media.",
+        "en": "It is half past three."
+      }
+    },
+    {
+      "front": "A che ora sei libero?",
+      "back": {
+        "es": "¿A qué hora estás libre?",
+        "en": "What time are you free?"
+      }
+    },
+    {
+      "front": "Ci vediamo domani alle otto.",
+      "back": {
+        "es": "Nos vemos mañana a las ocho.",
+        "en": "See you tomorrow at eight."
+      }
+    },
+    {
+      "front": "Dove abiti?",
+      "back": {
+        "es": "¿Dónde vives?",
+        "en": "Where do you live?"
+      }
+    },
+    {
+      "front": "Abito in un piccolo appartamento.",
+      "back": {
+        "es": "Vivo en un piso pequeño.",
+        "en": "I live in a small flat."
+      }
+    },
+    {
+      "front": "Hai fratelli o sorelle?",
+      "back": {
+        "es": "¿Tienes hermanos o hermanas?",
+        "en": "Do you have brothers or sisters?"
+      }
+    },
+    {
+      "front": "Ho un fratello e due sorelle.",
+      "back": {
+        "es": "Tengo un hermano y dos hermanas.",
+        "en": "I have one brother and two sisters."
+      }
+    },
+    {
+      "front": "Mia madre è insegnante.",
+      "back": {
+        "es": "Mi madre es profesora.",
+        "en": "My mother is a teacher."
+      }
+    },
+    {
+      "front": "Mio padre lavora in banca.",
+      "back": {
+        "es": "Mi padre trabaja en un banco.",
+        "en": "My father works in a bank."
+      }
+    },
+    {
+      "front": "Questa è la mia amica Giulia.",
+      "back": {
+        "es": "Esta es mi amiga Giulia.",
+        "en": "This is my friend Giulia."
+      }
+    },
+    {
+      "front": "Lui è molto simpatico.",
+      "back": {
+        "es": "Él es muy simpático.",
+        "en": "He is very nice."
+      }
+    },
+    {
+      "front": "Lei è alta e ha i capelli neri.",
+      "back": {
+        "es": "Ella es alta y tiene el pelo negro.",
+        "en": "She is tall and has black hair."
+      }
+    },
+    {
+      "front": "Oggi fa molto caldo.",
+      "back": {
+        "es": "Hoy hace mucho calor.",
+        "en": "It is very hot today."
+      }
+    },
+    {
+      "front": "Domani piove, prendi l'ombrello.",
+      "back": {
+        "es": "Mañana llueve, coge el paraguas.",
+        "en": "It will rain tomorrow, take the umbrella."
+      }
+    },
+    {
+      "front": "Mi piace l'Italia.",
+      "back": {
+        "es": "Me gusta Italia.",
+        "en": "I like Italy."
+      }
+    },
+    {
+      "front": "Non mi piace il caffè amaro.",
+      "back": {
+        "es": "No me gusta el café amargo.",
+        "en": "I don't like bitter coffee."
+      }
+    },
+    {
+      "front": "Ti piace la musica italiana?",
+      "back": {
+        "es": "¿Te gusta la música italiana?",
+        "en": "Do you like Italian music?"
+      }
+    },
+    {
+      "front": "Sì, mi piace moltissimo.",
+      "back": {
+        "es": "Sí, me gusta muchísimo.",
+        "en": "Yes, I like it a lot."
+      }
+    },
+    {
+      "front": "Che cosa fai nel tempo libero?",
+      "back": {
+        "es": "¿Qué haces en tu tiempo libre?",
+        "en": "What do you do in your free time?"
+      }
+    },
+    {
+      "front": "Leggo libri e guardo film.",
+      "back": {
+        "es": "Leo libros y veo películas.",
+        "en": "I read books and watch films."
+      }
+    },
+    {
+      "front": "Oggi è lunedì, vado al lavoro.",
+      "back": {
+        "es": "Hoy es lunes, voy al trabajo.",
+        "en": "Today is Monday, I am going to work."
+      }
+    },
+    {
+      "front": "Il sabato dormo fino a tardi.",
+      "back": {
+        "es": "Los sábados duermo hasta tarde.",
+        "en": "On Saturdays I sleep late."
+      }
+    },
+    {
+      "front": "Scusi, dov'è la stazione?",
+      "back": {
+        "es": "Perdone, ¿dónde está la estación?",
+        "en": "Excuse me, where is the station?"
+      }
+    },
+    {
+      "front": "Grazie mille, è molto gentile.",
+      "back": {
+        "es": "Muchas gracias, es usted muy amable.",
+        "en": "Thanks a lot, you are very kind."
+      }
+    },
+    {
+      "front": "Prego, di niente.",
+      "back": {
+        "es": "De nada.",
+        "en": "You're welcome."
+      }
+    },
+    {
+      "front": "Mi dispiace, sono in ritardo.",
+      "back": {
+        "es": "Lo siento, llego tarde.",
+        "en": "I am sorry, I am late."
+      }
+    },
+    {
+      "front": "Non fa niente.",
+      "back": {
+        "es": "No pasa nada.",
+        "en": "It doesn't matter."
+      }
+    },
+    {
+      "front": "Aspetta un momento, per favore.",
+      "back": {
+        "es": "Espera un momento, por favor.",
+        "en": "Wait a moment, please."
+      }
+    },
+    {
+      "front": "Posso entrare?",
+      "back": {
+        "es": "¿Puedo entrar?",
+        "en": "May I come in?"
+      }
+    },
+    {
+      "front": "Certo, accomodati pure.",
+      "back": {
+        "es": "Claro, siéntate / pasa.",
+        "en": "Of course, make yourself at home."
+      }
+    },
+    {
+      "front": "Buon compleanno!",
+      "back": {
+        "es": "¡Feliz cumpleaños!",
+        "en": "Happy birthday!"
+      }
+    },
+    {
+      "front": "Buone vacanze!",
+      "back": {
+        "es": "¡Felices vacaciones!",
+        "en": "Have a good holiday!"
+      }
+    },
+    {
+      "front": "A presto e buona giornata!",
+      "back": {
+        "es": "¡Hasta pronto y que tengas un buen día!",
+        "en": "See you soon and have a nice day!"
+      }
+    }
+  ]
+}

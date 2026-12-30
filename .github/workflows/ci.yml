@@ -1,0 +1,94 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  java:
+    name: Java - unit, integration and browser tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 25
+          cache: maven
+      # The web app (React) is built and tested by Maven too, so Node is needed here
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      # Integration tests start PostgreSQL with Testcontainers and the browser tests drive the Chrome that
+      # ships with the runner. The build fails below 95% instruction / 85% branch coverage.
+      - run: ./mvnw -B verify
+      - name: Coverage summary
+        if: ${{ !cancelled() && hashFiles('target/site/jacoco/jacoco.csv') != '' }}
+        run: |
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import csv
+          rows = list(csv.DictReader(open('target/site/jacoco/jacoco.csv')))
+          miss = sum(int(r['INSTRUCTION_MISSED']) for r in rows)
+          cov = sum(int(r['INSTRUCTION_COVERED']) for r in rows)
+          bmiss = sum(int(r['BRANCH_MISSED']) for r in rows)
+          bcov = sum(int(r['BRANCH_COVERED']) for r in rows)
+          print('### Coverage')
+          print()
+          print('| Instructions | Branches |')
+          print('|---|---|')
+          print(f'| {100 * cov / (miss + cov):.1f}% | {100 * bcov / (bmiss + bcov):.1f}% |')
+          PY
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: reports
+          path: |
+            target/site/jacoco
+            target/surefire-reports
+
+  web:
+    name: Web app - type check, unit tests and build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm --prefix frontend ci
+      - run: npm --prefix frontend run typecheck
+      - run: npm --prefix frontend test
+      - run: npm --prefix frontend run build
+
+  installer:
+    name: Installer - install the .deb and use it (no Docker, no database of its own)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 25
+          cache: maven
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - uses: actions/setup-python@v7
+        with: {python-version: '3.12'}
+      - run: pip install pillow
+      # the install script, against fakes: every system, a corrupt download, an unsupported system
+      - run: ./scripts/test-install-script.sh
+      - run: ./scripts/package.sh
+      - run: sudo apt-get update && sudo apt-get install -y ./target/installer/simplelingo_*.deb
+      # the installed program: first start, use, second start, quit, restart, crash and restart (see the script)
+      - run: ./scripts/test-installer.sh /opt/simplelingo/bin/SimpleLingo

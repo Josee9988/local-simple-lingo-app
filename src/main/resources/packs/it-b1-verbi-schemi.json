@@ -1,0 +1,108 @@
+{
+  "id": "it-b1-verbi-schemi",
+  "language": "it",
+  "level": "B1",
+  "title": {
+    "es": "Italiano B1: Fichas de verbos: condicional, subjuntivo e imperativo",
+    "en": "Italian B1: Verb cards: conditional, subjunctive and imperative"
+  },
+  "about": "Original pictures drawn for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Scheda del verbo: essere (condizionale, congiuntivo, imperativo)",
+      "back": {
+        "es": "Ficha del verbo «essere» (ser / estar): condizionale presente, congiuntivo presente, imperativo, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"essere\" (to be): condizionale presente, congiuntivo presente, imperativo, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-b1-verbo-essere.png"
+    },
+    {
+      "front": "Scheda del verbo: avere (condizionale, congiuntivo, imperativo)",
+      "back": {
+        "es": "Ficha del verbo «avere» (tener / haber): condizionale presente, congiuntivo presente, imperativo, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"avere\" (to have): condizionale presente, congiuntivo presente, imperativo, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-b1-verbo-avere.png"
+    },
+    {
+      "front": "Scheda del verbo: andare (condizionale, congiuntivo, imperativo)",
+      "back": {
+        "es": "Ficha del verbo «andare» (ir): condizionale presente, congiuntivo presente, imperativo, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"andare\" (to go): condizionale presente, congiuntivo presente, imperativo, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-b1-verbo-andare.png"
+    },
+    {
+      "front": "Scheda del verbo: fare (condizionale, congiuntivo, imperativo)",
+      "back": {
+        "es": "Ficha del verbo «fare» (hacer): condizionale presente, congiuntivo presente, imperativo, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"fare\" (to do / to make): condizionale presente, congiuntivo presente, imperativo, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-b1-verbo-fare.png"
+    },
+    {
+      "front": "Scheda del verbo: venire (condizionale, congiuntivo, imperativo)",
+      "back": {
+        "es": "Ficha del verbo «venire» (venir): condizionale presente, congiuntivo presente, imperativo, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"venire\" (to come): condizionale presente, congiuntivo presente, imperativo, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-b1-verbo-venire.png"
+    },
+    {
+      "front": "Scheda del verbo: dire (condizionale, congiuntivo, imperativo)",
+      "back": {
+        "es": "Ficha del verbo «dire» (decir): condizionale presente, congiuntivo presente, imperativo, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"dire\" (to say): condizionale presente, congiuntivo presente, imperativo, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-b1-verbo-dire.png"
+    },
+    {
+      "front": "Scheda del verbo: stare (condizionale, congiuntivo, imperativo)",
+      "back": {
+        "es": "Ficha del verbo «stare» (estar / quedarse): condizionale presente, congiuntivo presente, imperativo, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"stare\" (to stay / to be): condizionale presente, congiuntivo presente, imperativo, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-b1-verbo-stare.png"
+    },
+    {
+      "front": "Scheda del verbo: uscire (condizionale, congiuntivo, imperativo)",
+      "back": {
+        "es": "Ficha del verbo «uscire» (salir): condizionale presente, congiuntivo presente, imperativo, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"uscire\" (to go out): condizionale presente, congiuntivo presente, imperativo, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-b1-verbo-uscire.png"
+    },
+    {
+      "front": "Scheda del verbo: dare (condizionale, congiuntivo, imperativo)",
+      "back": {
+        "es": "Ficha del verbo «dare» (dar): condizionale presente, congiuntivo presente, imperativo, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"dare\" (to give): condizionale presente, congiuntivo presente, imperativo, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-b1-verbo-dare.png"
+    },
+    {
+      "front": "Scheda del verbo: sapere (condizionale, congiuntivo, imperativo)",
+      "back": {
+        "es": "Ficha del verbo «sapere» (saber): condizionale presente, congiuntivo presente, imperativo, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"sapere\" (to know (a fact)): condizionale presente, congiuntivo presente, imperativo, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-b1-verbo-sapere.png"
+    },
+    {
+      "front": "Scheda del verbo: bere (condizionale, congiuntivo, imperativo)",
+      "back": {
+        "es": "Ficha del verbo «bere» (beber): condizionale presente, congiuntivo presente, imperativo, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"bere\" (to drink): condizionale presente, congiuntivo presente, imperativo, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-b1-verbo-bere.png"
+    },
+    {
+      "front": "Scheda del verbo: prendere (condizionale, congiuntivo, imperativo)",
+      "back": {
+        "es": "Ficha del verbo «prendere» (coger / tomar): condizionale presente, congiuntivo presente, imperativo, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"prendere\" (to take): condizionale presente, congiuntivo presente, imperativo, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-b1-verbo-prendere.png"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+target
+.git
+.idea
+*.iml
+.env
+documentation
+scripts
+frontend/node_modules
+frontend/dist
+docs
+dist
+packaging
+backups
+.github
+*.md

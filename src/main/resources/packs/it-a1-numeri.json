@@ -1,0 +1,306 @@
+{
+  "id": "it-a1-numeri",
+  "language": "it",
+  "level": "A1",
+  "title": {
+    "es": "Italiano A1: Números, días y meses",
+    "en": "Italian A1: Numbers, days and months"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "zero",
+      "back": {
+        "es": "cero",
+        "en": "zero"
+      }
+    },
+    {
+      "front": "uno",
+      "back": {
+        "es": "uno",
+        "en": "one"
+      }
+    },
+    {
+      "front": "due",
+      "back": {
+        "es": "dos",
+        "en": "two"
+      }
+    },
+    {
+      "front": "tre",
+      "back": {
+        "es": "tres",
+        "en": "three"
+      }
+    },
+    {
+      "front": "quattro",
+      "back": {
+        "es": "cuatro",
+        "en": "four"
+      }
+    },
+    {
+      "front": "cinque",
+      "back": {
+        "es": "cinco",
+        "en": "five"
+      }
+    },
+    {
+      "front": "sei",
+      "back": {
+        "es": "seis",
+        "en": "six"
+      }
+    },
+    {
+      "front": "sette",
+      "back": {
+        "es": "siete",
+        "en": "seven"
+      }
+    },
+    {
+      "front": "otto",
+      "back": {
+        "es": "ocho",
+        "en": "eight"
+      }
+    },
+    {
+      "front": "nove",
+      "back": {
+        "es": "nueve",
+        "en": "nine"
+      }
+    },
+    {
+      "front": "dieci",
+      "back": {
+        "es": "diez",
+        "en": "ten"
+      }
+    },
+    {
+      "front": "undici",
+      "back": {
+        "es": "once",
+        "en": "eleven"
+      }
+    },
+    {
+      "front": "dodici",
+      "back": {
+        "es": "doce",
+        "en": "twelve"
+      }
+    },
+    {
+      "front": "venti",
+      "back": {
+        "es": "veinte",
+        "en": "twenty"
+      }
+    },
+    {
+      "front": "trenta",
+      "back": {
+        "es": "treinta",
+        "en": "thirty"
+      }
+    },
+    {
+      "front": "quaranta",
+      "back": {
+        "es": "cuarenta",
+        "en": "forty"
+      }
+    },
+    {
+      "front": "cinquanta",
+      "back": {
+        "es": "cincuenta",
+        "en": "fifty"
+      }
+    },
+    {
+      "front": "cento",
+      "back": {
+        "es": "cien",
+        "en": "one hundred"
+      }
+    },
+    {
+      "front": "mille",
+      "back": {
+        "es": "mil",
+        "en": "one thousand"
+      }
+    },
+    {
+      "front": "lunedì",
+      "back": {
+        "es": "lunes",
+        "en": "Monday"
+      }
+    },
+    {
+      "front": "martedì",
+      "back": {
+        "es": "martes",
+        "en": "Tuesday"
+      }
+    },
+    {
+      "front": "mercoledì",
+      "back": {
+        "es": "miércoles",
+        "en": "Wednesday"
+      }
+    },
+    {
+      "front": "giovedì",
+      "back": {
+        "es": "jueves",
+        "en": "Thursday"
+      }
+    },
+    {
+      "front": "venerdì",
+      "back": {
+        "es": "viernes",
+        "en": "Friday"
+      }
+    },
+    {
+      "front": "sabato",
+      "back": {
+        "es": "sábado",
+        "en": "Saturday"
+      }
+    },
+    {
+      "front": "domenica",
+      "back": {
+        "es": "domingo",
+        "en": "Sunday"
+      }
+    },
+    {
+      "front": "gennaio",
+      "back": {
+        "es": "enero",
+        "en": "January"
+      }
+    },
+    {
+      "front": "febbraio",
+      "back": {
+        "es": "febrero",
+        "en": "February"
+      }
+    },
+    {
+      "front": "marzo",
+      "back": {
+        "es": "marzo",
+        "en": "March"
+      }
+    },
+    {
+      "front": "aprile",
+      "back": {
+        "es": "abril",
+        "en": "April"
+      }
+    },
+    {
+      "front": "maggio",
+      "back": {
+        "es": "mayo",
+        "en": "May"
+      }
+    },
+    {
+      "front": "giugno",
+      "back": {
+        "es": "junio",
+        "en": "June"
+      }
+    },
+    {
+      "front": "luglio",
+      "back": {
+        "es": "julio",
+        "en": "July"
+      }
+    },
+    {
+      "front": "agosto",
+      "back": {
+        "es": "agosto",
+        "en": "August"
+      }
+    },
+    {
+      "front": "settembre",
+      "back": {
+        "es": "septiembre",
+        "en": "September"
+      }
+    },
+    {
+      "front": "ottobre",
+      "back": {
+        "es": "octubre",
+        "en": "October"
+      }
+    },
+    {
+      "front": "novembre",
+      "back": {
+        "es": "noviembre",
+        "en": "November"
+      }
+    },
+    {
+      "front": "dicembre",
+      "back": {
+        "es": "diciembre",
+        "en": "December"
+      }
+    },
+    {
+      "front": "il giorno",
+      "back": {
+        "es": "el día",
+        "en": "the day"
+      }
+    },
+    {
+      "front": "la settimana",
+      "back": {
+        "es": "la semana",
+        "en": "the week"
+      }
+    },
+    {
+      "front": "il mese",
+      "back": {
+        "es": "el mes",
+        "en": "the month"
+      }
+    },
+    {
+      "front": "l'anno",
+      "back": {
+        "es": "el año",
+        "en": "the year"
+      }
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "it-a2-lessico-schemi",
+  "language": "it",
+  "level": "A2",
+  "title": {
+    "es": "Italiano A2: Vocabulario con imágenes",
+    "en": "Italian A2: Picture vocabulary"
+  },
+  "about": "Original pictures drawn for this project and released under CC0 (emoji are drawn with the Noto Color Emoji font, SIL OFL).",
+  "entries": [
+    {
+      "front": "Immagini: il corpo",
+      "back": {
+        "es": "Partes del cuerpo con su artículo.",
+        "en": "Parts of the body with their article."
+      },
+      "image": "img/it-a2-il-corpo.png"
+    },
+    {
+      "front": "Immagini: la salute",
+      "back": {
+        "es": "Salud y medicina: fiebre, resfriado, medicina, hospital…",
+        "en": "Health and medicine: fever, cold, medicine, hospital…"
+      },
+      "image": "img/it-a2-la-salute.png"
+    },
+    {
+      "front": "Immagini: in viaggio",
+      "back": {
+        "es": "Viajes: avión, maleta, billete, pasaporte, estación…",
+        "en": "Travel: plane, suitcase, ticket, passport, station…"
+      },
+      "image": "img/it-a2-in-viaggio.png"
+    },
+    {
+      "front": "Immagini: in albergo",
+      "back": {
+        "es": "En el hotel: habitación, llave, recepción, desayuno, wi-fi…",
+        "en": "At the hotel: room, key, reception, breakfast, wi-fi…"
+      },
+      "image": "img/it-a2-in-albergo.png"
+    },
+    {
+      "front": "Immagini: al ristorante",
+      "back": {
+        "es": "En el restaurante: plato, cubiertos, copa, cuenta, menú…",
+        "en": "At the restaurant: plate, cutlery, glass, bill, menu…"
+      },
+      "image": "img/it-a2-al-ristorante.png"
+    },
+    {
+      "front": "Immagini: la spesa",
+      "back": {
+        "es": "De compras: carrito, bolsa, precio, ticket, tarjeta…",
+        "en": "Shopping: trolley, bag, price, receipt, card…"
+      },
+      "image": "img/it-a2-la-spesa.png"
+    },
+    {
+      "front": "Immagini: in città",
+      "back": {
+        "es": "Lugares de la ciudad: banco, hospital, escuela, museo, parque…",
+        "en": "City places: bank, hospital, school, museum, park…"
+      },
+      "image": "img/it-a2-in-citta.png"
+    },
+    {
+      "front": "Immagini: al lavoro",
+      "back": {
+        "es": "En el trabajo: ordenador, teléfono, impresora, reunión…",
+        "en": "At work: computer, phone, printer, meeting…"
+      },
+      "image": "img/it-a2-al-lavoro.png"
+    },
+    {
+      "front": "Immagini: il tempo libero",
+      "back": {
+        "es": "Aficiones: música, pintura, lectura, cine, videojuegos…",
+        "en": "Hobbies: music, painting, reading, cinema, video games…"
+      },
+      "image": "img/it-a2-tempo-libero.png"
+    },
+    {
+      "front": "Immagini: lo sport",
+      "back": {
+        "es": "Deportes con su artículo.",
+        "en": "Sports with their article."
+      },
+      "image": "img/it-a2-lo-sport.png"
+    },
+    {
+      "front": "Immagini: la tecnologia",
+      "back": {
+        "es": "Tecnología cotidiana: móvil, portátil, teclado, batería, auriculares…",
+        "en": "Everyday technology: phone, laptop, keyboard, battery, headphones…"
+      },
+      "image": "img/it-a2-tecnologia.png"
+    },
+    {
+      "front": "Immagini: la natura",
+      "back": {
+        "es": "La naturaleza: árbol, flor, mar, montaña, volcán…",
+        "en": "Nature: tree, flower, sea, mountain, volcano…"
+      },
+      "image": "img/it-a2-la-natura.png"
+    }
+  ]
+}

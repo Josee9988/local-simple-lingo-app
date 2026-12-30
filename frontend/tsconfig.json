@@ -1,0 +1,37 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": [
+      "ES2023",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "types": [
+      "vite/client"
+    ]
+  },
+  "include": [
+    "src",
+    "showcase"
+  ],
+  "exclude": [
+    "src/**/*.test.js",
+    "src/**/*.test.ts",
+    "src/**/*.test.tsx",
+    "src/lib/test-helpers.js",
+    "src/test-setup.ts",
+    "src/test-utils.tsx",
+    "showcase/**/*.test.ts",
+    "showcase/**/*.test.tsx"
+  ]
+}

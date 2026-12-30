@@ -1,0 +1,252 @@
+{
+  "id": "en-a2-routine-health",
+  "language": "en",
+  "level": "A2",
+  "title": {
+    "es": "Inglés A2: rutina diaria y salud",
+    "en": "English A2: daily routine and health"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "to wake up",
+      "back": {
+        "es": "despertarse"
+      }
+    },
+    {
+      "front": "to get up",
+      "back": {
+        "es": "levantarse"
+      }
+    },
+    {
+      "front": "to have a shower",
+      "back": {
+        "es": "ducharse"
+      }
+    },
+    {
+      "front": "to get dressed",
+      "back": {
+        "es": "vestirse"
+      }
+    },
+    {
+      "front": "to have breakfast",
+      "back": {
+        "es": "desayunar"
+      }
+    },
+    {
+      "front": "to go out",
+      "back": {
+        "es": "salir"
+      }
+    },
+    {
+      "front": "to come back",
+      "back": {
+        "es": "volver"
+      }
+    },
+    {
+      "front": "to cook",
+      "back": {
+        "es": "cocinar"
+      }
+    },
+    {
+      "front": "to clean",
+      "back": {
+        "es": "limpiar"
+      }
+    },
+    {
+      "front": "to go shopping",
+      "back": {
+        "es": "ir de compras"
+      }
+    },
+    {
+      "front": "to rest",
+      "back": {
+        "es": "descansar"
+      }
+    },
+    {
+      "front": "to go to bed",
+      "back": {
+        "es": "acostarse"
+      }
+    },
+    {
+      "front": "to fall asleep",
+      "back": {
+        "es": "dormirse"
+      }
+    },
+    {
+      "front": "weekend",
+      "back": {
+        "es": "fin de semana"
+      }
+    },
+    {
+      "front": "free time",
+      "back": {
+        "es": "tiempo libre"
+      }
+    },
+    {
+      "front": "to go for a walk",
+      "back": {
+        "es": "dar un paseo"
+      }
+    },
+    {
+      "front": "to do sport",
+      "back": {
+        "es": "hacer deporte"
+      }
+    },
+    {
+      "front": "to sing",
+      "back": {
+        "es": "cantar"
+      }
+    },
+    {
+      "front": "to dance",
+      "back": {
+        "es": "bailar"
+      }
+    },
+    {
+      "front": "body",
+      "back": {
+        "es": "cuerpo"
+      }
+    },
+    {
+      "front": "head",
+      "back": {
+        "es": "cabeza"
+      }
+    },
+    {
+      "front": "eye",
+      "back": {
+        "es": "ojo"
+      }
+    },
+    {
+      "front": "ear",
+      "back": {
+        "es": "oreja / oído"
+      }
+    },
+    {
+      "front": "nose",
+      "back": {
+        "es": "nariz"
+      }
+    },
+    {
+      "front": "mouth",
+      "back": {
+        "es": "boca"
+      }
+    },
+    {
+      "front": "tooth",
+      "back": {
+        "es": "diente"
+      }
+    },
+    {
+      "front": "hand",
+      "back": {
+        "es": "mano"
+      }
+    },
+    {
+      "front": "arm",
+      "back": {
+        "es": "brazo"
+      }
+    },
+    {
+      "front": "leg",
+      "back": {
+        "es": "pierna"
+      }
+    },
+    {
+      "front": "foot",
+      "back": {
+        "es": "pie"
+      }
+    },
+    {
+      "front": "back",
+      "back": {
+        "es": "espalda"
+      }
+    },
+    {
+      "front": "stomach",
+      "back": {
+        "es": "estómago / barriga"
+      }
+    },
+    {
+      "front": "heart",
+      "back": {
+        "es": "corazón"
+      }
+    },
+    {
+      "front": "doctor",
+      "back": {
+        "es": "médico"
+      }
+    },
+    {
+      "front": "fever",
+      "back": {
+        "es": "fiebre"
+      }
+    },
+    {
+      "front": "cold",
+      "back": {
+        "es": "resfriado"
+      }
+    },
+    {
+      "front": "cough",
+      "back": {
+        "es": "tos"
+      }
+    },
+    {
+      "front": "I have a headache",
+      "back": {
+        "es": "me duele la cabeza"
+      }
+    },
+    {
+      "front": "I feel ill",
+      "back": {
+        "es": "me encuentro mal"
+      }
+    },
+    {
+      "front": "I'm tired",
+      "back": {
+        "es": "estoy cansado"
+      }
+    }
+  ]
+}

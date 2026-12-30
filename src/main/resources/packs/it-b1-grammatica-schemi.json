@@ -1,0 +1,84 @@
+{
+  "id": "it-b1-grammatica-schemi",
+  "language": "it",
+  "level": "B1",
+  "title": {
+    "es": "Italiano B1: Esquemas de gramática",
+    "en": "Italian B1: Grammar charts"
+  },
+  "about": "Original pictures drawn for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Schema: gli indefiniti",
+      "back": {
+        "es": "Pronombres e indefinidos: qualcuno, nessuno, ognuno, qualcosa, niente, tutto, chiunque, qualunque, qualche, alcuni.",
+        "en": "Indefinite pronouns and adjectives: qualcuno, nessuno, ognuno, qualcosa, niente, tutto, chiunque, qualunque, qualche, alcuni."
+      },
+      "image": "img/it-b1-indefiniti.png"
+    },
+    {
+      "front": "Schema: il si impersonale e passivante",
+      "back": {
+        "es": "Los dos usos de «si»: impersonal (si mangia bene) y pasivo (si vendono case), con el pasado y la concordancia.",
+        "en": "The two uses of \"si\": impersonal (si mangia bene) and passive (si vendono case), with the past and agreement."
+      },
+      "image": "img/it-b1-si-impersonale.png"
+    },
+    {
+      "front": "Schema: gli avverbi in -mente",
+      "back": {
+        "es": "Cómo formar adverbios en -mente (lentamente, facilmente) y los adverbios propios (bene, male, spesso).",
+        "en": "How to form adverbs in -mente (lentamente, facilmente) and the true adverbs (bene, male, spesso)."
+      },
+      "image": "img/it-b1-avverbi-mente.png"
+    },
+    {
+      "front": "Schema: i connettivi",
+      "back": {
+        "es": "Conectores por función: añadir, contrastar, causa, consecuencia, orden, ejemplo y conclusión.",
+        "en": "Connectors by function: adding, contrasting, cause, consequence, order, example and conclusion."
+      },
+      "image": "img/it-b1-connettivi.png"
+    },
+    {
+      "front": "Schema: le preposizioni di tempo",
+      "back": {
+        "es": "Da, per, fra/tra, entro, durante, in, a, verso, fino a, prima di, dopo con ejemplos.",
+        "en": "Da, per, fra/tra, entro, durante, in, a, verso, fino a, prima di, dopo with examples."
+      },
+      "image": "img/it-b1-preposizioni-tempo.png"
+    },
+    {
+      "front": "Schema: verbi con preposizione",
+      "back": {
+        "es": "Treinta verbos con la preposición que rigen: pensare a, smettere di, dipendere da, credere in…",
+        "en": "Thirty verbs with the preposition they take: pensare a, smettere di, dipendere da, credere in…"
+      },
+      "image": "img/it-b1-verbi-preposizioni.png"
+    },
+    {
+      "front": "Schema: infinito o congiuntivo?",
+      "back": {
+        "es": "Mismo sujeto: «di + infinitivo»; sujetos distintos: «che + subjuntivo», con pares de ejemplos.",
+        "en": "Same subject: \"di + infinitive\"; different subjects: \"che + subjunctive\", with pairs of examples."
+      },
+      "image": "img/it-b1-infinito-congiuntivo.png"
+    },
+    {
+      "front": "Schema: prefissi e suffissi",
+      "back": {
+        "es": "Prefijos (in-, dis-, ri-, pre-, anti-) y sufijos (-zione, -tore, -mento, -ità, -oso) para formar palabras.",
+        "en": "Prefixes (in-, dis-, ri-, pre-, anti-) and suffixes (-zione, -tore, -mento, -ità, -oso) to build words."
+      },
+      "image": "img/it-b1-prefissi-suffissi.png"
+    },
+    {
+      "front": "Schema: esprimere un’opinione",
+      "back": {
+        "es": "Frases para opinar, estar de acuerdo, discrepar, dudar y pedir opinión.",
+        "en": "Phrases to give an opinion, agree, disagree, doubt and ask for an opinion."
+      },
+      "image": "img/it-b1-opinioni.png"
+    }
+  ]
+}

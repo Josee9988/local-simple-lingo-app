@@ -1,0 +1,383 @@
+{
+  "id": "it-c2-sfumature-stilistiche",
+  "language": "it",
+  "level": "C2",
+  "title": {
+    "es": "Italiano C2: Matices de estilo: dislocación, futuro epistémico y diminutivos",
+    "en": "Italian C2: Stylistic nuances: dislocation, epistemic future and diminutives"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Il libro lo leggo io.",
+      "back": {
+        "es": "El libro lo leo yo (énfasis).",
+        "en": "I'll read the book (emphasis on I)."
+      }
+    },
+    {
+      "front": "A Marco gli ho già scritto.",
+      "back": {
+        "es": "A Marco ya le he escrito (dislocación a la izquierda).",
+        "en": "I have already written to Marco (left dislocation)."
+      }
+    },
+    {
+      "front": "Di questa storia non ne voglio più sentir parlare.",
+      "back": {
+        "es": "De esta historia no quiero oír hablar más.",
+        "en": "I don't want to hear any more about this story."
+      }
+    },
+    {
+      "front": "La conosci, Maria?",
+      "back": {
+        "es": "¿La conoces, a María?",
+        "en": "Do you know her, Maria?"
+      }
+    },
+    {
+      "front": "Lo so io come si fa.",
+      "back": {
+        "es": "Yo sé cómo se hace.",
+        "en": "I know how it's done."
+      }
+    },
+    {
+      "front": "Sarà stanco, poveretto.",
+      "back": {
+        "es": "Estará cansado, pobrecito.",
+        "en": "He must be tired, poor thing."
+      }
+    },
+    {
+      "front": "Saranno le tre, ormai.",
+      "back": {
+        "es": "Serán las tres ya.",
+        "en": "It must be about three by now."
+      }
+    },
+    {
+      "front": "Avrà avuto trent'anni, quando l'ho conosciuto.",
+      "back": {
+        "es": "Tendría unos treinta años cuando lo conocí.",
+        "en": "He must have been about thirty when I met him."
+      }
+    },
+    {
+      "front": "Dove sarà finito il mio telefono?",
+      "back": {
+        "es": "¿Dónde habrá ido a parar mi móvil?",
+        "en": "Where on earth can my phone have gone?"
+      }
+    },
+    {
+      "front": "Il ministro si sarebbe dimesso ieri sera.",
+      "back": {
+        "es": "El ministro habría dimitido anoche (según se dice).",
+        "en": "The minister is said to have resigned last night."
+      }
+    },
+    {
+      "front": "Il presidente avrebbe incontrato i leader europei.",
+      "back": {
+        "es": "El presidente se habría reunido con los líderes europeos (sin confirmar).",
+        "en": "The president is reported to have met European leaders."
+      }
+    },
+    {
+      "front": "Dovrebbe arrivare tra poco.",
+      "back": {
+        "es": "Debería llegar en breve / presumiblemente llegará pronto.",
+        "en": "He should be arriving shortly."
+      }
+    },
+    {
+      "front": "Deve essere successo qualcosa.",
+      "back": {
+        "es": "Debe de haber pasado algo.",
+        "en": "Something must have happened."
+      }
+    },
+    {
+      "front": "Può darsi che abbia ragione.",
+      "back": {
+        "es": "Puede que tenga razón.",
+        "en": "He may be right."
+      }
+    },
+    {
+      "front": "Se me lo dicevi prima, ti aiutavo.",
+      "back": {
+        "es": "Si me lo hubieras dicho antes, te habría ayudado (coloquial).",
+        "en": "If you'd told me earlier, I would have helped you (colloquial)."
+      }
+    },
+    {
+      "front": "Volevo chiederti un favore.",
+      "back": {
+        "es": "Quería pedirte un favor (cortesía).",
+        "en": "I wanted to ask you a favour (polite)."
+      }
+    },
+    {
+      "front": "Che ci vuoi fare?",
+      "back": {
+        "es": "¿Qué le vamos a hacer?",
+        "en": "What can you do?"
+      }
+    },
+    {
+      "front": "Entra in casa e che ti vedo? Un ladro!",
+      "back": {
+        "es": "Entra en casa y ¿qué veo? ¡Un ladrón! (presente narrativo).",
+        "en": "I walk in and what do I see? A thief! (historic present)."
+      }
+    },
+    {
+      "front": "Nel 1861 nasce il Regno d'Italia.",
+      "back": {
+        "es": "En 1861 nace el Reino de Italia (presente histórico).",
+        "en": "In 1861 the Kingdom of Italy is born (historic present)."
+      }
+    },
+    {
+      "front": "Garibaldi sbarcò a Marsala nel 1860.",
+      "back": {
+        "es": "Garibaldi desembarcó en Marsala en 1860.",
+        "en": "Garibaldi landed at Marsala in 1860."
+      }
+    },
+    {
+      "front": "Ieri ho visto un film che mi ha emozionato.",
+      "back": {
+        "es": "Ayer vi una película que me emocionó.",
+        "en": "Yesterday I saw a film that moved me."
+      }
+    },
+    {
+      "front": "Una casetta in montagna.",
+      "back": {
+        "es": "Una casita en la montaña.",
+        "en": "A little house in the mountains."
+      }
+    },
+    {
+      "front": "Un librone di mille pagine.",
+      "back": {
+        "es": "Un librote de mil páginas.",
+        "en": "A huge book of a thousand pages."
+      }
+    },
+    {
+      "front": "Che bel bambinone!",
+      "back": {
+        "es": "¡Qué niño más grandote!",
+        "en": "What a big, lovely boy!"
+      }
+    },
+    {
+      "front": "Un ragazzaccio maleducato.",
+      "back": {
+        "es": "Un muchacho maleducado (despectivo).",
+        "en": "A rude lout of a boy."
+      }
+    },
+    {
+      "front": "Una parolaccia.",
+      "back": {
+        "es": "Una palabrota.",
+        "en": "A swear word."
+      }
+    },
+    {
+      "front": "Un tempaccio da lupi.",
+      "back": {
+        "es": "Un tiempo de perros.",
+        "en": "Dreadful weather."
+      }
+    },
+    {
+      "front": "Una bella mangiata.",
+      "back": {
+        "es": "Un buen atracón.",
+        "en": "A really good feed."
+      }
+    },
+    {
+      "front": "Una cenetta romantica.",
+      "back": {
+        "es": "Una cenita romántica.",
+        "en": "A cosy romantic supper."
+      }
+    },
+    {
+      "front": "Un cagnolino simpatico.",
+      "back": {
+        "es": "Un perrito simpático.",
+        "en": "A nice little dog."
+      }
+    },
+    {
+      "front": "Un attimino, arrivo.",
+      "back": {
+        "es": "Un momentito, ya voy.",
+        "en": "Just a tiny moment, I'm coming."
+      }
+    },
+    {
+      "front": "Piano piano ci arriveremo.",
+      "back": {
+        "es": "Poco a poco llegaremos.",
+        "en": "Little by little we'll get there."
+      }
+    },
+    {
+      "front": "Bellissimo, proprio bellissimo!",
+      "back": {
+        "es": "¡Precioso, de verdad precioso!",
+        "en": "Gorgeous, absolutely gorgeous!"
+      }
+    },
+    {
+      "front": "Lei, come sta? — Bene, grazie, e Lei?",
+      "back": {
+        "es": "Usted, ¿cómo está? — Bien, gracias, ¿y usted?",
+        "en": "How are you? — Fine, thanks, and you?"
+      }
+    },
+    {
+      "front": "Mi dia del tu, per favore.",
+      "back": {
+        "es": "Tutéeme, por favor.",
+        "en": "Please use \"tu\" with me."
+      }
+    },
+    {
+      "front": "Diamoci del tu!",
+      "back": {
+        "es": "¡Tuteémonos!",
+        "en": "Let's use \"tu\" with each other!"
+      }
+    },
+    {
+      "front": "Voi di dove siete?",
+      "back": {
+        "es": "¿De dónde sois?",
+        "en": "Where are you all from?"
+      }
+    },
+    {
+      "front": "Mi faccia sapere, la prego.",
+      "back": {
+        "es": "Hágamelo saber, se lo ruego.",
+        "en": "Please let me know."
+      }
+    },
+    {
+      "front": "Che cosa desidera?",
+      "back": {
+        "es": "¿Qué desea?",
+        "en": "What would you like?"
+      }
+    },
+    {
+      "front": "Dammelo, su!",
+      "back": {
+        "es": "¡Dámelo, anda!",
+        "en": "Give it to me, come on!"
+      }
+    },
+    {
+      "front": "Ma va'!",
+      "back": {
+        "es": "¡Anda ya!",
+        "en": "Come off it!"
+      }
+    },
+    {
+      "front": "Beh, che vuoi che ti dica?",
+      "back": {
+        "es": "Bueno, ¿qué quieres que te diga?",
+        "en": "Well, what do you want me to say?"
+      }
+    },
+    {
+      "front": "Magari ci pensassi un attimo!",
+      "back": {
+        "es": "¡Ojalá lo pensaras un momento!",
+        "en": "If only you'd think about it for a moment!"
+      }
+    },
+    {
+      "front": "Mica male, il tuo italiano!",
+      "back": {
+        "es": "¡No está nada mal tu italiano!",
+        "en": "Your Italian is not bad at all!"
+      }
+    },
+    {
+      "front": "Mica tanto, in realtà.",
+      "back": {
+        "es": "No tanto, en realidad.",
+        "en": "Not so much, actually."
+      }
+    },
+    {
+      "front": "Pure tu?",
+      "back": {
+        "es": "¿También tú?",
+        "en": "You too?"
+      }
+    },
+    {
+      "front": "Ci sta.",
+      "back": {
+        "es": "Tiene sentido / vale (coloquial).",
+        "en": "That works / that's fair (colloquial)."
+      }
+    },
+    {
+      "front": "Ma figurati, nessun disturbo.",
+      "back": {
+        "es": "Pero qué va, ninguna molestia.",
+        "en": "Not at all, no trouble."
+      }
+    },
+    {
+      "front": "Eh già.",
+      "back": {
+        "es": "Ah, claro / pues sí.",
+        "en": "Yes, indeed."
+      }
+    },
+    {
+      "front": "Insomma, non è andata benissimo.",
+      "back": {
+        "es": "En fin, no ha ido muy bien que digamos.",
+        "en": "Well, it didn't go brilliantly."
+      }
+    },
+    {
+      "front": "Allora, dicevamo?",
+      "back": {
+        "es": "Entonces, ¿qué decíamos?",
+        "en": "So, where were we?"
+      }
+    },
+    {
+      "front": "Dunque, vediamo un po'.",
+      "back": {
+        "es": "Bien, veamos un poco.",
+        "en": "Right, let's see."
+      }
+    },
+    {
+      "front": "Pazienza, andrà meglio la prossima volta.",
+      "back": {
+        "es": "Paciencia, irá mejor la próxima vez.",
+        "en": "Never mind, it'll go better next time."
+      }
+    }
+  ]
+}

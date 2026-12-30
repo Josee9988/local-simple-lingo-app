@@ -1,0 +1,376 @@
+{
+  "id": "it-a2-confronti-quantita",
+  "language": "it",
+  "level": "A2",
+  "title": {
+    "es": "Italiano A2: Comparaciones, cantidades y expresiones de tiempo",
+    "en": "Italian A2: Comparisons, quantities and time expressions"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Roma è più grande di Firenze.",
+      "back": {
+        "es": "Roma es más grande que Florencia.",
+        "en": "Rome is bigger than Florence."
+      }
+    },
+    {
+      "front": "Questo libro è meno interessante di quello.",
+      "back": {
+        "es": "Este libro es menos interesante que aquel.",
+        "en": "This book is less interesting than that one."
+      }
+    },
+    {
+      "front": "Lui è alto come suo padre.",
+      "back": {
+        "es": "Él es tan alto como su padre.",
+        "en": "He is as tall as his father."
+      }
+    },
+    {
+      "front": "Sono più stanco di ieri.",
+      "back": {
+        "es": "Estoy más cansado que ayer.",
+        "en": "I am more tired than yesterday."
+      }
+    },
+    {
+      "front": "Parli italiano meglio di me.",
+      "back": {
+        "es": "Hablas italiano mejor que yo.",
+        "en": "You speak Italian better than I do."
+      }
+    },
+    {
+      "front": "Oggi sto meglio.",
+      "back": {
+        "es": "Hoy me encuentro mejor.",
+        "en": "I feel better today."
+      }
+    },
+    {
+      "front": "Ieri stavo peggio.",
+      "back": {
+        "es": "Ayer me encontraba peor.",
+        "en": "Yesterday I felt worse."
+      }
+    },
+    {
+      "front": "È il ristorante più buono della città.",
+      "back": {
+        "es": "Es el mejor restaurante de la ciudad.",
+        "en": "It is the best restaurant in the city."
+      }
+    },
+    {
+      "front": "È la più bella città d'Italia.",
+      "back": {
+        "es": "Es la ciudad más bonita de Italia.",
+        "en": "It is the most beautiful city in Italy."
+      }
+    },
+    {
+      "front": "Questo è il mio libro preferito.",
+      "back": {
+        "es": "Este es mi libro favorito.",
+        "en": "This is my favourite book."
+      }
+    },
+    {
+      "front": "Il film era bellissimo.",
+      "back": {
+        "es": "La película era preciosa.",
+        "en": "The film was gorgeous."
+      }
+    },
+    {
+      "front": "È molto stanco, anzi stanchissimo.",
+      "back": {
+        "es": "Está muy cansado, de hecho cansadísimo.",
+        "en": "He is very tired, in fact exhausted."
+      }
+    },
+    {
+      "front": "Costa più di cinquanta euro.",
+      "back": {
+        "es": "Cuesta más de cincuenta euros.",
+        "en": "It costs more than fifty euros."
+      }
+    },
+    {
+      "front": "Ho meno di dieci euro.",
+      "back": {
+        "es": "Tengo menos de diez euros.",
+        "en": "I have less than ten euros."
+      }
+    },
+    {
+      "front": "Più studio, più imparo.",
+      "back": {
+        "es": "Cuanto más estudio, más aprendo.",
+        "en": "The more I study, the more I learn."
+      }
+    },
+    {
+      "front": "Mangio meno carne che pesce.",
+      "back": {
+        "es": "Como menos carne que pescado.",
+        "en": "I eat less meat than fish."
+      }
+    },
+    {
+      "front": "Preferisco il tè al caffè.",
+      "back": {
+        "es": "Prefiero el té al café.",
+        "en": "I prefer tea to coffee."
+      }
+    },
+    {
+      "front": "Mi piace di più il mare che la montagna.",
+      "back": {
+        "es": "Me gusta más el mar que la montaña.",
+        "en": "I like the sea more than the mountains."
+      }
+    },
+    {
+      "front": "Ho molta fame.",
+      "back": {
+        "es": "Tengo mucha hambre.",
+        "en": "I am very hungry."
+      }
+    },
+    {
+      "front": "Ho molti amici.",
+      "back": {
+        "es": "Tengo muchos amigos.",
+        "en": "I have many friends."
+      }
+    },
+    {
+      "front": "Ho poco tempo.",
+      "back": {
+        "es": "Tengo poco tiempo.",
+        "en": "I have little time."
+      }
+    },
+    {
+      "front": "Ci sono pochi studenti oggi.",
+      "back": {
+        "es": "Hay pocos estudiantes hoy.",
+        "en": "There are few students today."
+      }
+    },
+    {
+      "front": "C'è troppa gente qui.",
+      "back": {
+        "es": "Hay demasiada gente aquí.",
+        "en": "There are too many people here."
+      }
+    },
+    {
+      "front": "Ho abbastanza soldi per il biglietto.",
+      "back": {
+        "es": "Tengo suficiente dinero para el billete.",
+        "en": "I have enough money for the ticket."
+      }
+    },
+    {
+      "front": "Non ho abbastanza tempo per finire.",
+      "back": {
+        "es": "No tengo tiempo suficiente para terminar.",
+        "en": "I don't have enough time to finish."
+      }
+    },
+    {
+      "front": "Tutti gli studenti sono presenti.",
+      "back": {
+        "es": "Todos los estudiantes están presentes.",
+        "en": "All the students are present."
+      }
+    },
+    {
+      "front": "Ogni giorno faccio una passeggiata.",
+      "back": {
+        "es": "Cada día doy un paseo.",
+        "en": "I go for a walk every day."
+      }
+    },
+    {
+      "front": "Alcuni amici vengono a cena.",
+      "back": {
+        "es": "Algunos amigos vienen a cenar.",
+        "en": "Some friends are coming to dinner."
+      }
+    },
+    {
+      "front": "Qualche volta vado in palestra.",
+      "back": {
+        "es": "A veces voy al gimnasio.",
+        "en": "Sometimes I go to the gym."
+      }
+    },
+    {
+      "front": "Vorrei un po' di pane.",
+      "back": {
+        "es": "Quisiera un poco de pan.",
+        "en": "I would like a little bread."
+      }
+    },
+    {
+      "front": "Un chilo di pasta e un litro di latte.",
+      "back": {
+        "es": "Un kilo de pasta y un litro de leche.",
+        "en": "A kilo of pasta and a litre of milk."
+      }
+    },
+    {
+      "front": "Una bottiglia di vino e un pacco di biscotti.",
+      "back": {
+        "es": "Una botella de vino y un paquete de galletas.",
+        "en": "A bottle of wine and a packet of biscuits."
+      }
+    },
+    {
+      "front": "Un paio di scarpe nuove.",
+      "back": {
+        "es": "Un par de zapatos nuevos.",
+        "en": "A pair of new shoes."
+      }
+    },
+    {
+      "front": "Fra un'ora parte il treno.",
+      "back": {
+        "es": "Dentro de una hora sale el tren.",
+        "en": "The train leaves in an hour."
+      }
+    },
+    {
+      "front": "Torno tra due settimane.",
+      "back": {
+        "es": "Vuelvo dentro de dos semanas.",
+        "en": "I'll be back in two weeks."
+      }
+    },
+    {
+      "front": "Sono arrivato tre giorni fa.",
+      "back": {
+        "es": "Llegué hace tres días.",
+        "en": "I arrived three days ago."
+      }
+    },
+    {
+      "front": "Abito qui da cinque anni.",
+      "back": {
+        "es": "Vivo aquí desde hace cinco años.",
+        "en": "I have lived here for five years."
+      }
+    },
+    {
+      "front": "Aspetto da mezz'ora.",
+      "back": {
+        "es": "Espero desde hace media hora.",
+        "en": "I have been waiting for half an hour."
+      }
+    },
+    {
+      "front": "Lavoro qui dal 2020.",
+      "back": {
+        "es": "Trabajo aquí desde 2020.",
+        "en": "I have worked here since 2020."
+      }
+    },
+    {
+      "front": "Resto in Italia fino a giugno.",
+      "back": {
+        "es": "Me quedo en Italia hasta junio.",
+        "en": "I'll stay in Italy until June."
+      }
+    },
+    {
+      "front": "Studio per due ore ogni sera.",
+      "back": {
+        "es": "Estudio dos horas cada noche.",
+        "en": "I study for two hours every evening."
+      }
+    },
+    {
+      "front": "Lavoro dal lunedì al venerdì.",
+      "back": {
+        "es": "Trabajo de lunes a viernes.",
+        "en": "I work from Monday to Friday."
+      }
+    },
+    {
+      "front": "Prima di partire, chiamami.",
+      "back": {
+        "es": "Antes de salir, llámame.",
+        "en": "Before leaving, call me."
+      }
+    },
+    {
+      "front": "Dopo aver mangiato, faccio una pausa.",
+      "back": {
+        "es": "Después de comer, hago una pausa.",
+        "en": "After eating, I take a break."
+      }
+    },
+    {
+      "front": "Durante l'estate lavoro in un bar.",
+      "back": {
+        "es": "Durante el verano trabajo en un bar.",
+        "en": "During the summer I work in a café."
+      }
+    },
+    {
+      "front": "Mentre studio, ascolto la musica.",
+      "back": {
+        "es": "Mientras estudio, escucho música.",
+        "en": "While I study, I listen to music."
+      }
+    },
+    {
+      "front": "Appena arrivo, ti chiamo.",
+      "back": {
+        "es": "En cuanto llegue, te llamo.",
+        "en": "As soon as I arrive, I'll call you."
+      }
+    },
+    {
+      "front": "Quando torni, cenerai con noi?",
+      "back": {
+        "es": "Cuando vuelvas, ¿cenarás con nosotros?",
+        "en": "When you come back, will you have dinner with us?"
+      }
+    },
+    {
+      "front": "Il primo, il secondo, il terzo piano.",
+      "back": {
+        "es": "El primer, segundo, tercer piso.",
+        "en": "The first, second, third floor."
+      }
+    },
+    {
+      "front": "Oggi è il primo maggio.",
+      "back": {
+        "es": "Hoy es uno de mayo.",
+        "en": "Today is the first of May."
+      }
+    },
+    {
+      "front": "Sono nato il venti marzo.",
+      "back": {
+        "es": "Nací el veinte de marzo.",
+        "en": "I was born on the twentieth of March."
+      }
+    },
+    {
+      "front": "Il treno parte alle diciassette e trenta.",
+      "back": {
+        "es": "El tren sale a las diecisiete treinta.",
+        "en": "The train leaves at seventeen thirty."
+      }
+    }
+  ]
+}

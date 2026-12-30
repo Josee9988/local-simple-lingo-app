@@ -1,0 +1,383 @@
+{
+  "id": "it-a1-preposizioni-luoghi",
+  "language": "it",
+  "level": "A1",
+  "title": {
+    "es": "Italiano A1: Preposiciones y lugares",
+    "en": "Italian A1: Prepositions and places"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Vado a Roma.",
+      "back": {
+        "es": "Voy a Roma.",
+        "en": "I am going to Rome."
+      }
+    },
+    {
+      "front": "Sono a Milano.",
+      "back": {
+        "es": "Estoy en Milán.",
+        "en": "I am in Milan."
+      }
+    },
+    {
+      "front": "Vivo in Italia.",
+      "back": {
+        "es": "Vivo en Italia.",
+        "en": "I live in Italy."
+      }
+    },
+    {
+      "front": "Vado in Spagna in estate.",
+      "back": {
+        "es": "Voy a España en verano.",
+        "en": "I go to Spain in the summer."
+      }
+    },
+    {
+      "front": "Vengo da Barcellona.",
+      "back": {
+        "es": "Vengo de Barcelona.",
+        "en": "I come from Barcelona."
+      }
+    },
+    {
+      "front": "Torno dal lavoro alle sei.",
+      "back": {
+        "es": "Vuelvo del trabajo a las seis.",
+        "en": "I come back from work at six."
+      }
+    },
+    {
+      "front": "Vado al cinema stasera.",
+      "back": {
+        "es": "Voy al cine esta noche.",
+        "en": "I am going to the cinema tonight."
+      }
+    },
+    {
+      "front": "Vado alla stazione a piedi.",
+      "back": {
+        "es": "Voy a la estación a pie.",
+        "en": "I walk to the station."
+      }
+    },
+    {
+      "front": "Sono dal dottore.",
+      "back": {
+        "es": "Estoy en el médico.",
+        "en": "I am at the doctor's."
+      }
+    },
+    {
+      "front": "Vado dal parrucchiere domani.",
+      "back": {
+        "es": "Voy a la peluquería mañana.",
+        "en": "I am going to the hairdresser's tomorrow."
+      }
+    },
+    {
+      "front": "Mangio a casa di Paolo.",
+      "back": {
+        "es": "Como en casa de Paolo.",
+        "en": "I eat at Paolo's house."
+      }
+    },
+    {
+      "front": "Il libro è nello zaino.",
+      "back": {
+        "es": "El libro está en la mochila.",
+        "en": "The book is in the backpack."
+      }
+    },
+    {
+      "front": "Le chiavi sono sul tavolo.",
+      "back": {
+        "es": "Las llaves están sobre la mesa.",
+        "en": "The keys are on the table."
+      }
+    },
+    {
+      "front": "Il gatto è sotto il letto.",
+      "back": {
+        "es": "El gato está debajo de la cama.",
+        "en": "The cat is under the bed."
+      }
+    },
+    {
+      "front": "La lampada è vicino alla finestra.",
+      "back": {
+        "es": "La lámpara está cerca de la ventana.",
+        "en": "The lamp is near the window."
+      }
+    },
+    {
+      "front": "Il bar è davanti alla banca.",
+      "back": {
+        "es": "El bar está delante del banco.",
+        "en": "The café is in front of the bank."
+      }
+    },
+    {
+      "front": "La farmacia è dietro la chiesa.",
+      "back": {
+        "es": "La farmacia está detrás de la iglesia.",
+        "en": "The pharmacy is behind the church."
+      }
+    },
+    {
+      "front": "Il museo è accanto al parco.",
+      "back": {
+        "es": "El museo está al lado del parque.",
+        "en": "The museum is next to the park."
+      }
+    },
+    {
+      "front": "Il ristorante è tra la banca e il bar.",
+      "back": {
+        "es": "El restaurante está entre el banco y el bar.",
+        "en": "The restaurant is between the bank and the café."
+      }
+    },
+    {
+      "front": "La stazione è lontana da qui.",
+      "back": {
+        "es": "La estación está lejos de aquí.",
+        "en": "The station is far from here."
+      }
+    },
+    {
+      "front": "Casa mia è molto vicina.",
+      "back": {
+        "es": "Mi casa está muy cerca.",
+        "en": "My house is very close."
+      }
+    },
+    {
+      "front": "Giri a destra al semaforo.",
+      "back": {
+        "es": "Gira a la derecha en el semáforo.",
+        "en": "Turn right at the traffic light."
+      }
+    },
+    {
+      "front": "Poi vai sempre dritto.",
+      "back": {
+        "es": "Luego sigue todo recto.",
+        "en": "Then go straight on."
+      }
+    },
+    {
+      "front": "Giri a sinistra alla seconda strada.",
+      "back": {
+        "es": "Gira a la izquierda en la segunda calle.",
+        "en": "Turn left at the second street."
+      }
+    },
+    {
+      "front": "È dall'altra parte della piazza.",
+      "back": {
+        "es": "Está al otro lado de la plaza.",
+        "en": "It is on the other side of the square."
+      }
+    },
+    {
+      "front": "Lavoro in un ufficio in centro.",
+      "back": {
+        "es": "Trabajo en una oficina del centro.",
+        "en": "I work in an office in the centre."
+      }
+    },
+    {
+      "front": "Studio all'università.",
+      "back": {
+        "es": "Estudio en la universidad.",
+        "en": "I study at the university."
+      }
+    },
+    {
+      "front": "Mia sorella è in ospedale.",
+      "back": {
+        "es": "Mi hermana está en el hospital.",
+        "en": "My sister is in hospital."
+      }
+    },
+    {
+      "front": "Siamo in vacanza al mare.",
+      "back": {
+        "es": "Estamos de vacaciones en el mar.",
+        "en": "We are on holiday at the seaside."
+      }
+    },
+    {
+      "front": "In montagna fa freddo.",
+      "back": {
+        "es": "En la montaña hace frío.",
+        "en": "It is cold in the mountains."
+      }
+    },
+    {
+      "front": "Vado in macchina.",
+      "back": {
+        "es": "Voy en coche.",
+        "en": "I go by car."
+      }
+    },
+    {
+      "front": "Vado in bicicletta al lavoro.",
+      "back": {
+        "es": "Voy al trabajo en bicicleta.",
+        "en": "I cycle to work."
+      }
+    },
+    {
+      "front": "Prendo l'autobus alla fermata.",
+      "back": {
+        "es": "Cojo el autobús en la parada.",
+        "en": "I take the bus at the stop."
+      }
+    },
+    {
+      "front": "Viaggio in treno con amici.",
+      "back": {
+        "es": "Viajo en tren con amigos.",
+        "en": "I travel by train with friends."
+      }
+    },
+    {
+      "front": "Parto con l'aereo domani.",
+      "back": {
+        "es": "Salgo en avión mañana.",
+        "en": "I leave by plane tomorrow."
+      }
+    },
+    {
+      "front": "Esco con i miei amici.",
+      "back": {
+        "es": "Salgo con mis amigos.",
+        "en": "I go out with my friends."
+      }
+    },
+    {
+      "front": "Caffè senza zucchero, per favore.",
+      "back": {
+        "es": "Café sin azúcar, por favor.",
+        "en": "Coffee without sugar, please."
+      }
+    },
+    {
+      "front": "Un regalo per mia madre.",
+      "back": {
+        "es": "Un regalo para mi madre.",
+        "en": "A present for my mother."
+      }
+    },
+    {
+      "front": "Questo libro è di Anna.",
+      "back": {
+        "es": "Este libro es de Anna.",
+        "en": "This book is Anna's."
+      }
+    },
+    {
+      "front": "La casa dei miei nonni.",
+      "back": {
+        "es": "La casa de mis abuelos.",
+        "en": "My grandparents' house."
+      }
+    },
+    {
+      "front": "Il nome della strada.",
+      "back": {
+        "es": "El nombre de la calle.",
+        "en": "The name of the street."
+      }
+    },
+    {
+      "front": "Lavoro dalle nove alle cinque.",
+      "back": {
+        "es": "Trabajo de nueve a cinco.",
+        "en": "I work from nine to five."
+      }
+    },
+    {
+      "front": "Dormo dopo pranzo.",
+      "back": {
+        "es": "Duermo después de comer.",
+        "en": "I sleep after lunch."
+      }
+    },
+    {
+      "front": "Prima di cena faccio una doccia.",
+      "back": {
+        "es": "Antes de cenar me doy una ducha.",
+        "en": "Before dinner I take a shower."
+      }
+    },
+    {
+      "front": "In primavera vado spesso in campagna.",
+      "back": {
+        "es": "En primavera voy a menudo al campo.",
+        "en": "In spring I often go to the countryside."
+      }
+    },
+    {
+      "front": "A luglio faccio le vacanze.",
+      "back": {
+        "es": "En julio hago vacaciones.",
+        "en": "In July I go on holiday."
+      }
+    },
+    {
+      "front": "Il corso è dal lunedì al venerdì.",
+      "back": {
+        "es": "El curso es de lunes a viernes.",
+        "en": "The course is from Monday to Friday."
+      }
+    },
+    {
+      "front": "Sono qui da due mesi.",
+      "back": {
+        "es": "Estoy aquí desde hace dos meses.",
+        "en": "I have been here for two months."
+      }
+    },
+    {
+      "front": "Parlo con il professore.",
+      "back": {
+        "es": "Hablo con el profesor.",
+        "en": "I am talking to the teacher."
+      }
+    },
+    {
+      "front": "Penso a te.",
+      "back": {
+        "es": "Pienso en ti.",
+        "en": "I am thinking of you."
+      }
+    },
+    {
+      "front": "Che cosa c'è nella borsa?",
+      "back": {
+        "es": "¿Qué hay en el bolso?",
+        "en": "What is in the bag?"
+      }
+    },
+    {
+      "front": "Dov'è il bagno?",
+      "back": {
+        "es": "¿Dónde está el baño?",
+        "en": "Where is the bathroom?"
+      }
+    },
+    {
+      "front": "È al primo piano, a sinistra.",
+      "back": {
+        "es": "Está en el primer piso, a la izquierda.",
+        "en": "It is on the first floor, on the left."
+      }
+    }
+  ]
+}

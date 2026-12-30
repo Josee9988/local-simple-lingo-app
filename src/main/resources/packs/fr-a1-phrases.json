@@ -1,0 +1,264 @@
+{
+  "id": "fr-a1-phrases",
+  "language": "fr",
+  "level": "A1",
+  "title": {
+    "es": "Francés A1: primeras frases",
+    "en": "French A1: first phrases"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "bonjour",
+      "back": {
+        "es": "hola / buenos días",
+        "en": "hello / good morning"
+      }
+    },
+    {
+      "front": "bonsoir",
+      "back": {
+        "es": "buenas tardes / noches",
+        "en": "good evening"
+      }
+    },
+    {
+      "front": "salut",
+      "back": {
+        "es": "hola / adiós (informal)",
+        "en": "hi / bye (informal)"
+      }
+    },
+    {
+      "front": "au revoir",
+      "back": {
+        "es": "adiós",
+        "en": "goodbye"
+      }
+    },
+    {
+      "front": "à bientôt",
+      "back": {
+        "es": "hasta pronto",
+        "en": "see you soon"
+      }
+    },
+    {
+      "front": "à demain",
+      "back": {
+        "es": "hasta mañana",
+        "en": "see you tomorrow"
+      }
+    },
+    {
+      "front": "bonne nuit",
+      "back": {
+        "es": "buenas noches",
+        "en": "good night"
+      }
+    },
+    {
+      "front": "merci",
+      "back": {
+        "es": "gracias",
+        "en": "thank you"
+      }
+    },
+    {
+      "front": "merci beaucoup",
+      "back": {
+        "es": "muchas gracias",
+        "en": "thank you very much"
+      }
+    },
+    {
+      "front": "de rien",
+      "back": {
+        "es": "de nada",
+        "en": "you're welcome"
+      }
+    },
+    {
+      "front": "s'il vous plaît",
+      "back": {
+        "es": "por favor",
+        "en": "please"
+      }
+    },
+    {
+      "front": "excusez-moi",
+      "back": {
+        "es": "disculpe",
+        "en": "excuse me"
+      }
+    },
+    {
+      "front": "pardon",
+      "back": {
+        "es": "perdón",
+        "en": "sorry"
+      }
+    },
+    {
+      "front": "oui",
+      "back": {
+        "es": "sí",
+        "en": "yes"
+      }
+    },
+    {
+      "front": "non",
+      "back": {
+        "es": "no",
+        "en": "no"
+      }
+    },
+    {
+      "front": "d'accord",
+      "back": {
+        "es": "de acuerdo / vale",
+        "en": "OK"
+      }
+    },
+    {
+      "front": "comment allez-vous ?",
+      "back": {
+        "es": "¿cómo está usted?",
+        "en": "how are you? (formal)"
+      }
+    },
+    {
+      "front": "ça va ?",
+      "back": {
+        "es": "¿qué tal?",
+        "en": "how's it going?"
+      }
+    },
+    {
+      "front": "ça va bien",
+      "back": {
+        "es": "estoy bien",
+        "en": "I'm fine"
+      }
+    },
+    {
+      "front": "je m'appelle…",
+      "back": {
+        "es": "me llamo…",
+        "en": "my name is…"
+      }
+    },
+    {
+      "front": "comment tu t'appelles ?",
+      "back": {
+        "es": "¿cómo te llamas?",
+        "en": "what's your name?"
+      }
+    },
+    {
+      "front": "enchanté",
+      "back": {
+        "es": "encantado",
+        "en": "pleased to meet you"
+      }
+    },
+    {
+      "front": "je suis espagnol",
+      "back": {
+        "es": "soy español",
+        "en": "I am Spanish"
+      }
+    },
+    {
+      "front": "j'habite à…",
+      "back": {
+        "es": "vivo en…",
+        "en": "I live in…"
+      }
+    },
+    {
+      "front": "je ne comprends pas",
+      "back": {
+        "es": "no entiendo",
+        "en": "I don't understand"
+      }
+    },
+    {
+      "front": "je ne sais pas",
+      "back": {
+        "es": "no lo sé",
+        "en": "I don't know"
+      }
+    },
+    {
+      "front": "parlez-vous anglais ?",
+      "back": {
+        "es": "¿habla inglés?",
+        "en": "do you speak English?"
+      }
+    },
+    {
+      "front": "plus lentement, s'il vous plaît",
+      "back": {
+        "es": "más despacio, por favor",
+        "en": "more slowly, please"
+      }
+    },
+    {
+      "front": "pouvez-vous répéter ?",
+      "back": {
+        "es": "¿puede repetir?",
+        "en": "can you repeat?"
+      }
+    },
+    {
+      "front": "où sont les toilettes ?",
+      "back": {
+        "es": "¿dónde están los servicios?",
+        "en": "where is the toilet?"
+      }
+    },
+    {
+      "front": "combien ça coûte ?",
+      "back": {
+        "es": "¿cuánto cuesta?",
+        "en": "how much is it?"
+      }
+    },
+    {
+      "front": "l'addition, s'il vous plaît",
+      "back": {
+        "es": "la cuenta, por favor",
+        "en": "the bill, please"
+      }
+    },
+    {
+      "front": "à votre santé !",
+      "back": {
+        "es": "¡salud!",
+        "en": "cheers!"
+      }
+    },
+    {
+      "front": "bon appétit !",
+      "back": {
+        "es": "¡buen provecho!",
+        "en": "enjoy your meal!"
+      }
+    },
+    {
+      "front": "bonne chance !",
+      "back": {
+        "es": "¡buena suerte!",
+        "en": "good luck!"
+      }
+    },
+    {
+      "front": "bon voyage !",
+      "back": {
+        "es": "¡buen viaje!",
+        "en": "have a good trip!"
+      }
+    }
+  ]
+}

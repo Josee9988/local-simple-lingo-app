@@ -1,0 +1,376 @@
+{
+  "id": "it-a2-imperfetto-futuro",
+  "language": "it",
+  "level": "A2",
+  "title": {
+    "es": "Italiano A2: Imperfetto y futuro: conjugaciones",
+    "en": "Italian A2: Imperfect and future: conjugations"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "parlare · imperfetto",
+      "back": {
+        "es": "parlavo, parlavi, parlava, parlavamo, parlavate, parlavano  —  hablar · imperfecto",
+        "en": "parlavo, parlavi, parlava, parlavamo, parlavate, parlavano  —  to speak · imperfect"
+      }
+    },
+    {
+      "front": "mangiare · imperfetto",
+      "back": {
+        "es": "mangiavo, mangiavi, mangiava, mangiavamo, mangiavate, mangiavano  —  comer · imperfecto",
+        "en": "mangiavo, mangiavi, mangiava, mangiavamo, mangiavate, mangiavano  —  to eat · imperfect"
+      }
+    },
+    {
+      "front": "abitare · imperfetto",
+      "back": {
+        "es": "abitavo, abitavi, abitava, abitavamo, abitavate, abitavano  —  vivir (en un lugar) · imperfecto",
+        "en": "abitavo, abitavi, abitava, abitavamo, abitavate, abitavano  —  to live (somewhere) · imperfect"
+      }
+    },
+    {
+      "front": "lavorare · imperfetto",
+      "back": {
+        "es": "lavoravo, lavoravi, lavorava, lavoravamo, lavoravate, lavoravano  —  trabajar · imperfecto",
+        "en": "lavoravo, lavoravi, lavorava, lavoravamo, lavoravate, lavoravano  —  to work · imperfect"
+      }
+    },
+    {
+      "front": "studiare · imperfetto",
+      "back": {
+        "es": "studiavo, studiavi, studiava, studiavamo, studiavate, studiavano  —  estudiar · imperfecto",
+        "en": "studiavo, studiavi, studiava, studiavamo, studiavate, studiavano  —  to study · imperfect"
+      }
+    },
+    {
+      "front": "giocare · imperfetto",
+      "back": {
+        "es": "giocavo, giocavi, giocava, giocavamo, giocavate, giocavano  —  jugar · imperfecto",
+        "en": "giocavo, giocavi, giocava, giocavamo, giocavate, giocavano  —  to play · imperfect"
+      }
+    },
+    {
+      "front": "essere · imperfetto",
+      "back": {
+        "es": "ero, eri, era, eravamo, eravate, erano  —  ser / estar · imperfecto",
+        "en": "ero, eri, era, eravamo, eravate, erano  —  to be · imperfect"
+      }
+    },
+    {
+      "front": "avere · imperfetto",
+      "back": {
+        "es": "avevo, avevi, aveva, avevamo, avevate, avevano  —  tener / haber · imperfecto",
+        "en": "avevo, avevi, aveva, avevamo, avevate, avevano  —  to have · imperfect"
+      }
+    },
+    {
+      "front": "fare · imperfetto",
+      "back": {
+        "es": "facevo, facevi, faceva, facevamo, facevate, facevano  —  hacer · imperfecto",
+        "en": "facevo, facevi, faceva, facevamo, facevate, facevano  —  to do / to make · imperfect"
+      }
+    },
+    {
+      "front": "andare · imperfetto",
+      "back": {
+        "es": "andavo, andavi, andava, andavamo, andavate, andavano  —  ir · imperfecto",
+        "en": "andavo, andavi, andava, andavamo, andavate, andavano  —  to go · imperfect"
+      }
+    },
+    {
+      "front": "venire · imperfetto",
+      "back": {
+        "es": "venivo, venivi, veniva, venivamo, venivate, venivano  —  venir · imperfecto",
+        "en": "venivo, venivi, veniva, venivamo, venivate, venivano  —  to come · imperfect"
+      }
+    },
+    {
+      "front": "dire · imperfetto",
+      "back": {
+        "es": "dicevo, dicevi, diceva, dicevamo, dicevate, dicevano  —  decir · imperfecto",
+        "en": "dicevo, dicevi, diceva, dicevamo, dicevate, dicevano  —  to say · imperfect"
+      }
+    },
+    {
+      "front": "bere · imperfetto",
+      "back": {
+        "es": "bevevo, bevevi, beveva, bevevamo, bevevate, bevevano  —  beber · imperfecto",
+        "en": "bevevo, bevevi, beveva, bevevamo, bevevate, bevevano  —  to drink · imperfect"
+      }
+    },
+    {
+      "front": "vedere · imperfetto",
+      "back": {
+        "es": "vedevo, vedevi, vedeva, vedevamo, vedevate, vedevano  —  ver · imperfecto",
+        "en": "vedevo, vedevi, vedeva, vedevamo, vedevate, vedevano  —  to see · imperfect"
+      }
+    },
+    {
+      "front": "leggere · imperfetto",
+      "back": {
+        "es": "leggevo, leggevi, leggeva, leggevamo, leggevate, leggevano  —  leer · imperfecto",
+        "en": "leggevo, leggevi, leggeva, leggevamo, leggevate, leggevano  —  to read · imperfect"
+      }
+    },
+    {
+      "front": "scrivere · imperfetto",
+      "back": {
+        "es": "scrivevo, scrivevi, scriveva, scrivevamo, scrivevate, scrivevano  —  escribir · imperfecto",
+        "en": "scrivevo, scrivevi, scriveva, scrivevamo, scrivevate, scrivevano  —  to write · imperfect"
+      }
+    },
+    {
+      "front": "dormire · imperfetto",
+      "back": {
+        "es": "dormivo, dormivi, dormiva, dormivamo, dormivate, dormivano  —  dormir · imperfecto",
+        "en": "dormivo, dormivi, dormiva, dormivamo, dormivate, dormivano  —  to sleep · imperfect"
+      }
+    },
+    {
+      "front": "partire · imperfetto",
+      "back": {
+        "es": "partivo, partivi, partiva, partivamo, partivate, partivano  —  salir / partir · imperfecto",
+        "en": "partivo, partivi, partiva, partivamo, partivate, partivano  —  to leave · imperfect"
+      }
+    },
+    {
+      "front": "capire · imperfetto",
+      "back": {
+        "es": "capivo, capivi, capiva, capivamo, capivate, capivano  —  entender · imperfecto",
+        "en": "capivo, capivi, capiva, capivamo, capivate, capivano  —  to understand · imperfect"
+      }
+    },
+    {
+      "front": "finire · imperfetto",
+      "back": {
+        "es": "finivo, finivi, finiva, finivamo, finivate, finivano  —  terminar · imperfecto",
+        "en": "finivo, finivi, finiva, finivamo, finivate, finivano  —  to finish · imperfect"
+      }
+    },
+    {
+      "front": "uscire · imperfetto",
+      "back": {
+        "es": "uscivo, uscivi, usciva, uscivamo, uscivate, uscivano  —  salir · imperfecto",
+        "en": "uscivo, uscivi, usciva, uscivamo, uscivate, uscivano  —  to go out · imperfect"
+      }
+    },
+    {
+      "front": "potere · imperfetto",
+      "back": {
+        "es": "potevo, potevi, poteva, potevamo, potevate, potevano  —  poder · imperfecto",
+        "en": "potevo, potevi, poteva, potevamo, potevate, potevano  —  can / to be able · imperfect"
+      }
+    },
+    {
+      "front": "volere · imperfetto",
+      "back": {
+        "es": "volevo, volevi, voleva, volevamo, volevate, volevano  —  querer · imperfecto",
+        "en": "volevo, volevi, voleva, volevamo, volevate, volevano  —  to want · imperfect"
+      }
+    },
+    {
+      "front": "dovere · imperfetto",
+      "back": {
+        "es": "dovevo, dovevi, doveva, dovevamo, dovevate, dovevano  —  deber / tener que · imperfecto",
+        "en": "dovevo, dovevi, doveva, dovevamo, dovevate, dovevano  —  must / to have to · imperfect"
+      }
+    },
+    {
+      "front": "tradurre · imperfetto",
+      "back": {
+        "es": "traducevo, traducevi, traduceva, traducevamo, traducevate, traducevano  —  traducir · imperfecto",
+        "en": "traducevo, traducevi, traduceva, traducevamo, traducevate, traducevano  —  to translate · imperfect"
+      }
+    },
+    {
+      "front": "porre · imperfetto",
+      "back": {
+        "es": "ponevo, ponevi, poneva, ponevamo, ponevate, ponevano  —  poner / plantear · imperfecto",
+        "en": "ponevo, ponevi, poneva, ponevamo, ponevate, ponevano  —  to put / to pose · imperfect"
+      }
+    },
+    {
+      "front": "essere · futuro semplice",
+      "back": {
+        "es": "sarò, sarai, sarà, saremo, sarete, saranno  —  ser / estar · futuro simple",
+        "en": "sarò, sarai, sarà, saremo, sarete, saranno  —  to be · simple future"
+      }
+    },
+    {
+      "front": "avere · futuro semplice",
+      "back": {
+        "es": "avrò, avrai, avrà, avremo, avrete, avranno  —  tener / haber · futuro simple",
+        "en": "avrò, avrai, avrà, avremo, avrete, avranno  —  to have · simple future"
+      }
+    },
+    {
+      "front": "fare · futuro semplice",
+      "back": {
+        "es": "farò, farai, farà, faremo, farete, faranno  —  hacer · futuro simple",
+        "en": "farò, farai, farà, faremo, farete, faranno  —  to do / to make · simple future"
+      }
+    },
+    {
+      "front": "andare · futuro semplice",
+      "back": {
+        "es": "andrò, andrai, andrà, andremo, andrete, andranno  —  ir · futuro simple",
+        "en": "andrò, andrai, andrà, andremo, andrete, andranno  —  to go · simple future"
+      }
+    },
+    {
+      "front": "venire · futuro semplice",
+      "back": {
+        "es": "verrò, verrai, verrà, verremo, verrete, verranno  —  venir · futuro simple",
+        "en": "verrò, verrai, verrà, verremo, verrete, verranno  —  to come · simple future"
+      }
+    },
+    {
+      "front": "dire · futuro semplice",
+      "back": {
+        "es": "dirò, dirai, dirà, diremo, direte, diranno  —  decir · futuro simple",
+        "en": "dirò, dirai, dirà, diremo, direte, diranno  —  to say · simple future"
+      }
+    },
+    {
+      "front": "potere · futuro semplice",
+      "back": {
+        "es": "potrò, potrai, potrà, potremo, potrete, potranno  —  poder · futuro simple",
+        "en": "potrò, potrai, potrà, potremo, potrete, potranno  —  can / to be able · simple future"
+      }
+    },
+    {
+      "front": "volere · futuro semplice",
+      "back": {
+        "es": "vorrò, vorrai, vorrà, vorremo, vorrete, vorranno  —  querer · futuro simple",
+        "en": "vorrò, vorrai, vorrà, vorremo, vorrete, vorranno  —  to want · simple future"
+      }
+    },
+    {
+      "front": "dovere · futuro semplice",
+      "back": {
+        "es": "dovrò, dovrai, dovrà, dovremo, dovrete, dovranno  —  deber / tener que · futuro simple",
+        "en": "dovrò, dovrai, dovrà, dovremo, dovrete, dovranno  —  must / to have to · simple future"
+      }
+    },
+    {
+      "front": "sapere · futuro semplice",
+      "back": {
+        "es": "saprò, saprai, saprà, sapremo, saprete, sapranno  —  saber · futuro simple",
+        "en": "saprò, saprai, saprà, sapremo, saprete, sapranno  —  to know (a fact) · simple future"
+      }
+    },
+    {
+      "front": "stare · futuro semplice",
+      "back": {
+        "es": "starò, starai, starà, staremo, starete, staranno  —  estar / quedarse · futuro simple",
+        "en": "starò, starai, starà, staremo, starete, staranno  —  to stay / to be · simple future"
+      }
+    },
+    {
+      "front": "dare · futuro semplice",
+      "back": {
+        "es": "darò, darai, darà, daremo, darete, daranno  —  dar · futuro simple",
+        "en": "darò, darai, darà, daremo, darete, daranno  —  to give · simple future"
+      }
+    },
+    {
+      "front": "vedere · futuro semplice",
+      "back": {
+        "es": "vedrò, vedrai, vedrà, vedremo, vedrete, vedranno  —  ver · futuro simple",
+        "en": "vedrò, vedrai, vedrà, vedremo, vedrete, vedranno  —  to see · simple future"
+      }
+    },
+    {
+      "front": "bere · futuro semplice",
+      "back": {
+        "es": "berrò, berrai, berrà, berremo, berrete, berranno  —  beber · futuro simple",
+        "en": "berrò, berrai, berrà, berremo, berrete, berranno  —  to drink · simple future"
+      }
+    },
+    {
+      "front": "rimanere · futuro semplice",
+      "back": {
+        "es": "rimarrò, rimarrai, rimarrà, rimarremo, rimarrete, rimarranno  —  quedarse · futuro simple",
+        "en": "rimarrò, rimarrai, rimarrà, rimarremo, rimarrete, rimarranno  —  to remain · simple future"
+      }
+    },
+    {
+      "front": "parlare · futuro semplice",
+      "back": {
+        "es": "parlerò, parlerai, parlerà, parleremo, parlerete, parleranno  —  hablar · futuro simple",
+        "en": "parlerò, parlerai, parlerà, parleremo, parlerete, parleranno  —  to speak · simple future"
+      }
+    },
+    {
+      "front": "mangiare · futuro semplice",
+      "back": {
+        "es": "mangerò, mangerai, mangerà, mangeremo, mangerete, mangeranno  —  comer · futuro simple",
+        "en": "mangerò, mangerai, mangerà, mangeremo, mangerete, mangeranno  —  to eat · simple future"
+      }
+    },
+    {
+      "front": "cercare · futuro semplice",
+      "back": {
+        "es": "cercherò, cercherai, cercherà, cercheremo, cercherete, cercheranno  —  buscar · futuro simple",
+        "en": "cercherò, cercherai, cercherà, cercheremo, cercherete, cercheranno  —  to look for · simple future"
+      }
+    },
+    {
+      "front": "pagare · futuro semplice",
+      "back": {
+        "es": "pagherò, pagherai, pagherà, pagheremo, pagherete, pagheranno  —  pagar · futuro simple",
+        "en": "pagherò, pagherai, pagherà, pagheremo, pagherete, pagheranno  —  to pay · simple future"
+      }
+    },
+    {
+      "front": "studiare · futuro semplice",
+      "back": {
+        "es": "studierò, studierai, studierà, studieremo, studierete, studieranno  —  estudiar · futuro simple",
+        "en": "studierò, studierai, studierà, studieremo, studierete, studieranno  —  to study · simple future"
+      }
+    },
+    {
+      "front": "viaggiare · futuro semplice",
+      "back": {
+        "es": "viaggerò, viaggerai, viaggerà, viaggeremo, viaggerete, viaggeranno  —  viajar · futuro simple",
+        "en": "viaggerò, viaggerai, viaggerà, viaggeremo, viaggerete, viaggeranno  —  to travel · simple future"
+      }
+    },
+    {
+      "front": "partire · futuro semplice",
+      "back": {
+        "es": "partirò, partirai, partirà, partiremo, partirete, partiranno  —  salir / partir · futuro simple",
+        "en": "partirò, partirai, partirà, partiremo, partirete, partiranno  —  to leave · simple future"
+      }
+    },
+    {
+      "front": "capire · futuro semplice",
+      "back": {
+        "es": "capirò, capirai, capirà, capiremo, capirete, capiranno  —  entender · futuro simple",
+        "en": "capirò, capirai, capirà, capiremo, capirete, capiranno  —  to understand · simple future"
+      }
+    },
+    {
+      "front": "finire · futuro semplice",
+      "back": {
+        "es": "finirò, finirai, finirà, finiremo, finirete, finiranno  —  terminar · futuro simple",
+        "en": "finirò, finirai, finirà, finiremo, finirete, finiranno  —  to finish · simple future"
+      }
+    },
+    {
+      "front": "dormire · futuro semplice",
+      "back": {
+        "es": "dormirò, dormirai, dormirà, dormiremo, dormirete, dormiranno  —  dormir · futuro simple",
+        "en": "dormirò, dormirai, dormirà, dormiremo, dormirete, dormiranno  —  to sleep · simple future"
+      }
+    },
+    {
+      "front": "tenere · futuro semplice",
+      "back": {
+        "es": "terrò, terrai, terrà, terremo, terrete, terranno  —  tener / sujetar · futuro simple",
+        "en": "terrò, terrai, terrà, terremo, terrete, terranno  —  to hold / to keep · simple future"
+      }
+    }
+  ]
+}

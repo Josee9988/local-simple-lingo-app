@@ -1,0 +1,108 @@
+{
+  "id": "it-b2-lessico-schemi",
+  "language": "it",
+  "level": "B2",
+  "title": {
+    "es": "Italiano B2: Vocabulario temático",
+    "en": "Italian B2: Thematic vocabulary"
+  },
+  "about": "Original pictures drawn for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Lessico illustrato: la politica",
+      "back": {
+        "es": "La política: parlamento, mayoría, oposición, coalición, referéndum, candidato, campaña, decreto, reforma…",
+        "en": "Politics: parliament, majority, opposition, coalition, referendum, candidate, campaign, decree, reform…"
+      },
+      "image": "img/it-b2-politica.png"
+    },
+    {
+      "front": "Lessico illustrato: l’economia",
+      "back": {
+        "es": "La economía: inflación, crecimiento, recesión, balance, deuda pública, inversión, competencia, exportaciones…",
+        "en": "The economy: inflation, growth, recession, budget, public debt, investment, competition, exports…"
+      },
+      "image": "img/it-b2-economia.png"
+    },
+    {
+      "front": "Lessico illustrato: la scienza",
+      "back": {
+        "es": "La ciencia: investigación, experimento, hipótesis, descubrimiento, muestra, datos, teoría, laboratorio…",
+        "en": "Science: research, experiment, hypothesis, discovery, sample, data, theory, laboratory…"
+      },
+      "image": "img/it-b2-scienza.png"
+    },
+    {
+      "front": "Lessico illustrato: la giustizia",
+      "back": {
+        "es": "La justicia: tribunal, juez, abogado, testigo, sentencia, delito, multa, acusado, apelación, absolución…",
+        "en": "Justice: court, judge, lawyer, witness, sentence, offence, fine, defendant, appeal, acquittal…"
+      },
+      "image": "img/it-b2-giustizia.png"
+    },
+    {
+      "front": "Lessico illustrato: l’arte",
+      "back": {
+        "es": "El arte: exposición, cuadro, escultura, restauración, obra maestra, museo, corriente, retrato, instalación…",
+        "en": "Art: exhibition, painting, sculpture, restoration, masterpiece, museum, movement, portrait, installation…"
+      },
+      "image": "img/it-b2-arte.png"
+    },
+    {
+      "front": "Lessico illustrato: la letteratura",
+      "back": {
+        "es": "La literatura: novela, poesía, autor, trama, personaje, capítulo, reseña, relato, narrador, antología…",
+        "en": "Literature: novel, poetry, author, plot, character, chapter, review, short story, narrator, collection…"
+      },
+      "image": "img/it-b2-letteratura.png"
+    },
+    {
+      "front": "Lessico illustrato: lo spettacolo",
+      "back": {
+        "es": "El espectáculo: concierto, escenario, escenografía, director, guion, público, telón, estreno, ensayos, banda sonora…",
+        "en": "Entertainment: concert, stage, set design, director, screenplay, audience, curtain, premiere, rehearsals, soundtrack…"
+      },
+      "image": "img/it-b2-spettacolo.png"
+    },
+    {
+      "front": "Lessico illustrato: il carattere",
+      "back": {
+        "es": "El carácter: generoso, testarudo, tímido, fiable, quisquilloso, valiente, optimista, perezoso, sociable, presuntuoso…",
+        "en": "Character: generous, stubborn, shy, reliable, touchy, brave, optimistic, lazy, sociable, conceited…"
+      },
+      "image": "img/it-b2-carattere.png"
+    },
+    {
+      "front": "Lessico illustrato: la città e il traffico",
+      "back": {
+        "es": "La ciudad y el tráfico: barrio, periferia, tráfico, zona peatonal, transporte público, obra, plaza, acera…",
+        "en": "City and traffic: district, outskirts, traffic, pedestrian zone, public transport, building site, square, pavement…"
+      },
+      "image": "img/it-b2-urbanistica.png"
+    },
+    {
+      "front": "Lessico illustrato: la gastronomia",
+      "back": {
+        "es": "La gastronomía: ingrediente, aliño, receta, cocción, entrante, guarnición, postre, especialidad, cata…",
+        "en": "Gastronomy: ingredient, dressing, recipe, cooking, starter, side dish, dessert, speciality, tasting…"
+      },
+      "image": "img/it-b2-gastronomia.png"
+    },
+    {
+      "front": "Lessico illustrato: lo sport e la competizione",
+      "back": {
+        "es": "El deporte y la competición: entrenador, partido, campeonato, derrota, victoria, empate, árbitro, aficionado…",
+        "en": "Sport and competition: coach, match, championship, defeat, victory, draw, referee, fan, table, medal…"
+      },
+      "image": "img/it-b2-sport.png"
+    },
+    {
+      "front": "Lessico illustrato: l’impresa e la gestione",
+      "back": {
+        "es": "La empresa y su gestión: firma, facturación, sede, proveedor, empleado, directivo, plazo, presupuesto, factura…",
+        "en": "Business and management: firm, turnover, head office, supplier, employee, manager, deadline, quote, invoice…"
+      },
+      "image": "img/it-b2-impresa.png"
+    }
+  ]
+}

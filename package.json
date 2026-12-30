@@ -1,0 +1,13 @@
+{
+  "name": "simplelingo",
+  "private": true,
+  "type": "module",
+  "description": "The web app lives in frontend/ (React + TypeScript + Vite); the server is Spring Boot. These scripts just forward to it.",
+  "scripts": {
+    "test:js": "npm --prefix frontend test",
+    "docs": "npm --prefix frontend run build:showcase"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

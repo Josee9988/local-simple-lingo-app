@@ -1,0 +1,376 @@
+{
+  "id": "it-a2-vita-quotidiana",
+  "language": "it",
+  "level": "A2",
+  "title": {
+    "es": "Italiano A2: Planes, invitaciones, salud y trabajo",
+    "en": "Italian A2: Plans, invitations, health and work"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Che cosa fai questo fine settimana?",
+      "back": {
+        "es": "¿Qué haces este fin de semana?",
+        "en": "What are you doing this weekend?"
+      }
+    },
+    {
+      "front": "Domani vado in montagna con degli amici.",
+      "back": {
+        "es": "Mañana voy a la montaña con unos amigos.",
+        "en": "Tomorrow I'm going to the mountains with some friends."
+      }
+    },
+    {
+      "front": "Vuoi venire con noi?",
+      "back": {
+        "es": "¿Quieres venir con nosotros?",
+        "en": "Do you want to come with us?"
+      }
+    },
+    {
+      "front": "Ti va di andare al cinema?",
+      "back": {
+        "es": "¿Te apetece ir al cine?",
+        "en": "Do you feel like going to the cinema?"
+      }
+    },
+    {
+      "front": "Volentieri, a che ora?",
+      "back": {
+        "es": "Con mucho gusto, ¿a qué hora?",
+        "en": "Gladly, at what time?"
+      }
+    },
+    {
+      "front": "Mi dispiace, non posso: ho un impegno.",
+      "back": {
+        "es": "Lo siento, no puedo: tengo un compromiso.",
+        "en": "I'm sorry, I can't: I have something on."
+      }
+    },
+    {
+      "front": "Che peccato! Magari un'altra volta.",
+      "back": {
+        "es": "¡Qué pena! Quizá otra vez.",
+        "en": "What a pity! Maybe another time."
+      }
+    },
+    {
+      "front": "Ti invito a cena sabato sera.",
+      "back": {
+        "es": "Te invito a cenar el sábado por la noche.",
+        "en": "I'm inviting you to dinner on Saturday night."
+      }
+    },
+    {
+      "front": "Che bella idea, grazie!",
+      "back": {
+        "es": "¡Qué buena idea, gracias!",
+        "en": "What a good idea, thank you!"
+      }
+    },
+    {
+      "front": "Porto io il dolce.",
+      "back": {
+        "es": "Yo llevo el postre.",
+        "en": "I'll bring the dessert."
+      }
+    },
+    {
+      "front": "Sto per uscire.",
+      "back": {
+        "es": "Estoy a punto de salir.",
+        "en": "I am about to go out."
+      }
+    },
+    {
+      "front": "Sto cucinando, ti richiamo dopo.",
+      "back": {
+        "es": "Estoy cocinando, te llamo luego.",
+        "en": "I'm cooking, I'll call you back later."
+      }
+    },
+    {
+      "front": "Che cosa stai facendo?",
+      "back": {
+        "es": "¿Qué estás haciendo?",
+        "en": "What are you doing?"
+      }
+    },
+    {
+      "front": "Pronto? Chi parla?",
+      "back": {
+        "es": "¿Diga? ¿Quién habla?",
+        "en": "Hello? Who is speaking?"
+      }
+    },
+    {
+      "front": "Sono Anna, c'è Marco?",
+      "back": {
+        "es": "Soy Anna, ¿está Marco?",
+        "en": "It's Anna, is Marco there?"
+      }
+    },
+    {
+      "front": "Un momento, glielo passo.",
+      "back": {
+        "es": "Un momento, se lo paso.",
+        "en": "One moment, I'll put him through."
+      }
+    },
+    {
+      "front": "Può richiamare più tardi?",
+      "back": {
+        "es": "¿Puede volver a llamar más tarde?",
+        "en": "Can you call back later?"
+      }
+    },
+    {
+      "front": "Ti mando un messaggio.",
+      "back": {
+        "es": "Te mando un mensaje.",
+        "en": "I'll send you a message."
+      }
+    },
+    {
+      "front": "Ho ricevuto la tua mail.",
+      "back": {
+        "es": "He recibido tu correo.",
+        "en": "I received your email."
+      }
+    },
+    {
+      "front": "Non c'è campo qui.",
+      "back": {
+        "es": "Aquí no hay cobertura.",
+        "en": "There's no signal here."
+      }
+    },
+    {
+      "front": "Ho il telefono scarico.",
+      "back": {
+        "es": "Tengo el móvil sin batería.",
+        "en": "My phone has run out of battery."
+      }
+    },
+    {
+      "front": "Non mi sento bene.",
+      "back": {
+        "es": "No me siento bien.",
+        "en": "I don't feel well."
+      }
+    },
+    {
+      "front": "Ho mal di gola e tossisco.",
+      "back": {
+        "es": "Me duele la garganta y toso.",
+        "en": "I have a sore throat and a cough."
+      }
+    },
+    {
+      "front": "Devo prendere un'aspirina.",
+      "back": {
+        "es": "Tengo que tomar una aspirina.",
+        "en": "I have to take an aspirin."
+      }
+    },
+    {
+      "front": "Il medico mi ha detto di riposare.",
+      "back": {
+        "es": "El médico me ha dicho que descanse.",
+        "en": "The doctor told me to rest."
+      }
+    },
+    {
+      "front": "Ho preso un appuntamento dal dentista.",
+      "back": {
+        "es": "He pedido cita con el dentista.",
+        "en": "I made an appointment with the dentist."
+      }
+    },
+    {
+      "front": "Mi fa male il ginocchio quando corro.",
+      "back": {
+        "es": "Me duele la rodilla cuando corro.",
+        "en": "My knee hurts when I run."
+      }
+    },
+    {
+      "front": "Dovresti bere più acqua.",
+      "back": {
+        "es": "Deberías beber más agua.",
+        "en": "You should drink more water."
+      }
+    },
+    {
+      "front": "Fa bene camminare ogni giorno.",
+      "back": {
+        "es": "Caminar cada día sienta bien.",
+        "en": "Walking every day is good for you."
+      }
+    },
+    {
+      "front": "Lavoro in un'azienda di informatica.",
+      "back": {
+        "es": "Trabajo en una empresa de informática.",
+        "en": "I work in an IT company."
+      }
+    },
+    {
+      "front": "Ho una riunione alle dieci.",
+      "back": {
+        "es": "Tengo una reunión a las diez.",
+        "en": "I have a meeting at ten."
+      }
+    },
+    {
+      "front": "Devo finire questo progetto entro venerdì.",
+      "back": {
+        "es": "Tengo que terminar este proyecto antes del viernes.",
+        "en": "I have to finish this project by Friday."
+      }
+    },
+    {
+      "front": "Il mio capo è molto esigente.",
+      "back": {
+        "es": "Mi jefe es muy exigente.",
+        "en": "My boss is very demanding."
+      }
+    },
+    {
+      "front": "Mi piace il mio lavoro, ma è stancante.",
+      "back": {
+        "es": "Me gusta mi trabajo, pero es cansado.",
+        "en": "I like my job, but it's tiring."
+      }
+    },
+    {
+      "front": "Domani sono in ferie.",
+      "back": {
+        "es": "Mañana estoy de vacaciones.",
+        "en": "I am on holiday tomorrow."
+      }
+    },
+    {
+      "front": "Lavoro da casa due giorni a settimana.",
+      "back": {
+        "es": "Trabajo desde casa dos días a la semana.",
+        "en": "I work from home two days a week."
+      }
+    },
+    {
+      "front": "Che cosa studi all'università?",
+      "back": {
+        "es": "¿Qué estudias en la universidad?",
+        "en": "What do you study at university?"
+      }
+    },
+    {
+      "front": "Studio ingegneria informatica.",
+      "back": {
+        "es": "Estudio ingeniería informática.",
+        "en": "I study computer engineering."
+      }
+    },
+    {
+      "front": "Ho un esame lunedì prossimo.",
+      "back": {
+        "es": "Tengo un examen el próximo lunes.",
+        "en": "I have an exam next Monday."
+      }
+    },
+    {
+      "front": "Sono molto nervoso, ma ho studiato tanto.",
+      "back": {
+        "es": "Estoy muy nervioso, pero he estudiado mucho.",
+        "en": "I am very nervous, but I have studied a lot."
+      }
+    },
+    {
+      "front": "In bocca al lupo! — Crepi!",
+      "back": {
+        "es": "¡Mucha suerte! — ¡Gracias!",
+        "en": "Good luck! — Thanks!"
+      }
+    },
+    {
+      "front": "Che tempo farà domani?",
+      "back": {
+        "es": "¿Qué tiempo hará mañana?",
+        "en": "What will the weather be like tomorrow?"
+      }
+    },
+    {
+      "front": "Dicono che nevicherà.",
+      "back": {
+        "es": "Dicen que nevará.",
+        "en": "They say it will snow."
+      }
+    },
+    {
+      "front": "C'è molto traffico stamattina.",
+      "back": {
+        "es": "Hay mucho tráfico esta mañana.",
+        "en": "There is a lot of traffic this morning."
+      }
+    },
+    {
+      "front": "Il treno è in ritardo.",
+      "back": {
+        "es": "El tren llega con retraso.",
+        "en": "The train is late."
+      }
+    },
+    {
+      "front": "Sono rimasto senza benzina.",
+      "back": {
+        "es": "Me he quedado sin gasolina.",
+        "en": "I have run out of petrol."
+      }
+    },
+    {
+      "front": "Dove posso parcheggiare?",
+      "back": {
+        "es": "¿Dónde puedo aparcar?",
+        "en": "Where can I park?"
+      }
+    },
+    {
+      "front": "Mi può dare una mano con la valigia?",
+      "back": {
+        "es": "¿Me puede echar una mano con la maleta?",
+        "en": "Can you give me a hand with my suitcase?"
+      }
+    },
+    {
+      "front": "Che bel posto! Ci torno sicuramente.",
+      "back": {
+        "es": "¡Qué sitio tan bonito! Seguro que vuelvo.",
+        "en": "What a lovely place! I will definitely come back."
+      }
+    },
+    {
+      "front": "Mi sono divertito moltissimo.",
+      "back": {
+        "es": "Me he divertido muchísimo.",
+        "en": "I had a great time."
+      }
+    },
+    {
+      "front": "Ti mando le foto stasera.",
+      "back": {
+        "es": "Te mando las fotos esta noche.",
+        "en": "I'll send you the photos tonight."
+      }
+    },
+    {
+      "front": "Non vedo l'ora di rivederti!",
+      "back": {
+        "es": "¡Tengo ganas de volver a verte!",
+        "en": "I can't wait to see you again!"
+      }
+    }
+  ]
+}

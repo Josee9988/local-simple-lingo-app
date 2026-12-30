@@ -1,0 +1,60 @@
+{
+  "id": "it-b2-schemi",
+  "language": "it",
+  "level": "B2",
+  "title": {
+    "es": "Italiano B2: Esquemas e imágenes: subjuntivo, pasado remoto y discurso indirecto",
+    "en": "Italian B2: Charts and pictures: subjunctive, remote past and reported speech"
+  },
+  "about": "Original grammar and vocabulary pictures drawn for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Il congiuntivo imperfetto",
+      "back": {
+        "es": "Subjuntivo imperfecto: -assi, -essi, -issi sobre la raíz del imperfecto, con los irregulares (essere, fare, dire, dare, stare, bere) y cuándo se usa.",
+        "en": "Imperfect subjunctive: -assi, -essi, -issi on the imperfect stem, with the irregular verbs (essere, fare, dire, dare, stare, bere) and when it is used."
+      },
+      "image": "img/it-b2-congiuntivo-imperfetto-schema.png"
+    },
+    {
+      "front": "La concordanza dei tempi con il congiuntivo",
+      "back": {
+        "es": "Qué tiempo del subjuntivo va según el verbo principal y si la acción es contemporánea, anterior o posterior.",
+        "en": "Which subjunctive tense to use depending on the main verb and whether the action is simultaneous, earlier or later."
+      },
+      "image": "img/it-b2-concordanza-dei-tempi.png"
+    },
+    {
+      "front": "Il passato remoto",
+      "back": {
+        "es": "Pretérito remoto: terminaciones -ai/-ei/-ii, sus verbos irregulares más comunes y su uso en narraciones, historia y literatura.",
+        "en": "Remote past: endings -ai/-ei/-ii, its most common irregular verbs and its use in narration, history and literature."
+      },
+      "image": "img/it-b2-passato-remoto-schema.png"
+    },
+    {
+      "front": "Il passivo e il gerundio",
+      "back": {
+        "es": "Voz pasiva (essere / venire / andare + participio, «si» pasivante) y gerundio presente y pasado, incluido «stare + gerundio».",
+        "en": "Passive voice (essere / venire / andare + participle, passive \"si\") and the present and past gerund, including \"stare + gerund\"."
+      },
+      "image": "img/it-b2-passivo-gerundio-schema.png"
+    },
+    {
+      "front": "I connettivi e il congiuntivo",
+      "back": {
+        "es": "Conectores por función (causa, concesión, consecuencia, contraste, finalidad, condición) y cuáles exigen subjuntivo.",
+        "en": "Connectors by function (cause, concession, consequence, contrast, purpose, condition) and which ones require the subjunctive."
+      },
+      "image": "img/it-b2-connettivi-schema.png"
+    },
+    {
+      "front": "Dal discorso diretto all’indiretto",
+      "back": {
+        "es": "Cambios al pasar a estilo indirecto cuando el verbo introductorio está en pasado: tiempos verbales y expresiones de tiempo y lugar.",
+        "en": "Changes when reporting speech after a past reporting verb: verb tenses and time and place expressions."
+      },
+      "image": "img/it-b2-discorso-indiretto-schema.png"
+    }
+  ]
+}

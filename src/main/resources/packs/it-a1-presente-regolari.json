@@ -1,0 +1,376 @@
+{
+  "id": "it-a1-presente-regolari",
+  "language": "it",
+  "level": "A1",
+  "title": {
+    "es": "Italiano A1: Presente: verbos regulares",
+    "en": "Italian A1: Present tense: regular verbs"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "parlare · presente",
+      "back": {
+        "es": "parlo, parli, parla, parliamo, parlate, parlano  —  hablar · presente",
+        "en": "parlo, parli, parla, parliamo, parlate, parlano  —  to speak · present"
+      }
+    },
+    {
+      "front": "mangiare · presente",
+      "back": {
+        "es": "mangio, mangi, mangia, mangiamo, mangiate, mangiano  —  comer · presente",
+        "en": "mangio, mangi, mangia, mangiamo, mangiate, mangiano  —  to eat · present"
+      }
+    },
+    {
+      "front": "abitare · presente",
+      "back": {
+        "es": "abito, abiti, abita, abitiamo, abitate, abitano  —  vivir (en un lugar) · presente",
+        "en": "abito, abiti, abita, abitiamo, abitate, abitano  —  to live (somewhere) · present"
+      }
+    },
+    {
+      "front": "lavorare · presente",
+      "back": {
+        "es": "lavoro, lavori, lavora, lavoriamo, lavorate, lavorano  —  trabajar · presente",
+        "en": "lavoro, lavori, lavora, lavoriamo, lavorate, lavorano  —  to work · present"
+      }
+    },
+    {
+      "front": "studiare · presente",
+      "back": {
+        "es": "studio, studi, studia, studiamo, studiate, studiano  —  estudiar · presente",
+        "en": "studio, studi, studia, studiamo, studiate, studiano  —  to study · present"
+      }
+    },
+    {
+      "front": "comprare · presente",
+      "back": {
+        "es": "compro, compri, compra, compriamo, comprate, comprano  —  comprar · presente",
+        "en": "compro, compri, compra, compriamo, comprate, comprano  —  to buy · present"
+      }
+    },
+    {
+      "front": "cercare · presente",
+      "back": {
+        "es": "cerco, cerchi, cerca, cerchiamo, cercate, cercano  —  buscar · presente",
+        "en": "cerco, cerchi, cerca, cerchiamo, cercate, cercano  —  to look for · present"
+      }
+    },
+    {
+      "front": "pagare · presente",
+      "back": {
+        "es": "pago, paghi, paga, paghiamo, pagate, pagano  —  pagar · presente",
+        "en": "pago, paghi, paga, paghiamo, pagate, pagano  —  to pay · present"
+      }
+    },
+    {
+      "front": "cominciare · presente",
+      "back": {
+        "es": "comincio, cominci, comincia, cominciamo, cominciate, cominciano  —  empezar · presente",
+        "en": "comincio, cominci, comincia, cominciamo, cominciate, cominciano  —  to begin · present"
+      }
+    },
+    {
+      "front": "arrivare · presente",
+      "back": {
+        "es": "arrivo, arrivi, arriva, arriviamo, arrivate, arrivano  —  llegar · presente",
+        "en": "arrivo, arrivi, arriva, arriviamo, arrivate, arrivano  —  to arrive · present"
+      }
+    },
+    {
+      "front": "tornare · presente",
+      "back": {
+        "es": "torno, torni, torna, torniamo, tornate, tornano  —  volver · presente",
+        "en": "torno, torni, torna, torniamo, tornate, tornano  —  to return · present"
+      }
+    },
+    {
+      "front": "entrare · presente",
+      "back": {
+        "es": "entro, entri, entra, entriamo, entrate, entrano  —  entrar · presente",
+        "en": "entro, entri, entra, entriamo, entrate, entrano  —  to enter · present"
+      }
+    },
+    {
+      "front": "amare · presente",
+      "back": {
+        "es": "amo, ami, ama, amiamo, amate, amano  —  amar · presente",
+        "en": "amo, ami, ama, amiamo, amate, amano  —  to love · present"
+      }
+    },
+    {
+      "front": "ascoltare · presente",
+      "back": {
+        "es": "ascolto, ascolti, ascolta, ascoltiamo, ascoltate, ascoltano  —  escuchar · presente",
+        "en": "ascolto, ascolti, ascolta, ascoltiamo, ascoltate, ascoltano  —  to listen · present"
+      }
+    },
+    {
+      "front": "guardare · presente",
+      "back": {
+        "es": "guardo, guardi, guarda, guardiamo, guardate, guardano  —  mirar · presente",
+        "en": "guardo, guardi, guarda, guardiamo, guardate, guardano  —  to watch · present"
+      }
+    },
+    {
+      "front": "aspettare · presente",
+      "back": {
+        "es": "aspetto, aspetti, aspetta, aspettiamo, aspettate, aspettano  —  esperar · presente",
+        "en": "aspetto, aspetti, aspetta, aspettiamo, aspettate, aspettano  —  to wait · present"
+      }
+    },
+    {
+      "front": "chiamare · presente",
+      "back": {
+        "es": "chiamo, chiami, chiama, chiamiamo, chiamate, chiamano  —  llamar · presente",
+        "en": "chiamo, chiami, chiama, chiamiamo, chiamate, chiamano  —  to call · present"
+      }
+    },
+    {
+      "front": "cantare · presente",
+      "back": {
+        "es": "canto, canti, canta, cantiamo, cantate, cantano  —  cantar · presente",
+        "en": "canto, canti, canta, cantiamo, cantate, cantano  —  to sing · present"
+      }
+    },
+    {
+      "front": "ballare · presente",
+      "back": {
+        "es": "ballo, balli, balla, balliamo, ballate, ballano  —  bailar · presente",
+        "en": "ballo, balli, balla, balliamo, ballate, ballano  —  to dance · present"
+      }
+    },
+    {
+      "front": "giocare · presente",
+      "back": {
+        "es": "gioco, giochi, gioca, giochiamo, giocate, giocano  —  jugar · presente",
+        "en": "gioco, giochi, gioca, giochiamo, giocate, giocano  —  to play · present"
+      }
+    },
+    {
+      "front": "viaggiare · presente",
+      "back": {
+        "es": "viaggio, viaggi, viaggia, viaggiamo, viaggiate, viaggiano  —  viajar · presente",
+        "en": "viaggio, viaggi, viaggia, viaggiamo, viaggiate, viaggiano  —  to travel · present"
+      }
+    },
+    {
+      "front": "cucinare · presente",
+      "back": {
+        "es": "cucino, cucini, cucina, cuciniamo, cucinate, cucinano  —  cocinar · presente",
+        "en": "cucino, cucini, cucina, cuciniamo, cucinate, cucinano  —  to cook · present"
+      }
+    },
+    {
+      "front": "pensare · presente",
+      "back": {
+        "es": "penso, pensi, pensa, pensiamo, pensate, pensano  —  pensar · presente",
+        "en": "penso, pensi, pensa, pensiamo, pensate, pensano  —  to think · present"
+      }
+    },
+    {
+      "front": "trovare · presente",
+      "back": {
+        "es": "trovo, trovi, trova, troviamo, trovate, trovano  —  encontrar · presente",
+        "en": "trovo, trovi, trova, troviamo, trovate, trovano  —  to find · present"
+      }
+    },
+    {
+      "front": "usare · presente",
+      "back": {
+        "es": "uso, usi, usa, usiamo, usate, usano  —  usar · presente",
+        "en": "uso, usi, usa, usiamo, usate, usano  —  to use · present"
+      }
+    },
+    {
+      "front": "aiutare · presente",
+      "back": {
+        "es": "aiuto, aiuti, aiuta, aiutiamo, aiutate, aiutano  —  ayudar · presente",
+        "en": "aiuto, aiuti, aiuta, aiutiamo, aiutate, aiutano  —  to help · present"
+      }
+    },
+    {
+      "front": "credere · presente",
+      "back": {
+        "es": "credo, credi, crede, crediamo, credete, credono  —  creer · presente",
+        "en": "credo, credi, crede, crediamo, credete, credono  —  to believe · present"
+      }
+    },
+    {
+      "front": "vendere · presente",
+      "back": {
+        "es": "vendo, vendi, vende, vendiamo, vendete, vendono  —  vender · presente",
+        "en": "vendo, vendi, vende, vendiamo, vendete, vendono  —  to sell · present"
+      }
+    },
+    {
+      "front": "ricevere · presente",
+      "back": {
+        "es": "ricevo, ricevi, riceve, riceviamo, ricevete, ricevono  —  recibir · presente",
+        "en": "ricevo, ricevi, riceve, riceviamo, ricevete, ricevono  —  to receive · present"
+      }
+    },
+    {
+      "front": "ripetere · presente",
+      "back": {
+        "es": "ripeto, ripeti, ripete, ripetiamo, ripetete, ripetono  —  repetir · presente",
+        "en": "ripeto, ripeti, ripete, ripetiamo, ripetete, ripetono  —  to repeat · present"
+      }
+    },
+    {
+      "front": "vivere · presente",
+      "back": {
+        "es": "vivo, vivi, vive, viviamo, vivete, vivono  —  vivir · presente",
+        "en": "vivo, vivi, vive, viviamo, vivete, vivono  —  to live · present"
+      }
+    },
+    {
+      "front": "chiudere · presente",
+      "back": {
+        "es": "chiudo, chiudi, chiude, chiudiamo, chiudete, chiudono  —  cerrar · presente",
+        "en": "chiudo, chiudi, chiude, chiudiamo, chiudete, chiudono  —  to close · present"
+      }
+    },
+    {
+      "front": "scrivere · presente",
+      "back": {
+        "es": "scrivo, scrivi, scrive, scriviamo, scrivete, scrivono  —  escribir · presente",
+        "en": "scrivo, scrivi, scrive, scriviamo, scrivete, scrivono  —  to write · present"
+      }
+    },
+    {
+      "front": "leggere · presente",
+      "back": {
+        "es": "leggo, leggi, legge, leggiamo, leggete, leggono  —  leer · presente",
+        "en": "leggo, leggi, legge, leggiamo, leggete, leggono  —  to read · present"
+      }
+    },
+    {
+      "front": "prendere · presente",
+      "back": {
+        "es": "prendo, prendi, prende, prendiamo, prendete, prendono  —  coger / tomar · presente",
+        "en": "prendo, prendi, prende, prendiamo, prendete, prendono  —  to take · present"
+      }
+    },
+    {
+      "front": "mettere · presente",
+      "back": {
+        "es": "metto, metti, mette, mettiamo, mettete, mettono  —  poner / meter · presente",
+        "en": "metto, metti, mette, mettiamo, mettete, mettono  —  to put · present"
+      }
+    },
+    {
+      "front": "vedere · presente",
+      "back": {
+        "es": "vedo, vedi, vede, vediamo, vedete, vedono  —  ver · presente",
+        "en": "vedo, vedi, vede, vediamo, vedete, vedono  —  to see · present"
+      }
+    },
+    {
+      "front": "correre · presente",
+      "back": {
+        "es": "corro, corri, corre, corriamo, correte, corrono  —  correr · presente",
+        "en": "corro, corri, corre, corriamo, correte, corrono  —  to run · present"
+      }
+    },
+    {
+      "front": "dormire · presente",
+      "back": {
+        "es": "dormo, dormi, dorme, dormiamo, dormite, dormono  —  dormir · presente",
+        "en": "dormo, dormi, dorme, dormiamo, dormite, dormono  —  to sleep · present"
+      }
+    },
+    {
+      "front": "partire · presente",
+      "back": {
+        "es": "parto, parti, parte, partiamo, partite, partono  —  salir / partir · presente",
+        "en": "parto, parti, parte, partiamo, partite, partono  —  to leave · present"
+      }
+    },
+    {
+      "front": "sentire · presente",
+      "back": {
+        "es": "sento, senti, sente, sentiamo, sentite, sentono  —  oír / sentir · presente",
+        "en": "sento, senti, sente, sentiamo, sentite, sentono  —  to hear / to feel · present"
+      }
+    },
+    {
+      "front": "seguire · presente",
+      "back": {
+        "es": "seguo, segui, segue, seguiamo, seguite, seguono  —  seguir · presente",
+        "en": "seguo, segui, segue, seguiamo, seguite, seguono  —  to follow · present"
+      }
+    },
+    {
+      "front": "servire · presente",
+      "back": {
+        "es": "servo, servi, serve, serviamo, servite, servono  —  servir · presente",
+        "en": "servo, servi, serve, serviamo, servite, servono  —  to serve / to be needed · present"
+      }
+    },
+    {
+      "front": "aprire · presente",
+      "back": {
+        "es": "apro, apri, apre, apriamo, aprite, aprono  —  abrir · presente",
+        "en": "apro, apri, apre, apriamo, aprite, aprono  —  to open · present"
+      }
+    },
+    {
+      "front": "vestire · presente",
+      "back": {
+        "es": "vesto, vesti, veste, vestiamo, vestite, vestono  —  vestir · presente",
+        "en": "vesto, vesti, veste, vestiamo, vestite, vestono  —  to dress · present"
+      }
+    },
+    {
+      "front": "offrire · presente",
+      "back": {
+        "es": "offro, offri, offre, offriamo, offrite, offrono  —  ofrecer · presente",
+        "en": "offro, offri, offre, offriamo, offrite, offrono  —  to offer · present"
+      }
+    },
+    {
+      "front": "capire · presente",
+      "back": {
+        "es": "capisco, capisci, capisce, capiamo, capite, capiscono  —  entender · presente",
+        "en": "capisco, capisci, capisce, capiamo, capite, capiscono  —  to understand · present"
+      }
+    },
+    {
+      "front": "finire · presente",
+      "back": {
+        "es": "finisco, finisci, finisce, finiamo, finite, finiscono  —  terminar · presente",
+        "en": "finisco, finisci, finisce, finiamo, finite, finiscono  —  to finish · present"
+      }
+    },
+    {
+      "front": "preferire · presente",
+      "back": {
+        "es": "preferisco, preferisci, preferisce, preferiamo, preferite, preferiscono  —  preferir · presente",
+        "en": "preferisco, preferisci, preferisce, preferiamo, preferite, preferiscono  —  to prefer · present"
+      }
+    },
+    {
+      "front": "pulire · presente",
+      "back": {
+        "es": "pulisco, pulisci, pulisce, puliamo, pulite, puliscono  —  limpiar · presente",
+        "en": "pulisco, pulisci, pulisce, puliamo, pulite, puliscono  —  to clean · present"
+      }
+    },
+    {
+      "front": "spedire · presente",
+      "back": {
+        "es": "spedisco, spedisci, spedisce, spediamo, spedite, spediscono  —  enviar · presente",
+        "en": "spedisco, spedisci, spedisce, spediamo, spedite, spediscono  —  to send · present"
+      }
+    },
+    {
+      "front": "costruire · presente",
+      "back": {
+        "es": "costruisco, costruisci, costruisce, costruiamo, costruite, costruiscono  —  construir · presente",
+        "en": "costruisco, costruisci, costruisce, costruiamo, costruite, costruiscono  —  to build · present"
+      }
+    }
+  ]
+}

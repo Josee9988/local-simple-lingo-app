@@ -1,0 +1,270 @@
+{
+  "id": "en-b1-work-opinions",
+  "language": "en",
+  "level": "B1",
+  "title": {
+    "es": "Inglés B1: trabajo y opiniones",
+    "en": "English B1: work and opinions"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "work",
+      "back": {
+        "es": "trabajo"
+      }
+    },
+    {
+      "front": "company",
+      "back": {
+        "es": "empresa"
+      }
+    },
+    {
+      "front": "job interview",
+      "back": {
+        "es": "entrevista de trabajo"
+      }
+    },
+    {
+      "front": "salary",
+      "back": {
+        "es": "sueldo"
+      }
+    },
+    {
+      "front": "contract",
+      "back": {
+        "es": "contrato"
+      }
+    },
+    {
+      "front": "boss",
+      "back": {
+        "es": "jefe"
+      }
+    },
+    {
+      "front": "meeting",
+      "back": {
+        "es": "reunión"
+      }
+    },
+    {
+      "front": "deadline",
+      "back": {
+        "es": "fecha límite"
+      }
+    },
+    {
+      "front": "experience",
+      "back": {
+        "es": "experiencia"
+      }
+    },
+    {
+      "front": "to hire",
+      "back": {
+        "es": "contratar"
+      }
+    },
+    {
+      "front": "to resign",
+      "back": {
+        "es": "dimitir"
+      }
+    },
+    {
+      "front": "to earn",
+      "back": {
+        "es": "ganar (dinero)"
+      }
+    },
+    {
+      "front": "project",
+      "back": {
+        "es": "proyecto"
+      }
+    },
+    {
+      "front": "client",
+      "back": {
+        "es": "cliente"
+      }
+    },
+    {
+      "front": "holiday",
+      "back": {
+        "es": "vacaciones"
+      }
+    },
+    {
+      "front": "unemployment",
+      "back": {
+        "es": "desempleo"
+      }
+    },
+    {
+      "front": "university",
+      "back": {
+        "es": "universidad"
+      }
+    },
+    {
+      "front": "exam",
+      "back": {
+        "es": "examen"
+      }
+    },
+    {
+      "front": "to teach",
+      "back": {
+        "es": "enseñar"
+      }
+    },
+    {
+      "front": "however",
+      "back": {
+        "es": "sin embargo"
+      }
+    },
+    {
+      "front": "therefore",
+      "back": {
+        "es": "por lo tanto"
+      }
+    },
+    {
+      "front": "moreover",
+      "back": {
+        "es": "además"
+      }
+    },
+    {
+      "front": "in fact",
+      "back": {
+        "es": "de hecho"
+      }
+    },
+    {
+      "front": "unfortunately",
+      "back": {
+        "es": "por desgracia"
+      }
+    },
+    {
+      "front": "fortunately",
+      "back": {
+        "es": "por suerte"
+      }
+    },
+    {
+      "front": "maybe",
+      "back": {
+        "es": "quizás"
+      }
+    },
+    {
+      "front": "probably",
+      "back": {
+        "es": "probablemente"
+      }
+    },
+    {
+      "front": "usually",
+      "back": {
+        "es": "normalmente"
+      }
+    },
+    {
+      "front": "above all",
+      "back": {
+        "es": "sobre todo"
+      }
+    },
+    {
+      "front": "that is",
+      "back": {
+        "es": "es decir"
+      }
+    },
+    {
+      "front": "for example",
+      "back": {
+        "es": "por ejemplo"
+      }
+    },
+    {
+      "front": "in my opinion",
+      "back": {
+        "es": "en mi opinión"
+      }
+    },
+    {
+      "front": "I think that…",
+      "back": {
+        "es": "creo que…"
+      }
+    },
+    {
+      "front": "it depends",
+      "back": {
+        "es": "depende"
+      }
+    },
+    {
+      "front": "actually",
+      "back": {
+        "es": "en realidad"
+      }
+    },
+    {
+      "front": "first of all",
+      "back": {
+        "es": "en primer lugar"
+      }
+    },
+    {
+      "front": "finally",
+      "back": {
+        "es": "por fin"
+      }
+    },
+    {
+      "front": "although",
+      "back": {
+        "es": "aunque"
+      }
+    },
+    {
+      "front": "while",
+      "back": {
+        "es": "mientras"
+      }
+    },
+    {
+      "front": "because",
+      "back": {
+        "es": "porque"
+      }
+    },
+    {
+      "front": "so that",
+      "back": {
+        "es": "para que"
+      }
+    },
+    {
+      "front": "despite",
+      "back": {
+        "es": "a pesar de"
+      }
+    },
+    {
+      "front": "as soon as",
+      "back": {
+        "es": "en cuanto"
+      }
+    }
+  ]
+}

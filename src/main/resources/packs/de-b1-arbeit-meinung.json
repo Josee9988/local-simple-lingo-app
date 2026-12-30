@@ -1,0 +1,306 @@
+{
+  "id": "de-b1-arbeit-meinung",
+  "language": "de",
+  "level": "B1",
+  "title": {
+    "es": "Alemán B1: trabajo y opiniones",
+    "en": "German B1: work and opinions"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "die Arbeit",
+      "back": {
+        "es": "el trabajo",
+        "en": "work"
+      }
+    },
+    {
+      "front": "die Firma",
+      "back": {
+        "es": "la empresa",
+        "en": "company"
+      }
+    },
+    {
+      "front": "das Vorstellungsgespräch",
+      "back": {
+        "es": "la entrevista de trabajo",
+        "en": "job interview"
+      }
+    },
+    {
+      "front": "das Gehalt",
+      "back": {
+        "es": "el sueldo",
+        "en": "salary"
+      }
+    },
+    {
+      "front": "der Vertrag",
+      "back": {
+        "es": "el contrato",
+        "en": "contract"
+      }
+    },
+    {
+      "front": "der Chef",
+      "back": {
+        "es": "el jefe",
+        "en": "boss"
+      }
+    },
+    {
+      "front": "die Besprechung",
+      "back": {
+        "es": "la reunión",
+        "en": "meeting"
+      }
+    },
+    {
+      "front": "die Frist",
+      "back": {
+        "es": "el plazo",
+        "en": "deadline"
+      }
+    },
+    {
+      "front": "die Erfahrung",
+      "back": {
+        "es": "la experiencia",
+        "en": "experience"
+      }
+    },
+    {
+      "front": "einstellen",
+      "back": {
+        "es": "contratar",
+        "en": "to hire"
+      }
+    },
+    {
+      "front": "kündigen",
+      "back": {
+        "es": "dimitir / despedir",
+        "en": "to resign / to dismiss"
+      }
+    },
+    {
+      "front": "verdienen",
+      "back": {
+        "es": "ganar (dinero)",
+        "en": "to earn"
+      }
+    },
+    {
+      "front": "das Projekt",
+      "back": {
+        "es": "el proyecto",
+        "en": "project"
+      }
+    },
+    {
+      "front": "der Kunde",
+      "back": {
+        "es": "el cliente",
+        "en": "client"
+      }
+    },
+    {
+      "front": "der Urlaub",
+      "back": {
+        "es": "las vacaciones",
+        "en": "holiday"
+      }
+    },
+    {
+      "front": "die Arbeitslosigkeit",
+      "back": {
+        "es": "el desempleo",
+        "en": "unemployment"
+      }
+    },
+    {
+      "front": "die Universität",
+      "back": {
+        "es": "la universidad",
+        "en": "university"
+      }
+    },
+    {
+      "front": "die Prüfung",
+      "back": {
+        "es": "el examen",
+        "en": "exam"
+      }
+    },
+    {
+      "front": "unterrichten",
+      "back": {
+        "es": "enseñar",
+        "en": "to teach"
+      }
+    },
+    {
+      "front": "aber",
+      "back": {
+        "es": "pero",
+        "en": "but"
+      }
+    },
+    {
+      "front": "trotzdem",
+      "back": {
+        "es": "a pesar de eso",
+        "en": "nevertheless"
+      }
+    },
+    {
+      "front": "deshalb",
+      "back": {
+        "es": "por eso",
+        "en": "therefore"
+      }
+    },
+    {
+      "front": "außerdem",
+      "back": {
+        "es": "además",
+        "en": "besides"
+      }
+    },
+    {
+      "front": "tatsächlich",
+      "back": {
+        "es": "de hecho",
+        "en": "indeed"
+      }
+    },
+    {
+      "front": "leider",
+      "back": {
+        "es": "por desgracia",
+        "en": "unfortunately"
+      }
+    },
+    {
+      "front": "zum Glück",
+      "back": {
+        "es": "por suerte",
+        "en": "luckily"
+      }
+    },
+    {
+      "front": "vielleicht",
+      "back": {
+        "es": "quizás",
+        "en": "maybe"
+      }
+    },
+    {
+      "front": "wahrscheinlich",
+      "back": {
+        "es": "probablemente",
+        "en": "probably"
+      }
+    },
+    {
+      "front": "normalerweise",
+      "back": {
+        "es": "normalmente",
+        "en": "usually"
+      }
+    },
+    {
+      "front": "vor allem",
+      "back": {
+        "es": "sobre todo",
+        "en": "above all"
+      }
+    },
+    {
+      "front": "das heißt",
+      "back": {
+        "es": "es decir",
+        "en": "that is"
+      }
+    },
+    {
+      "front": "zum Beispiel",
+      "back": {
+        "es": "por ejemplo",
+        "en": "for example"
+      }
+    },
+    {
+      "front": "meiner Meinung nach",
+      "back": {
+        "es": "en mi opinión",
+        "en": "in my opinion"
+      }
+    },
+    {
+      "front": "ich glaube, dass…",
+      "back": {
+        "es": "creo que…",
+        "en": "I believe that…"
+      }
+    },
+    {
+      "front": "es kommt darauf an",
+      "back": {
+        "es": "depende",
+        "en": "it depends"
+      }
+    },
+    {
+      "front": "eigentlich",
+      "back": {
+        "es": "en realidad",
+        "en": "actually"
+      }
+    },
+    {
+      "front": "zuerst",
+      "back": {
+        "es": "primero",
+        "en": "first"
+      }
+    },
+    {
+      "front": "schließlich",
+      "back": {
+        "es": "por fin",
+        "en": "finally"
+      }
+    },
+    {
+      "front": "obwohl",
+      "back": {
+        "es": "aunque",
+        "en": "although"
+      }
+    },
+    {
+      "front": "während",
+      "back": {
+        "es": "mientras",
+        "en": "while"
+      }
+    },
+    {
+      "front": "weil",
+      "back": {
+        "es": "porque",
+        "en": "because"
+      }
+    },
+    {
+      "front": "damit",
+      "back": {
+        "es": "para que",
+        "en": "so that"
+      }
+    }
+  ]
+}

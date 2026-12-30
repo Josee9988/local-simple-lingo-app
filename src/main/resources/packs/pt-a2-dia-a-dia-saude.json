@@ -1,0 +1,285 @@
+{
+  "id": "pt-a2-dia-a-dia-saude",
+  "language": "pt",
+  "level": "A2",
+  "title": {
+    "es": "Portugués A2: rutina diaria y salud",
+    "en": "Portuguese A2: daily routine and health"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "acordar",
+      "back": {
+        "es": "despertarse",
+        "en": "to wake up"
+      }
+    },
+    {
+      "front": "levantar-se",
+      "back": {
+        "es": "levantarse",
+        "en": "to get up"
+      }
+    },
+    {
+      "front": "lavar-se",
+      "back": {
+        "es": "lavarse",
+        "en": "to wash"
+      }
+    },
+    {
+      "front": "vestir-se",
+      "back": {
+        "es": "vestirse",
+        "en": "to get dressed"
+      }
+    },
+    {
+      "front": "tomar banho",
+      "back": {
+        "es": "ducharse / bañarse",
+        "en": "to take a shower"
+      }
+    },
+    {
+      "front": "tomar o pequeno-almoço",
+      "back": {
+        "es": "desayunar",
+        "en": "to have breakfast"
+      }
+    },
+    {
+      "front": "voltar",
+      "back": {
+        "es": "volver",
+        "en": "to come back"
+      }
+    },
+    {
+      "front": "cozinhar",
+      "back": {
+        "es": "cocinar",
+        "en": "to cook"
+      }
+    },
+    {
+      "front": "limpar",
+      "back": {
+        "es": "limpiar",
+        "en": "to clean"
+      }
+    },
+    {
+      "front": "fazer compras",
+      "back": {
+        "es": "hacer la compra",
+        "en": "to go shopping"
+      }
+    },
+    {
+      "front": "descansar",
+      "back": {
+        "es": "descansar",
+        "en": "to rest"
+      }
+    },
+    {
+      "front": "deitar-se",
+      "back": {
+        "es": "acostarse",
+        "en": "to go to bed"
+      }
+    },
+    {
+      "front": "adormecer",
+      "back": {
+        "es": "dormirse",
+        "en": "to fall asleep"
+      }
+    },
+    {
+      "front": "o fim de semana",
+      "back": {
+        "es": "el fin de semana",
+        "en": "weekend"
+      }
+    },
+    {
+      "front": "o tempo livre",
+      "back": {
+        "es": "el tiempo libre",
+        "en": "free time"
+      }
+    },
+    {
+      "front": "passear",
+      "back": {
+        "es": "pasear",
+        "en": "to go for a walk"
+      }
+    },
+    {
+      "front": "fazer desporto",
+      "back": {
+        "es": "hacer deporte (Portugal)",
+        "en": "to do sport (Portugal)"
+      }
+    },
+    {
+      "front": "cantar",
+      "back": {
+        "es": "cantar",
+        "en": "to sing"
+      }
+    },
+    {
+      "front": "dançar",
+      "back": {
+        "es": "bailar",
+        "en": "to dance"
+      }
+    },
+    {
+      "front": "o corpo",
+      "back": {
+        "es": "el cuerpo",
+        "en": "body"
+      }
+    },
+    {
+      "front": "a cabeça",
+      "back": {
+        "es": "la cabeza",
+        "en": "head"
+      }
+    },
+    {
+      "front": "o olho",
+      "back": {
+        "es": "el ojo",
+        "en": "eye"
+      }
+    },
+    {
+      "front": "a orelha",
+      "back": {
+        "es": "la oreja",
+        "en": "ear"
+      }
+    },
+    {
+      "front": "o nariz",
+      "back": {
+        "es": "la nariz",
+        "en": "nose"
+      }
+    },
+    {
+      "front": "a boca",
+      "back": {
+        "es": "la boca",
+        "en": "mouth"
+      }
+    },
+    {
+      "front": "o dente",
+      "back": {
+        "es": "el diente",
+        "en": "tooth"
+      }
+    },
+    {
+      "front": "a mão",
+      "back": {
+        "es": "la mano",
+        "en": "hand"
+      }
+    },
+    {
+      "front": "o braço",
+      "back": {
+        "es": "el brazo",
+        "en": "arm"
+      }
+    },
+    {
+      "front": "a perna",
+      "back": {
+        "es": "la pierna",
+        "en": "leg"
+      }
+    },
+    {
+      "front": "o pé",
+      "back": {
+        "es": "el pie",
+        "en": "foot"
+      }
+    },
+    {
+      "front": "as costas",
+      "back": {
+        "es": "la espalda",
+        "en": "back"
+      }
+    },
+    {
+      "front": "a barriga",
+      "back": {
+        "es": "la barriga",
+        "en": "belly"
+      }
+    },
+    {
+      "front": "o coração",
+      "back": {
+        "es": "el corazón",
+        "en": "heart"
+      }
+    },
+    {
+      "front": "o médico",
+      "back": {
+        "es": "el médico",
+        "en": "doctor"
+      }
+    },
+    {
+      "front": "a febre",
+      "back": {
+        "es": "la fiebre",
+        "en": "fever"
+      }
+    },
+    {
+      "front": "a constipação",
+      "back": {
+        "es": "el resfriado (Portugal)",
+        "en": "cold (Portugal)"
+      }
+    },
+    {
+      "front": "a tosse",
+      "back": {
+        "es": "la tos",
+        "en": "cough"
+      }
+    },
+    {
+      "front": "dói-me a cabeça",
+      "back": {
+        "es": "me duele la cabeza",
+        "en": "I have a headache"
+      }
+    },
+    {
+      "front": "estou cansado",
+      "back": {
+        "es": "estoy cansado",
+        "en": "I'm tired"
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[Unit]
+Description=SimpleLingo: daily review reminder
+
+[Service]
+Type=oneshot
+ExecStart="@SCRIPT@"
+# the script ends right after opening the browser: do not take the browser down with it
+KillMode=process
+TimeoutStartSec=400

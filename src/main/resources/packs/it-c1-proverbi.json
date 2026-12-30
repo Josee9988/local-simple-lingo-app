@@ -1,0 +1,376 @@
+{
+  "id": "it-c1-proverbi",
+  "language": "it",
+  "level": "C1",
+  "title": {
+    "es": "Italiano C1: Proverbios italianos (I)",
+    "en": "Italian C1: Italian proverbs (I)"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Chi va piano va sano e va lontano.",
+      "back": {
+        "es": "Quien va despacio va sano y lejos.",
+        "en": "Slow and steady wins the race."
+      }
+    },
+    {
+      "front": "Chi ben comincia è a metà dell'opera.",
+      "back": {
+        "es": "Quien bien empieza tiene la mitad hecha.",
+        "en": "Well begun is half done."
+      }
+    },
+    {
+      "front": "Chi la dura la vince.",
+      "back": {
+        "es": "Quien persevera, triunfa.",
+        "en": "He who persists wins."
+      }
+    },
+    {
+      "front": "Chi trova un amico trova un tesoro.",
+      "back": {
+        "es": "Quien encuentra un amigo encuentra un tesoro.",
+        "en": "A friend in need is a friend indeed (lit. he who finds a friend finds a treasure)."
+      }
+    },
+    {
+      "front": "Il lupo perde il pelo ma non il vizio.",
+      "back": {
+        "es": "El lobo pierde el pelo pero no las mañas.",
+        "en": "A leopard can't change its spots."
+      }
+    },
+    {
+      "front": "Can che abbaia non morde.",
+      "back": {
+        "es": "Perro ladrador, poco mordedor.",
+        "en": "His bark is worse than his bite."
+      }
+    },
+    {
+      "front": "Chi si somiglia si piglia.",
+      "back": {
+        "es": "Dios los cría y ellos se juntan.",
+        "en": "Birds of a feather flock together."
+      }
+    },
+    {
+      "front": "Ride bene chi ride ultimo.",
+      "back": {
+        "es": "Quien ríe el último ríe mejor.",
+        "en": "He who laughs last laughs longest."
+      }
+    },
+    {
+      "front": "Rosso di sera, bel tempo si spera.",
+      "back": {
+        "es": "Cielo rojo al anochecer, buen tiempo al amanecer.",
+        "en": "Red sky at night, shepherd's delight."
+      }
+    },
+    {
+      "front": "Squadra che vince non si cambia.",
+      "back": {
+        "es": "Equipo que gana no se toca.",
+        "en": "Don't change a winning team."
+      }
+    },
+    {
+      "front": "Non è tutto oro quel che luccica.",
+      "back": {
+        "es": "No es oro todo lo que reluce.",
+        "en": "All that glitters is not gold."
+      }
+    },
+    {
+      "front": "L'appetito vien mangiando.",
+      "back": {
+        "es": "El apetito viene comiendo.",
+        "en": "Appetite comes with eating."
+      }
+    },
+    {
+      "front": "A caval donato non si guarda in bocca.",
+      "back": {
+        "es": "A caballo regalado no se le mira el diente.",
+        "en": "Never look a gift horse in the mouth."
+      }
+    },
+    {
+      "front": "Chi fa da sé fa per tre.",
+      "back": {
+        "es": "Quien lo hace solo rinde por tres.",
+        "en": "If you want something done well, do it yourself."
+      }
+    },
+    {
+      "front": "Occhio non vede, cuore non duole.",
+      "back": {
+        "es": "Ojos que no ven, corazón que no siente.",
+        "en": "Out of sight, out of mind."
+      }
+    },
+    {
+      "front": "Una rondine non fa primavera.",
+      "back": {
+        "es": "Una golondrina no hace verano.",
+        "en": "One swallow doesn't make a summer."
+      }
+    },
+    {
+      "front": "Tutte le strade portano a Roma.",
+      "back": {
+        "es": "Todos los caminos llevan a Roma.",
+        "en": "All roads lead to Rome."
+      }
+    },
+    {
+      "front": "Roma non fu fatta in un giorno.",
+      "back": {
+        "es": "Roma no se hizo en un día.",
+        "en": "Rome wasn't built in a day."
+      }
+    },
+    {
+      "front": "Paese che vai, usanza che trovi.",
+      "back": {
+        "es": "Donde fueres, haz lo que vieres.",
+        "en": "When in Rome, do as the Romans do."
+      }
+    },
+    {
+      "front": "Chi cerca trova.",
+      "back": {
+        "es": "Quien busca, encuentra.",
+        "en": "Seek and you shall find."
+      }
+    },
+    {
+      "front": "Chi semina vento raccoglie tempesta.",
+      "back": {
+        "es": "Quien siembra vientos recoge tempestades.",
+        "en": "He who sows the wind reaps the whirlwind."
+      }
+    },
+    {
+      "front": "Chi non risica non rosica.",
+      "back": {
+        "es": "Quien no arriesga no gana.",
+        "en": "Nothing ventured, nothing gained."
+      }
+    },
+    {
+      "front": "L'unione fa la forza.",
+      "back": {
+        "es": "La unión hace la fuerza.",
+        "en": "United we stand."
+      }
+    },
+    {
+      "front": "Gallina vecchia fa buon brodo.",
+      "back": {
+        "es": "Gallina vieja hace buen caldo.",
+        "en": "Old hens make the best broth (experience counts)."
+      }
+    },
+    {
+      "front": "Il mattino ha l'oro in bocca.",
+      "back": {
+        "es": "Al que madruga Dios le ayuda.",
+        "en": "The early bird catches the worm."
+      }
+    },
+    {
+      "front": "Il tempo è denaro.",
+      "back": {
+        "es": "El tiempo es oro.",
+        "en": "Time is money."
+      }
+    },
+    {
+      "front": "Il troppo stroppia.",
+      "back": {
+        "es": "Lo poco agrada y lo mucho enfada.",
+        "en": "Too much of a good thing spoils it."
+      }
+    },
+    {
+      "front": "Chi troppo vuole nulla stringe.",
+      "back": {
+        "es": "Quien mucho abarca poco aprieta.",
+        "en": "Grasp all, lose all."
+      }
+    },
+    {
+      "front": "Oggi a me, domani a te.",
+      "back": {
+        "es": "Hoy por mí, mañana por ti.",
+        "en": "Today me, tomorrow you."
+      }
+    },
+    {
+      "front": "Dagli amici mi guardi Iddio, che dai nemici mi guardo io.",
+      "back": {
+        "es": "De mis amigos me guarde Dios, que de mis enemigos me guardo yo.",
+        "en": "God protect me from my friends; I can protect myself from my enemies."
+      }
+    },
+    {
+      "front": "Il buon giorno si vede dal mattino.",
+      "back": {
+        "es": "El buen día se ve desde la mañana.",
+        "en": "A good day can be seen from the morning."
+      }
+    },
+    {
+      "front": "Fidarsi è bene, non fidarsi è meglio.",
+      "back": {
+        "es": "Fiarse está bien, no fiarse es mejor.",
+        "en": "Trust is good, mistrust is better."
+      }
+    },
+    {
+      "front": "Chi si loda s'imbroda.",
+      "back": {
+        "es": "Quien se alaba a sí mismo se desacredita.",
+        "en": "Self-praise is no recommendation."
+      }
+    },
+    {
+      "front": "La fortuna aiuta gli audaci.",
+      "back": {
+        "es": "La fortuna ayuda a los audaces.",
+        "en": "Fortune favours the bold."
+      }
+    },
+    {
+      "front": "La gatta frettolosa fece i gattini ciechi.",
+      "back": {
+        "es": "Las prisas son malas consejeras.",
+        "en": "Haste makes waste."
+      }
+    },
+    {
+      "front": "Il gioco non vale la candela.",
+      "back": {
+        "es": "El juego no vale la vela.",
+        "en": "The game is not worth the candle."
+      }
+    },
+    {
+      "front": "Una mela al giorno toglie il medico di torno.",
+      "back": {
+        "es": "Una manzana al día mantiene al médico lejos.",
+        "en": "An apple a day keeps the doctor away."
+      }
+    },
+    {
+      "front": "Non dire gatto se non l'hai nel sacco.",
+      "back": {
+        "es": "No cantes victoria antes de tiempo.",
+        "en": "Don't count your chickens before they hatch."
+      }
+    },
+    {
+      "front": "Ogni medaglia ha il suo rovescio.",
+      "back": {
+        "es": "Toda medalla tiene su reverso.",
+        "en": "Every coin has two sides."
+      }
+    },
+    {
+      "front": "Una mano lava l'altra.",
+      "back": {
+        "es": "Una mano lava la otra.",
+        "en": "One hand washes the other."
+      }
+    },
+    {
+      "front": "La parola è d'argento, il silenzio è d'oro.",
+      "back": {
+        "es": "La palabra es plata, el silencio es oro.",
+        "en": "Speech is silver, silence is golden."
+      }
+    },
+    {
+      "front": "Chi tace acconsente.",
+      "back": {
+        "es": "Quien calla otorga.",
+        "en": "Silence gives consent."
+      }
+    },
+    {
+      "front": "Si stava meglio quando si stava peggio.",
+      "back": {
+        "es": "Se estaba mejor cuando se estaba peor.",
+        "en": "We were better off when we were worse off."
+      }
+    },
+    {
+      "front": "Il diavolo fa le pentole ma non i coperchi.",
+      "back": {
+        "es": "El diablo hace las ollas pero no las tapas.",
+        "en": "The devil makes the pots but not the lids (wrongdoing gets found out)."
+      }
+    },
+    {
+      "front": "Chi non lavora non mangia.",
+      "back": {
+        "es": "Quien no trabaja no come.",
+        "en": "He who does not work does not eat."
+      }
+    },
+    {
+      "front": "A buon intenditor poche parole.",
+      "back": {
+        "es": "A buen entendedor, pocas palabras bastan.",
+        "en": "A word to the wise is enough."
+      }
+    },
+    {
+      "front": "Dimmi con chi vai e ti dirò chi sei.",
+      "back": {
+        "es": "Dime con quién andas y te diré quién eres.",
+        "en": "A man is known by the company he keeps."
+      }
+    },
+    {
+      "front": "Chi ha tempo non aspetti tempo.",
+      "back": {
+        "es": "No dejes para mañana lo que puedas hacer hoy.",
+        "en": "Don't put off until tomorrow what you can do today."
+      }
+    },
+    {
+      "front": "L'erba del vicino è sempre più verde.",
+      "back": {
+        "es": "La hierba del vecino siempre es más verde.",
+        "en": "The grass is always greener on the other side."
+      }
+    },
+    {
+      "front": "Prevenire è meglio che curare.",
+      "back": {
+        "es": "Más vale prevenir que curar.",
+        "en": "Prevention is better than cure."
+      }
+    },
+    {
+      "front": "Tanto va la gatta al lardo che ci lascia lo zampino.",
+      "back": {
+        "es": "Tanto va el cántaro a la fuente que al fin se rompe.",
+        "en": "The pitcher goes so often to the well that it is broken at last."
+      }
+    },
+    {
+      "front": "Il buon vino fa buon sangue.",
+      "back": {
+        "es": "El buen vino hace buena sangre.",
+        "en": "Good wine makes good blood."
+      }
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "id": "it-c1-tempi-composti",
+  "language": "it",
+  "level": "C1",
+  "title": {
+    "es": "Italiano C1: Tiempos compuestos: condizionale passato, congiuntivo passato, futuro anteriore y trapassato remoto",
+    "en": "Italian C1: Compound tenses: past conditional, past subjunctive, future perfect and trapassato remoto"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "essere · condizionale passato",
+      "back": {
+        "es": "sarei stato/a, saresti stato/a, sarebbe stato/a, saremmo stati/e, sareste stati/e, sarebbero stati/e  —  ser / estar · condicional perfecto",
+        "en": "sarei stato/a, saresti stato/a, sarebbe stato/a, saremmo stati/e, sareste stati/e, sarebbero stati/e  —  to be · past conditional"
+      }
+    },
+    {
+      "front": "avere · condizionale passato",
+      "back": {
+        "es": "avrei avuto, avresti avuto, avrebbe avuto, avremmo avuto, avreste avuto, avrebbero avuto  —  tener / haber · condicional perfecto",
+        "en": "avrei avuto, avresti avuto, avrebbe avuto, avremmo avuto, avreste avuto, avrebbero avuto  —  to have · past conditional"
+      }
+    },
+    {
+      "front": "fare · condizionale passato",
+      "back": {
+        "es": "avrei fatto, avresti fatto, avrebbe fatto, avremmo fatto, avreste fatto, avrebbero fatto  —  hacer · condicional perfecto",
+        "en": "avrei fatto, avresti fatto, avrebbe fatto, avremmo fatto, avreste fatto, avrebbero fatto  —  to do / to make · past conditional"
+      }
+    },
+    {
+      "front": "andare · condizionale passato",
+      "back": {
+        "es": "sarei andato/a, saresti andato/a, sarebbe andato/a, saremmo andati/e, sareste andati/e, sarebbero andati/e  —  ir · condicional perfecto",
+        "en": "sarei andato/a, saresti andato/a, sarebbe andato/a, saremmo andati/e, sareste andati/e, sarebbero andati/e  —  to go · past conditional"
+      }
+    },
+    {
+      "front": "venire · condizionale passato",
+      "back": {
+        "es": "sarei venuto/a, saresti venuto/a, sarebbe venuto/a, saremmo venuti/e, sareste venuti/e, sarebbero venuti/e  —  venir · condicional perfecto",
+        "en": "sarei venuto/a, saresti venuto/a, sarebbe venuto/a, saremmo venuti/e, sareste venuti/e, sarebbero venuti/e  —  to come · past conditional"
+      }
+    },
+    {
+      "front": "dire · condizionale passato",
+      "back": {
+        "es": "avrei detto, avresti detto, avrebbe detto, avremmo detto, avreste detto, avrebbero detto  —  decir · condicional perfecto",
+        "en": "avrei detto, avresti detto, avrebbe detto, avremmo detto, avreste detto, avrebbero detto  —  to say · past conditional"
+      }
+    },
+    {
+      "front": "potere · condizionale passato",
+      "back": {
+        "es": "avrei potuto, avresti potuto, avrebbe potuto, avremmo potuto, avreste potuto, avrebbero potuto  —  poder · condicional perfecto",
+        "en": "avrei potuto, avresti potuto, avrebbe potuto, avremmo potuto, avreste potuto, avrebbero potuto  —  can / to be able · past conditional"
+      }
+    },
+    {
+      "front": "volere · condizionale passato",
+      "back": {
+        "es": "avrei voluto, avresti voluto, avrebbe voluto, avremmo voluto, avreste voluto, avrebbero voluto  —  querer · condicional perfecto",
+        "en": "avrei voluto, avresti voluto, avrebbe voluto, avremmo voluto, avreste voluto, avrebbero voluto  —  to want · past conditional"
+      }
+    },
+    {
+      "front": "dovere · condizionale passato",
+      "back": {
+        "es": "avrei dovuto, avresti dovuto, avrebbe dovuto, avremmo dovuto, avreste dovuto, avrebbero dovuto  —  deber / tener que · condicional perfecto",
+        "en": "avrei dovuto, avresti dovuto, avrebbe dovuto, avremmo dovuto, avreste dovuto, avrebbero dovuto  —  must / to have to · past conditional"
+      }
+    },
+    {
+      "front": "vedere · condizionale passato",
+      "back": {
+        "es": "avrei visto, avresti visto, avrebbe visto, avremmo visto, avreste visto, avrebbero visto  —  ver · condicional perfecto",
+        "en": "avrei visto, avresti visto, avrebbe visto, avremmo visto, avreste visto, avrebbero visto  —  to see · past conditional"
+      }
+    },
+    {
+      "front": "partire · condizionale passato",
+      "back": {
+        "es": "sarei partito/a, saresti partito/a, sarebbe partito/a, saremmo partiti/e, sareste partiti/e, sarebbero partiti/e  —  salir / partir · condicional perfecto",
+        "en": "sarei partito/a, saresti partito/a, sarebbe partito/a, saremmo partiti/e, sareste partiti/e, sarebbero partiti/e  —  to leave · past conditional"
+      }
+    },
+    {
+      "front": "finire · condizionale passato",
+      "back": {
+        "es": "avrei finito, avresti finito, avrebbe finito, avremmo finito, avreste finito, avrebbero finito  —  terminar · condicional perfecto",
+        "en": "avrei finito, avresti finito, avrebbe finito, avremmo finito, avreste finito, avrebbero finito  —  to finish · past conditional"
+      }
+    },
+    {
+      "front": "scegliere · condizionale passato",
+      "back": {
+        "es": "avrei scelto, avresti scelto, avrebbe scelto, avremmo scelto, avreste scelto, avrebbero scelto  —  elegir · condicional perfecto",
+        "en": "avrei scelto, avresti scelto, avrebbe scelto, avremmo scelto, avreste scelto, avrebbero scelto  —  to choose · past conditional"
+      }
+    },
+    {
+      "front": "uscire · condizionale passato",
+      "back": {
+        "es": "sarei uscito/a, saresti uscito/a, sarebbe uscito/a, saremmo usciti/e, sareste usciti/e, sarebbero usciti/e  —  salir · condicional perfecto",
+        "en": "sarei uscito/a, saresti uscito/a, sarebbe uscito/a, saremmo usciti/e, sareste usciti/e, sarebbero usciti/e  —  to go out · past conditional"
+      }
+    },
+    {
+      "front": "essere · congiuntivo passato",
+      "back": {
+        "es": "sia stato/a, sia stato/a, sia stato/a, siamo stati/e, siate stati/e, siano stati/e  —  ser / estar · subjuntivo perfecto",
+        "en": "sia stato/a, sia stato/a, sia stato/a, siamo stati/e, siate stati/e, siano stati/e  —  to be · past subjunctive"
+      }
+    },
+    {
+      "front": "avere · congiuntivo passato",
+      "back": {
+        "es": "abbia avuto, abbia avuto, abbia avuto, abbiamo avuto, abbiate avuto, abbiano avuto  —  tener / haber · subjuntivo perfecto",
+        "en": "abbia avuto, abbia avuto, abbia avuto, abbiamo avuto, abbiate avuto, abbiano avuto  —  to have · past subjunctive"
+      }
+    },
+    {
+      "front": "fare · congiuntivo passato",
+      "back": {
+        "es": "abbia fatto, abbia fatto, abbia fatto, abbiamo fatto, abbiate fatto, abbiano fatto  —  hacer · subjuntivo perfecto",
+        "en": "abbia fatto, abbia fatto, abbia fatto, abbiamo fatto, abbiate fatto, abbiano fatto  —  to do / to make · past subjunctive"
+      }
+    },
+    {
+      "front": "andare · congiuntivo passato",
+      "back": {
+        "es": "sia andato/a, sia andato/a, sia andato/a, siamo andati/e, siate andati/e, siano andati/e  —  ir · subjuntivo perfecto",
+        "en": "sia andato/a, sia andato/a, sia andato/a, siamo andati/e, siate andati/e, siano andati/e  —  to go · past subjunctive"
+      }
+    },
+    {
+      "front": "venire · congiuntivo passato",
+      "back": {
+        "es": "sia venuto/a, sia venuto/a, sia venuto/a, siamo venuti/e, siate venuti/e, siano venuti/e  —  venir · subjuntivo perfecto",
+        "en": "sia venuto/a, sia venuto/a, sia venuto/a, siamo venuti/e, siate venuti/e, siano venuti/e  —  to come · past subjunctive"
+      }
+    },
+    {
+      "front": "dire · congiuntivo passato",
+      "back": {
+        "es": "abbia detto, abbia detto, abbia detto, abbiamo detto, abbiate detto, abbiano detto  —  decir · subjuntivo perfecto",
+        "en": "abbia detto, abbia detto, abbia detto, abbiamo detto, abbiate detto, abbiano detto  —  to say · past subjunctive"
+      }
+    },
+    {
+      "front": "potere · congiuntivo passato",
+      "back": {
+        "es": "abbia potuto, abbia potuto, abbia potuto, abbiamo potuto, abbiate potuto, abbiano potuto  —  poder · subjuntivo perfecto",
+        "en": "abbia potuto, abbia potuto, abbia potuto, abbiamo potuto, abbiate potuto, abbiano potuto  —  can / to be able · past subjunctive"
+      }
+    },
+    {
+      "front": "volere · congiuntivo passato",
+      "back": {
+        "es": "abbia voluto, abbia voluto, abbia voluto, abbiamo voluto, abbiate voluto, abbiano voluto  —  querer · subjuntivo perfecto",
+        "en": "abbia voluto, abbia voluto, abbia voluto, abbiamo voluto, abbiate voluto, abbiano voluto  —  to want · past subjunctive"
+      }
+    },
+    {
+      "front": "sapere · congiuntivo passato",
+      "back": {
+        "es": "abbia saputo, abbia saputo, abbia saputo, abbiamo saputo, abbiate saputo, abbiano saputo  —  saber · subjuntivo perfecto",
+        "en": "abbia saputo, abbia saputo, abbia saputo, abbiamo saputo, abbiate saputo, abbiano saputo  —  to know (a fact) · past subjunctive"
+      }
+    },
+    {
+      "front": "vedere · congiuntivo passato",
+      "back": {
+        "es": "abbia visto, abbia visto, abbia visto, abbiamo visto, abbiate visto, abbiano visto  —  ver · subjuntivo perfecto",
+        "en": "abbia visto, abbia visto, abbia visto, abbiamo visto, abbiate visto, abbiano visto  —  to see · past subjunctive"
+      }
+    },
+    {
+      "front": "partire · congiuntivo passato",
+      "back": {
+        "es": "sia partito/a, sia partito/a, sia partito/a, siamo partiti/e, siate partiti/e, siano partiti/e  —  salir / partir · subjuntivo perfecto",
+        "en": "sia partito/a, sia partito/a, sia partito/a, siamo partiti/e, siate partiti/e, siano partiti/e  —  to leave · past subjunctive"
+      }
+    },
+    {
+      "front": "finire · congiuntivo passato",
+      "back": {
+        "es": "abbia finito, abbia finito, abbia finito, abbiamo finito, abbiate finito, abbiano finito  —  terminar · subjuntivo perfecto",
+        "en": "abbia finito, abbia finito, abbia finito, abbiamo finito, abbiate finito, abbiano finito  —  to finish · past subjunctive"
+      }
+    },
+    {
+      "front": "capire · congiuntivo passato",
+      "back": {
+        "es": "abbia capito, abbia capito, abbia capito, abbiamo capito, abbiate capito, abbiano capito  —  entender · subjuntivo perfecto",
+        "en": "abbia capito, abbia capito, abbia capito, abbiamo capito, abbiate capito, abbiano capito  —  to understand · past subjunctive"
+      }
+    },
+    {
+      "front": "mangiare · congiuntivo passato",
+      "back": {
+        "es": "abbia mangiato, abbia mangiato, abbia mangiato, abbiamo mangiato, abbiate mangiato, abbiano mangiato  —  comer · subjuntivo perfecto",
+        "en": "abbia mangiato, abbia mangiato, abbia mangiato, abbiamo mangiato, abbiate mangiato, abbiano mangiato  —  to eat · past subjunctive"
+      }
+    },
+    {
+      "front": "essere · futuro anteriore",
+      "back": {
+        "es": "sarò stato/a, sarai stato/a, sarà stato/a, saremo stati/e, sarete stati/e, saranno stati/e  —  ser / estar · futuro perfecto (futuro anteriore)",
+        "en": "sarò stato/a, sarai stato/a, sarà stato/a, saremo stati/e, sarete stati/e, saranno stati/e  —  to be · future perfect (futuro anteriore)"
+      }
+    },
+    {
+      "front": "avere · futuro anteriore",
+      "back": {
+        "es": "avrò avuto, avrai avuto, avrà avuto, avremo avuto, avrete avuto, avranno avuto  —  tener / haber · futuro perfecto (futuro anteriore)",
+        "en": "avrò avuto, avrai avuto, avrà avuto, avremo avuto, avrete avuto, avranno avuto  —  to have · future perfect (futuro anteriore)"
+      }
+    },
+    {
+      "front": "fare · futuro anteriore",
+      "back": {
+        "es": "avrò fatto, avrai fatto, avrà fatto, avremo fatto, avrete fatto, avranno fatto  —  hacer · futuro perfecto (futuro anteriore)",
+        "en": "avrò fatto, avrai fatto, avrà fatto, avremo fatto, avrete fatto, avranno fatto  —  to do / to make · future perfect (futuro anteriore)"
+      }
+    },
+    {
+      "front": "andare · futuro anteriore",
+      "back": {
+        "es": "sarò andato/a, sarai andato/a, sarà andato/a, saremo andati/e, sarete andati/e, saranno andati/e  —  ir · futuro perfecto (futuro anteriore)",
+        "en": "sarò andato/a, sarai andato/a, sarà andato/a, saremo andati/e, sarete andati/e, saranno andati/e  —  to go · future perfect (futuro anteriore)"
+      }
+    },
+    {
+      "front": "venire · futuro anteriore",
+      "back": {
+        "es": "sarò venuto/a, sarai venuto/a, sarà venuto/a, saremo venuti/e, sarete venuti/e, saranno venuti/e  —  venir · futuro perfecto (futuro anteriore)",
+        "en": "sarò venuto/a, sarai venuto/a, sarà venuto/a, saremo venuti/e, sarete venuti/e, saranno venuti/e  —  to come · future perfect (futuro anteriore)"
+      }
+    },
+    {
+      "front": "dire · futuro anteriore",
+      "back": {
+        "es": "avrò detto, avrai detto, avrà detto, avremo detto, avrete detto, avranno detto  —  decir · futuro perfecto (futuro anteriore)",
+        "en": "avrò detto, avrai detto, avrà detto, avremo detto, avrete detto, avranno detto  —  to say · future perfect (futuro anteriore)"
+      }
+    },
+    {
+      "front": "vedere · futuro anteriore",
+      "back": {
+        "es": "avrò visto, avrai visto, avrà visto, avremo visto, avrete visto, avranno visto  —  ver · futuro perfecto (futuro anteriore)",
+        "en": "avrò visto, avrai visto, avrà visto, avremo visto, avrete visto, avranno visto  —  to see · future perfect (futuro anteriore)"
+      }
+    },
+    {
+      "front": "finire · futuro anteriore",
+      "back": {
+        "es": "avrò finito, avrai finito, avrà finito, avremo finito, avrete finito, avranno finito  —  terminar · futuro perfecto (futuro anteriore)",
+        "en": "avrò finito, avrai finito, avrà finito, avremo finito, avrete finito, avranno finito  —  to finish · future perfect (futuro anteriore)"
+      }
+    },
+    {
+      "front": "arrivare · futuro anteriore",
+      "back": {
+        "es": "sarò arrivato/a, sarai arrivato/a, sarà arrivato/a, saremo arrivati/e, sarete arrivati/e, saranno arrivati/e  —  llegar · futuro perfecto (futuro anteriore)",
+        "en": "sarò arrivato/a, sarai arrivato/a, sarà arrivato/a, saremo arrivati/e, sarete arrivati/e, saranno arrivati/e  —  to arrive · future perfect (futuro anteriore)"
+      }
+    },
+    {
+      "front": "partire · futuro anteriore",
+      "back": {
+        "es": "sarò partito/a, sarai partito/a, sarà partito/a, saremo partiti/e, sarete partiti/e, saranno partiti/e  —  salir / partir · futuro perfecto (futuro anteriore)",
+        "en": "sarò partito/a, sarai partito/a, sarà partito/a, saremo partiti/e, sarete partiti/e, saranno partiti/e  —  to leave · future perfect (futuro anteriore)"
+      }
+    },
+    {
+      "front": "studiare · futuro anteriore",
+      "back": {
+        "es": "avrò studiato, avrai studiato, avrà studiato, avremo studiato, avrete studiato, avranno studiato  —  estudiar · futuro perfecto (futuro anteriore)",
+        "en": "avrò studiato, avrai studiato, avrà studiato, avremo studiato, avrete studiato, avranno studiato  —  to study · future perfect (futuro anteriore)"
+      }
+    },
+    {
+      "front": "parlare · futuro anteriore",
+      "back": {
+        "es": "avrò parlato, avrai parlato, avrà parlato, avremo parlato, avrete parlato, avranno parlato  —  hablar · futuro perfecto (futuro anteriore)",
+        "en": "avrò parlato, avrai parlato, avrà parlato, avremo parlato, avrete parlato, avranno parlato  —  to speak · future perfect (futuro anteriore)"
+      }
+    },
+    {
+      "front": "essere · trapassato remoto",
+      "back": {
+        "es": "fui stato/a, fosti stato/a, fu stato/a, fummo stati/e, foste stati/e, furono stati/e  —  ser / estar · pretérito anterior (trapassato remoto)",
+        "en": "fui stato/a, fosti stato/a, fu stato/a, fummo stati/e, foste stati/e, furono stati/e  —  to be · past anterior (trapassato remoto)"
+      }
+    },
+    {
+      "front": "avere · trapassato remoto",
+      "back": {
+        "es": "ebbi avuto, avesti avuto, ebbe avuto, avemmo avuto, aveste avuto, ebbero avuto  —  tener / haber · pretérito anterior (trapassato remoto)",
+        "en": "ebbi avuto, avesti avuto, ebbe avuto, avemmo avuto, aveste avuto, ebbero avuto  —  to have · past anterior (trapassato remoto)"
+      }
+    },
+    {
+      "front": "fare · trapassato remoto",
+      "back": {
+        "es": "ebbi fatto, avesti fatto, ebbe fatto, avemmo fatto, aveste fatto, ebbero fatto  —  hacer · pretérito anterior (trapassato remoto)",
+        "en": "ebbi fatto, avesti fatto, ebbe fatto, avemmo fatto, aveste fatto, ebbero fatto  —  to do / to make · past anterior (trapassato remoto)"
+      }
+    },
+    {
+      "front": "andare · trapassato remoto",
+      "back": {
+        "es": "fui andato/a, fosti andato/a, fu andato/a, fummo andati/e, foste andati/e, furono andati/e  —  ir · pretérito anterior (trapassato remoto)",
+        "en": "fui andato/a, fosti andato/a, fu andato/a, fummo andati/e, foste andati/e, furono andati/e  —  to go · past anterior (trapassato remoto)"
+      }
+    },
+    {
+      "front": "venire · trapassato remoto",
+      "back": {
+        "es": "fui venuto/a, fosti venuto/a, fu venuto/a, fummo venuti/e, foste venuti/e, furono venuti/e  —  venir · pretérito anterior (trapassato remoto)",
+        "en": "fui venuto/a, fosti venuto/a, fu venuto/a, fummo venuti/e, foste venuti/e, furono venuti/e  —  to come · past anterior (trapassato remoto)"
+      }
+    },
+    {
+      "front": "dire · trapassato remoto",
+      "back": {
+        "es": "ebbi detto, avesti detto, ebbe detto, avemmo detto, aveste detto, ebbero detto  —  decir · pretérito anterior (trapassato remoto)",
+        "en": "ebbi detto, avesti detto, ebbe detto, avemmo detto, aveste detto, ebbero detto  —  to say · past anterior (trapassato remoto)"
+      }
+    },
+    {
+      "front": "vedere · trapassato remoto",
+      "back": {
+        "es": "ebbi visto, avesti visto, ebbe visto, avemmo visto, aveste visto, ebbero visto  —  ver · pretérito anterior (trapassato remoto)",
+        "en": "ebbi visto, avesti visto, ebbe visto, avemmo visto, aveste visto, ebbero visto  —  to see · past anterior (trapassato remoto)"
+      }
+    },
+    {
+      "front": "finire · trapassato remoto",
+      "back": {
+        "es": "ebbi finito, avesti finito, ebbe finito, avemmo finito, aveste finito, ebbero finito  —  terminar · pretérito anterior (trapassato remoto)",
+        "en": "ebbi finito, avesti finito, ebbe finito, avemmo finito, aveste finito, ebbero finito  —  to finish · past anterior (trapassato remoto)"
+      }
+    },
+    {
+      "front": "arrivare · trapassato remoto",
+      "back": {
+        "es": "fui arrivato/a, fosti arrivato/a, fu arrivato/a, fummo arrivati/e, foste arrivati/e, furono arrivati/e  —  llegar · pretérito anterior (trapassato remoto)",
+        "en": "fui arrivato/a, fosti arrivato/a, fu arrivato/a, fummo arrivati/e, foste arrivati/e, furono arrivati/e  —  to arrive · past anterior (trapassato remoto)"
+      }
+    },
+    {
+      "front": "partire · trapassato remoto",
+      "back": {
+        "es": "fui partito/a, fosti partito/a, fu partito/a, fummo partiti/e, foste partiti/e, furono partiti/e  —  salir / partir · pretérito anterior (trapassato remoto)",
+        "en": "fui partito/a, fosti partito/a, fu partito/a, fummo partiti/e, foste partiti/e, furono partiti/e  —  to leave · past anterior (trapassato remoto)"
+      }
+    },
+    {
+      "front": "uscire · trapassato remoto",
+      "back": {
+        "es": "fui uscito/a, fosti uscito/a, fu uscito/a, fummo usciti/e, foste usciti/e, furono usciti/e  —  salir · pretérito anterior (trapassato remoto)",
+        "en": "fui uscito/a, fosti uscito/a, fu uscito/a, fummo usciti/e, foste usciti/e, furono usciti/e  —  to go out · past anterior (trapassato remoto)"
+      }
+    },
+    {
+      "front": "mangiare · trapassato remoto",
+      "back": {
+        "es": "ebbi mangiato, avesti mangiato, ebbe mangiato, avemmo mangiato, aveste mangiato, ebbero mangiato  —  comer · pretérito anterior (trapassato remoto)",
+        "en": "ebbi mangiato, avesti mangiato, ebbe mangiato, avemmo mangiato, aveste mangiato, ebbero mangiato  —  to eat · past anterior (trapassato remoto)"
+      }
+    }
+  ]
+}

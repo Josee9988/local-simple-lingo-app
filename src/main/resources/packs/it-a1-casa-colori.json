@@ -1,0 +1,271 @@
+{
+  "id": "it-a1-casa-colori",
+  "language": "it",
+  "level": "A1",
+  "title": {
+    "es": "Italiano A1: Casa, colores y objetos",
+    "en": "Italian A1: Home, colours and objects"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "la stanza",
+      "back": {
+        "es": "la habitación",
+        "en": "room"
+      }
+    },
+    {
+      "front": "la cucina",
+      "back": {
+        "es": "la cocina",
+        "en": "kitchen"
+      }
+    },
+    {
+      "front": "il bagno",
+      "back": {
+        "es": "el baño",
+        "en": "bathroom"
+      }
+    },
+    {
+      "front": "la camera da letto",
+      "back": {
+        "es": "el dormitorio",
+        "en": "bedroom"
+      }
+    },
+    {
+      "front": "il soggiorno",
+      "back": {
+        "es": "el salón",
+        "en": "living room"
+      }
+    },
+    {
+      "front": "la porta",
+      "back": {
+        "es": "la puerta",
+        "en": "door"
+      }
+    },
+    {
+      "front": "la finestra",
+      "back": {
+        "es": "la ventana",
+        "en": "window"
+      }
+    },
+    {
+      "front": "il tavolo",
+      "back": {
+        "es": "la mesa",
+        "en": "table"
+      }
+    },
+    {
+      "front": "la sedia",
+      "back": {
+        "es": "la silla",
+        "en": "chair"
+      }
+    },
+    {
+      "front": "il letto",
+      "back": {
+        "es": "la cama",
+        "en": "bed"
+      }
+    },
+    {
+      "front": "il divano",
+      "back": {
+        "es": "el sofá",
+        "en": "sofa"
+      }
+    },
+    {
+      "front": "la lampada",
+      "back": {
+        "es": "la lámpara",
+        "en": "lamp"
+      }
+    },
+    {
+      "front": "la chiave",
+      "back": {
+        "es": "la llave",
+        "en": "key"
+      }
+    },
+    {
+      "front": "il libro",
+      "back": {
+        "es": "el libro",
+        "en": "book"
+      }
+    },
+    {
+      "front": "il quaderno",
+      "back": {
+        "es": "el cuaderno",
+        "en": "notebook"
+      }
+    },
+    {
+      "front": "la penna",
+      "back": {
+        "es": "el bolígrafo",
+        "en": "pen"
+      }
+    },
+    {
+      "front": "il telefono",
+      "back": {
+        "es": "el teléfono",
+        "en": "phone"
+      }
+    },
+    {
+      "front": "il computer",
+      "back": {
+        "es": "el ordenador",
+        "en": "computer"
+      }
+    },
+    {
+      "front": "la borsa",
+      "back": {
+        "es": "el bolso",
+        "en": "bag"
+      }
+    },
+    {
+      "front": "rosso",
+      "back": {
+        "es": "rojo",
+        "en": "red"
+      }
+    },
+    {
+      "front": "blu",
+      "back": {
+        "es": "azul",
+        "en": "blue"
+      }
+    },
+    {
+      "front": "verde",
+      "back": {
+        "es": "verde",
+        "en": "green"
+      }
+    },
+    {
+      "front": "giallo",
+      "back": {
+        "es": "amarillo",
+        "en": "yellow"
+      }
+    },
+    {
+      "front": "nero",
+      "back": {
+        "es": "negro",
+        "en": "black"
+      }
+    },
+    {
+      "front": "bianco",
+      "back": {
+        "es": "blanco",
+        "en": "white"
+      }
+    },
+    {
+      "front": "grigio",
+      "back": {
+        "es": "gris",
+        "en": "grey"
+      }
+    },
+    {
+      "front": "marrone",
+      "back": {
+        "es": "marrón",
+        "en": "brown"
+      }
+    },
+    {
+      "front": "rosa",
+      "back": {
+        "es": "rosa",
+        "en": "pink"
+      }
+    },
+    {
+      "front": "arancione",
+      "back": {
+        "es": "naranja",
+        "en": "orange (colour)"
+      }
+    },
+    {
+      "front": "nuovo",
+      "back": {
+        "es": "nuevo",
+        "en": "new"
+      }
+    },
+    {
+      "front": "bello",
+      "back": {
+        "es": "bonito",
+        "en": "beautiful"
+      }
+    },
+    {
+      "front": "brutto",
+      "back": {
+        "es": "feo",
+        "en": "ugly"
+      }
+    },
+    {
+      "front": "caldo",
+      "back": {
+        "es": "caliente",
+        "en": "hot"
+      }
+    },
+    {
+      "front": "freddo",
+      "back": {
+        "es": "frío",
+        "en": "cold"
+      }
+    },
+    {
+      "front": "cattivo",
+      "back": {
+        "es": "malo",
+        "en": "bad"
+      }
+    },
+    {
+      "front": "pulito",
+      "back": {
+        "es": "limpio",
+        "en": "clean"
+      }
+    },
+    {
+      "front": "sporco",
+      "back": {
+        "es": "sucio",
+        "en": "dirty"
+      }
+    }
+  ]
+}

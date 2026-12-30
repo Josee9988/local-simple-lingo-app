@@ -1,0 +1,278 @@
+{
+  "id": "it-a2-tempo",
+  "language": "it",
+  "level": "A2",
+  "title": {
+    "es": "Italiano A2: Tiempo, clima y cuándo",
+    "en": "Italian A2: Weather, seasons and time"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "il tempo",
+      "back": {
+        "es": "el tiempo (clima)",
+        "en": "weather"
+      }
+    },
+    {
+      "front": "il sole",
+      "back": {
+        "es": "el sol",
+        "en": "sun"
+      }
+    },
+    {
+      "front": "la pioggia",
+      "back": {
+        "es": "la lluvia",
+        "en": "rain"
+      }
+    },
+    {
+      "front": "la neve",
+      "back": {
+        "es": "la nieve",
+        "en": "snow"
+      }
+    },
+    {
+      "front": "il vento",
+      "back": {
+        "es": "el viento",
+        "en": "wind"
+      }
+    },
+    {
+      "front": "la nuvola",
+      "back": {
+        "es": "la nube",
+        "en": "cloud"
+      }
+    },
+    {
+      "front": "il temporale",
+      "back": {
+        "es": "la tormenta",
+        "en": "storm"
+      }
+    },
+    {
+      "front": "la nebbia",
+      "back": {
+        "es": "la niebla",
+        "en": "fog"
+      }
+    },
+    {
+      "front": "fa caldo",
+      "back": {
+        "es": "hace calor",
+        "en": "it's hot"
+      }
+    },
+    {
+      "front": "fa freddo",
+      "back": {
+        "es": "hace frío",
+        "en": "it's cold"
+      }
+    },
+    {
+      "front": "piove",
+      "back": {
+        "es": "llueve",
+        "en": "it's raining"
+      }
+    },
+    {
+      "front": "nevica",
+      "back": {
+        "es": "nieva",
+        "en": "it's snowing"
+      }
+    },
+    {
+      "front": "la primavera",
+      "back": {
+        "es": "la primavera",
+        "en": "spring"
+      }
+    },
+    {
+      "front": "l'estate",
+      "back": {
+        "es": "el verano",
+        "en": "summer"
+      }
+    },
+    {
+      "front": "l'autunno",
+      "back": {
+        "es": "el otoño",
+        "en": "autumn"
+      }
+    },
+    {
+      "front": "l'inverno",
+      "back": {
+        "es": "el invierno",
+        "en": "winter"
+      }
+    },
+    {
+      "front": "la mattina",
+      "back": {
+        "es": "la mañana",
+        "en": "morning"
+      }
+    },
+    {
+      "front": "il pomeriggio",
+      "back": {
+        "es": "la tarde",
+        "en": "afternoon"
+      }
+    },
+    {
+      "front": "la sera",
+      "back": {
+        "es": "la tarde-noche",
+        "en": "evening"
+      }
+    },
+    {
+      "front": "la notte",
+      "back": {
+        "es": "la noche",
+        "en": "night"
+      }
+    },
+    {
+      "front": "adesso",
+      "back": {
+        "es": "ahora",
+        "en": "now"
+      }
+    },
+    {
+      "front": "prima",
+      "back": {
+        "es": "antes",
+        "en": "before"
+      }
+    },
+    {
+      "front": "dopo",
+      "back": {
+        "es": "después",
+        "en": "after"
+      }
+    },
+    {
+      "front": "presto",
+      "back": {
+        "es": "temprano",
+        "en": "early"
+      }
+    },
+    {
+      "front": "tardi",
+      "back": {
+        "es": "tarde",
+        "en": "late"
+      }
+    },
+    {
+      "front": "sempre",
+      "back": {
+        "es": "siempre",
+        "en": "always"
+      }
+    },
+    {
+      "front": "spesso",
+      "back": {
+        "es": "a menudo",
+        "en": "often"
+      }
+    },
+    {
+      "front": "a volte",
+      "back": {
+        "es": "a veces",
+        "en": "sometimes"
+      }
+    },
+    {
+      "front": "raramente",
+      "back": {
+        "es": "raramente",
+        "en": "rarely"
+      }
+    },
+    {
+      "front": "mai",
+      "back": {
+        "es": "nunca",
+        "en": "never"
+      }
+    },
+    {
+      "front": "già",
+      "back": {
+        "es": "ya",
+        "en": "already"
+      }
+    },
+    {
+      "front": "ancora",
+      "back": {
+        "es": "todavía",
+        "en": "still / yet"
+      }
+    },
+    {
+      "front": "subito",
+      "back": {
+        "es": "enseguida",
+        "en": "right away"
+      }
+    },
+    {
+      "front": "l'ora",
+      "back": {
+        "es": "la hora",
+        "en": "hour"
+      }
+    },
+    {
+      "front": "il minuto",
+      "back": {
+        "es": "el minuto",
+        "en": "minute"
+      }
+    },
+    {
+      "front": "il secondo",
+      "back": {
+        "es": "el segundo",
+        "en": "second"
+      }
+    },
+    {
+      "front": "che ora è?",
+      "back": {
+        "es": "¿qué hora es?",
+        "en": "what time is it?"
+      }
+    },
+    {
+      "front": "a che ora?",
+      "back": {
+        "es": "¿a qué hora?",
+        "en": "at what time?"
+      }
+    }
+  ]
+}

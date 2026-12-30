@@ -1,0 +1,92 @@
+{
+  "id": "it-c2-verbi-schemi",
+  "language": "it",
+  "level": "C2",
+  "title": {
+    "es": "Italiano C2: Fichas de verbos: pasado remoto y formas raras",
+    "en": "Italian C2: Verb cards: remote past and rarer forms"
+  },
+  "about": "Original pictures drawn for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Scheda del verbo: nascere (passato remoto, trapassato remoto, congiuntivo imperfetto)",
+      "back": {
+        "es": "Ficha del verbo «nascere» (nacer): passato remoto, trapassato remoto, congiuntivo imperfetto, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"nascere\" (to be born): passato remoto, trapassato remoto, congiuntivo imperfetto, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-c2-verbo-nascere.png"
+    },
+    {
+      "front": "Scheda del verbo: vincere (passato remoto, trapassato remoto, congiuntivo imperfetto)",
+      "back": {
+        "es": "Ficha del verbo «vincere» (ganar): passato remoto, trapassato remoto, congiuntivo imperfetto, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"vincere\" (to win): passato remoto, trapassato remoto, congiuntivo imperfetto, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-c2-verbo-vincere.png"
+    },
+    {
+      "front": "Scheda del verbo: piangere (passato remoto, trapassato remoto, congiuntivo imperfetto)",
+      "back": {
+        "es": "Ficha del verbo «piangere» (llorar): passato remoto, trapassato remoto, congiuntivo imperfetto, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"piangere\" (to cry): passato remoto, trapassato remoto, congiuntivo imperfetto, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-c2-verbo-piangere.png"
+    },
+    {
+      "front": "Scheda del verbo: rompere (passato remoto, trapassato remoto, congiuntivo imperfetto)",
+      "back": {
+        "es": "Ficha del verbo «rompere» (romper): passato remoto, trapassato remoto, congiuntivo imperfetto, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"rompere\" (to break): passato remoto, trapassato remoto, congiuntivo imperfetto, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-c2-verbo-rompere.png"
+    },
+    {
+      "front": "Scheda del verbo: accendere (passato remoto, trapassato remoto, congiuntivo imperfetto)",
+      "back": {
+        "es": "Ficha del verbo «accendere» (encender): passato remoto, trapassato remoto, congiuntivo imperfetto, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"accendere\" (to switch on): passato remoto, trapassato remoto, congiuntivo imperfetto, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-c2-verbo-accendere.png"
+    },
+    {
+      "front": "Scheda del verbo: scegliere (passato remoto, trapassato remoto, congiuntivo imperfetto)",
+      "back": {
+        "es": "Ficha del verbo «scegliere» (elegir): passato remoto, trapassato remoto, congiuntivo imperfetto, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"scegliere\" (to choose): passato remoto, trapassato remoto, congiuntivo imperfetto, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-c2-verbo-scegliere.png"
+    },
+    {
+      "front": "Scheda del verbo: rimanere (passato remoto, trapassato remoto, congiuntivo imperfetto)",
+      "back": {
+        "es": "Ficha del verbo «rimanere» (quedarse): passato remoto, trapassato remoto, congiuntivo imperfetto, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"rimanere\" (to remain): passato remoto, trapassato remoto, congiuntivo imperfetto, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-c2-verbo-rimanere.png"
+    },
+    {
+      "front": "Scheda del verbo: conoscere (passato remoto, trapassato remoto, congiuntivo imperfetto)",
+      "back": {
+        "es": "Ficha del verbo «conoscere» (conocer): passato remoto, trapassato remoto, congiuntivo imperfetto, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"conoscere\" (to know (a person)): passato remoto, trapassato remoto, congiuntivo imperfetto, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-c2-verbo-conoscere.png"
+    },
+    {
+      "front": "Scheda del verbo: apparire (passato remoto, trapassato remoto, congiuntivo imperfetto)",
+      "back": {
+        "es": "Ficha del verbo «apparire» (aparecer): passato remoto, trapassato remoto, congiuntivo imperfetto, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"apparire\" (to appear): passato remoto, trapassato remoto, congiuntivo imperfetto, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-c2-verbo-apparire.png"
+    },
+    {
+      "front": "Scheda del verbo: porre (passato remoto, trapassato remoto, congiuntivo imperfetto)",
+      "back": {
+        "es": "Ficha del verbo «porre» (poner / plantear): passato remoto, trapassato remoto, congiuntivo imperfetto, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"porre\" (to put / to pose): passato remoto, trapassato remoto, congiuntivo imperfetto, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-c2-verbo-porre.png"
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "id": "it-b1-connettivi",
+  "language": "it",
+  "level": "B1",
+  "title": {
+    "es": "Italiano B1: Conectores y expresiones de opinión",
+    "en": "Italian B1: Connectors and opinion phrases"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "però",
+      "back": {
+        "es": "sin embargo / pero",
+        "en": "however / but"
+      }
+    },
+    {
+      "front": "quindi",
+      "back": {
+        "es": "por lo tanto",
+        "en": "therefore"
+      }
+    },
+    {
+      "front": "invece",
+      "back": {
+        "es": "en cambio",
+        "en": "instead"
+      }
+    },
+    {
+      "front": "infatti",
+      "back": {
+        "es": "de hecho",
+        "en": "in fact"
+      }
+    },
+    {
+      "front": "inoltre",
+      "back": {
+        "es": "además",
+        "en": "moreover"
+      }
+    },
+    {
+      "front": "comunque",
+      "back": {
+        "es": "de todos modos",
+        "en": "anyway"
+      }
+    },
+    {
+      "front": "purtroppo",
+      "back": {
+        "es": "por desgracia",
+        "en": "unfortunately"
+      }
+    },
+    {
+      "front": "fortunatamente",
+      "back": {
+        "es": "por suerte",
+        "en": "fortunately"
+      }
+    },
+    {
+      "front": "forse",
+      "back": {
+        "es": "quizás",
+        "en": "maybe"
+      }
+    },
+    {
+      "front": "probabilmente",
+      "back": {
+        "es": "probablemente",
+        "en": "probably"
+      }
+    },
+    {
+      "front": "di solito",
+      "back": {
+        "es": "normalmente",
+        "en": "usually"
+      }
+    },
+    {
+      "front": "in generale",
+      "back": {
+        "es": "en general",
+        "en": "in general"
+      }
+    },
+    {
+      "front": "soprattutto",
+      "back": {
+        "es": "sobre todo",
+        "en": "above all"
+      }
+    },
+    {
+      "front": "cioè",
+      "back": {
+        "es": "es decir",
+        "en": "that is"
+      }
+    },
+    {
+      "front": "per esempio",
+      "back": {
+        "es": "por ejemplo",
+        "en": "for example"
+      }
+    },
+    {
+      "front": "secondo me",
+      "back": {
+        "es": "en mi opinión",
+        "en": "in my opinion"
+      }
+    },
+    {
+      "front": "a mio parere",
+      "back": {
+        "es": "a mi parecer",
+        "en": "in my view"
+      }
+    },
+    {
+      "front": "penso che",
+      "back": {
+        "es": "pienso que",
+        "en": "I think that"
+      }
+    },
+    {
+      "front": "credo che",
+      "back": {
+        "es": "creo que",
+        "en": "I believe that"
+      }
+    },
+    {
+      "front": "mi sembra che",
+      "back": {
+        "es": "me parece que",
+        "en": "it seems to me that"
+      }
+    },
+    {
+      "front": "dipende",
+      "back": {
+        "es": "depende",
+        "en": "it depends"
+      }
+    },
+    {
+      "front": "in realtà",
+      "back": {
+        "es": "en realidad",
+        "en": "actually"
+      }
+    },
+    {
+      "front": "prima di tutto",
+      "back": {
+        "es": "en primer lugar",
+        "en": "first of all"
+      }
+    },
+    {
+      "front": "alla fine",
+      "back": {
+        "es": "al final",
+        "en": "in the end"
+      }
+    },
+    {
+      "front": "di conseguenza",
+      "back": {
+        "es": "en consecuencia",
+        "en": "as a result"
+      }
+    },
+    {
+      "front": "nonostante",
+      "back": {
+        "es": "a pesar de",
+        "en": "despite"
+      }
+    },
+    {
+      "front": "mentre",
+      "back": {
+        "es": "mientras",
+        "en": "while"
+      }
+    },
+    {
+      "front": "siccome",
+      "back": {
+        "es": "puesto que",
+        "en": "since"
+      }
+    },
+    {
+      "front": "anzi",
+      "back": {
+        "es": "al contrario / más bien",
+        "en": "on the contrary"
+      }
+    },
+    {
+      "front": "eppure",
+      "back": {
+        "es": "y sin embargo",
+        "en": "and yet"
+      }
+    },
+    {
+      "front": "del resto",
+      "back": {
+        "es": "por lo demás",
+        "en": "besides"
+      }
+    },
+    {
+      "front": "tuttavia",
+      "back": {
+        "es": "no obstante",
+        "en": "nevertheless"
+      }
+    },
+    {
+      "front": "ormai",
+      "back": {
+        "es": "a estas alturas",
+        "en": "by now"
+      }
+    },
+    {
+      "front": "mica",
+      "back": {
+        "es": "en absoluto (coloquial)",
+        "en": "not at all (colloquial)"
+      }
+    },
+    {
+      "front": "proprio",
+      "back": {
+        "es": "precisamente",
+        "en": "exactly / really"
+      }
+    },
+    {
+      "front": "appena",
+      "back": {
+        "es": "apenas / en cuanto",
+        "en": "as soon as"
+      }
+    },
+    {
+      "front": "finché",
+      "back": {
+        "es": "hasta que",
+        "en": "until"
+      }
+    },
+    {
+      "front": "affinché",
+      "back": {
+        "es": "para que",
+        "en": "so that"
+      }
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "id": "it-a1-presente-irregolari",
+  "language": "it",
+  "level": "A1",
+  "title": {
+    "es": "Italiano A1: Presente: irregulares y reflexivos",
+    "en": "Italian A1: Present tense: irregular and reflexive verbs"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "essere · presente",
+      "back": {
+        "es": "sono, sei, è, siamo, siete, sono  —  ser / estar · presente",
+        "en": "sono, sei, è, siamo, siete, sono  —  to be · present"
+      }
+    },
+    {
+      "front": "avere · presente",
+      "back": {
+        "es": "ho, hai, ha, abbiamo, avete, hanno  —  tener / haber · presente",
+        "en": "ho, hai, ha, abbiamo, avete, hanno  —  to have · present"
+      }
+    },
+    {
+      "front": "fare · presente",
+      "back": {
+        "es": "faccio, fai, fa, facciamo, fate, fanno  —  hacer · presente",
+        "en": "faccio, fai, fa, facciamo, fate, fanno  —  to do / to make · present"
+      }
+    },
+    {
+      "front": "andare · presente",
+      "back": {
+        "es": "vado, vai, va, andiamo, andate, vanno  —  ir · presente",
+        "en": "vado, vai, va, andiamo, andate, vanno  —  to go · present"
+      }
+    },
+    {
+      "front": "venire · presente",
+      "back": {
+        "es": "vengo, vieni, viene, veniamo, venite, vengono  —  venir · presente",
+        "en": "vengo, vieni, viene, veniamo, venite, vengono  —  to come · present"
+      }
+    },
+    {
+      "front": "dire · presente",
+      "back": {
+        "es": "dico, dici, dice, diciamo, dite, dicono  —  decir · presente",
+        "en": "dico, dici, dice, diciamo, dite, dicono  —  to say · present"
+      }
+    },
+    {
+      "front": "potere · presente",
+      "back": {
+        "es": "posso, puoi, può, possiamo, potete, possono  —  poder · presente",
+        "en": "posso, puoi, può, possiamo, potete, possono  —  can / to be able · present"
+      }
+    },
+    {
+      "front": "volere · presente",
+      "back": {
+        "es": "voglio, vuoi, vuole, vogliamo, volete, vogliono  —  querer · presente",
+        "en": "voglio, vuoi, vuole, vogliamo, volete, vogliono  —  to want · present"
+      }
+    },
+    {
+      "front": "dovere · presente",
+      "back": {
+        "es": "devo, devi, deve, dobbiamo, dovete, devono  —  deber / tener que · presente",
+        "en": "devo, devi, deve, dobbiamo, dovete, devono  —  must / to have to · present"
+      }
+    },
+    {
+      "front": "sapere · presente",
+      "back": {
+        "es": "so, sai, sa, sappiamo, sapete, sanno  —  saber · presente",
+        "en": "so, sai, sa, sappiamo, sapete, sanno  —  to know (a fact) · present"
+      }
+    },
+    {
+      "front": "stare · presente",
+      "back": {
+        "es": "sto, stai, sta, stiamo, state, stanno  —  estar / quedarse · presente",
+        "en": "sto, stai, sta, stiamo, state, stanno  —  to stay / to be · present"
+      }
+    },
+    {
+      "front": "dare · presente",
+      "back": {
+        "es": "do, dai, dà, diamo, date, danno  —  dar · presente",
+        "en": "do, dai, dà, diamo, date, danno  —  to give · present"
+      }
+    },
+    {
+      "front": "uscire · presente",
+      "back": {
+        "es": "esco, esci, esce, usciamo, uscite, escono  —  salir · presente",
+        "en": "esco, esci, esce, usciamo, uscite, escono  —  to go out · present"
+      }
+    },
+    {
+      "front": "bere · presente",
+      "back": {
+        "es": "bevo, bevi, beve, beviamo, bevete, bevono  —  beber · presente",
+        "en": "bevo, bevi, beve, beviamo, bevete, bevono  —  to drink · present"
+      }
+    },
+    {
+      "front": "rimanere · presente",
+      "back": {
+        "es": "rimango, rimani, rimane, rimaniamo, rimanete, rimangono  —  quedarse · presente",
+        "en": "rimango, rimani, rimane, rimaniamo, rimanete, rimangono  —  to remain · present"
+      }
+    },
+    {
+      "front": "salire · presente",
+      "back": {
+        "es": "salgo, sali, sale, saliamo, salite, salgono  —  subir · presente",
+        "en": "salgo, sali, sale, saliamo, salite, salgono  —  to go up · present"
+      }
+    },
+    {
+      "front": "scegliere · presente",
+      "back": {
+        "es": "scelgo, scegli, sceglie, scegliamo, scegliete, scelgono  —  elegir · presente",
+        "en": "scelgo, scegli, sceglie, scegliamo, scegliete, scelgono  —  to choose · present"
+      }
+    },
+    {
+      "front": "tenere · presente",
+      "back": {
+        "es": "tengo, tieni, tiene, teniamo, tenete, tengono  —  tener / sujetar · presente",
+        "en": "tengo, tieni, tiene, teniamo, tenete, tengono  —  to hold / to keep · present"
+      }
+    },
+    {
+      "front": "tradurre · presente",
+      "back": {
+        "es": "traduco, traduci, traduce, traduciamo, traducete, traducono  —  traducir · presente",
+        "en": "traduco, traduci, traduce, traduciamo, traducete, traducono  —  to translate · present"
+      }
+    },
+    {
+      "front": "porre · presente",
+      "back": {
+        "es": "pongo, poni, pone, poniamo, ponete, pongono  —  poner / plantear · presente",
+        "en": "pongo, poni, pone, poniamo, ponete, pongono  —  to put / to pose · present"
+      }
+    },
+    {
+      "front": "conoscere · presente",
+      "back": {
+        "es": "conosco, conosci, conosce, conosciamo, conoscete, conoscono  —  conocer · presente",
+        "en": "conosco, conosci, conosce, conosciamo, conoscete, conoscono  —  to know (a person) · present"
+      }
+    },
+    {
+      "front": "sedere · presente",
+      "back": {
+        "es": "siedo, siedi, siede, sediamo, sedete, siedono  —  estar sentado · presente",
+        "en": "siedo, siedi, siede, sediamo, sedete, siedono  —  to sit · present"
+      }
+    },
+    {
+      "front": "morire · presente",
+      "back": {
+        "es": "muoio, muori, muore, moriamo, morite, muoiono  —  morir · presente",
+        "en": "muoio, muori, muore, moriamo, morite, muoiono  —  to die · present"
+      }
+    },
+    {
+      "front": "spegnere · presente",
+      "back": {
+        "es": "spengo, spegni, spegne, spegniamo, spegnete, spengono  —  apagar · presente",
+        "en": "spengo, spegni, spegne, spegniamo, spegnete, spengono  —  to switch off · present"
+      }
+    },
+    {
+      "front": "togliere · presente",
+      "back": {
+        "es": "tolgo, togli, toglie, togliamo, togliete, tolgono  —  quitar · presente",
+        "en": "tolgo, togli, toglie, togliamo, togliete, tolgono  —  to remove · present"
+      }
+    },
+    {
+      "front": "apparire · presente",
+      "back": {
+        "es": "appaio, appari, appare, appariamo, apparite, appaiono  —  aparecer · presente",
+        "en": "appaio, appari, appare, appariamo, apparite, appaiono  —  to appear · present"
+      }
+    },
+    {
+      "front": "lavarsi · presente",
+      "back": {
+        "es": "mi lavo, ti lavi, si lava, ci laviamo, vi lavate, si lavano  —  lavarse · presente",
+        "en": "mi lavo, ti lavi, si lava, ci laviamo, vi lavate, si lavano  —  to wash oneself · present"
+      }
+    },
+    {
+      "front": "svegliarsi · presente",
+      "back": {
+        "es": "mi sveglio, ti svegli, si sveglia, ci svegliamo, vi svegliate, si svegliano  —  despertarse · presente",
+        "en": "mi sveglio, ti svegli, si sveglia, ci svegliamo, vi svegliate, si svegliano  —  to wake up · present"
+      }
+    },
+    {
+      "front": "alzarsi · presente",
+      "back": {
+        "es": "mi alzo, ti alzi, si alza, ci alziamo, vi alzate, si alzano  —  levantarse · presente",
+        "en": "mi alzo, ti alzi, si alza, ci alziamo, vi alzate, si alzano  —  to get up · present"
+      }
+    },
+    {
+      "front": "vestirsi · presente",
+      "back": {
+        "es": "mi vesto, ti vesti, si veste, ci vestiamo, vi vestite, si vestono  —  vestirse · presente",
+        "en": "mi vesto, ti vesti, si veste, ci vestiamo, vi vestite, si vestono  —  to get dressed · present"
+      }
+    },
+    {
+      "front": "sedersi · presente",
+      "back": {
+        "es": "mi siedo, ti siedi, si siede, ci sediamo, vi sedete, si siedono  —  sentarse · presente",
+        "en": "mi siedo, ti siedi, si siede, ci sediamo, vi sedete, si siedono  —  to sit down · present"
+      }
+    },
+    {
+      "front": "riposarsi · presente",
+      "back": {
+        "es": "mi riposo, ti riposi, si riposa, ci riposiamo, vi riposate, si riposano  —  descansar · presente",
+        "en": "mi riposo, ti riposi, si riposa, ci riposiamo, vi riposate, si riposano  —  to rest · present"
+      }
+    },
+    {
+      "front": "divertirsi · presente",
+      "back": {
+        "es": "mi diverto, ti diverti, si diverte, ci divertiamo, vi divertite, si divertono  —  divertirse · presente",
+        "en": "mi diverto, ti diverti, si diverte, ci divertiamo, vi divertite, si divertono  —  to have fun · present"
+      }
+    },
+    {
+      "front": "addormentarsi · presente",
+      "back": {
+        "es": "mi addormento, ti addormenti, si addormenta, ci addormentiamo, vi addormentate, si addormentano  —  dormirse · presente",
+        "en": "mi addormento, ti addormenti, si addormenta, ci addormentiamo, vi addormentate, si addormentano  —  to fall asleep · present"
+      }
+    },
+    {
+      "front": "chiamarsi · presente",
+      "back": {
+        "es": "mi chiamo, ti chiami, si chiama, ci chiamiamo, vi chiamate, si chiamano  —  llamarse · presente",
+        "en": "mi chiamo, ti chiami, si chiama, ci chiamiamo, vi chiamate, si chiamano  —  to be called · present"
+      }
+    },
+    {
+      "front": "prepararsi · presente",
+      "back": {
+        "es": "mi preparo, ti prepari, si prepara, ci prepariamo, vi preparate, si preparano  —  prepararse · presente",
+        "en": "mi preparo, ti prepari, si prepara, ci prepariamo, vi preparate, si preparano  —  to get ready · present"
+      }
+    },
+    {
+      "front": "sentirsi · presente",
+      "back": {
+        "es": "mi sento, ti senti, si sente, ci sentiamo, vi sentite, si sentono  —  sentirse · presente",
+        "en": "mi sento, ti senti, si sente, ci sentiamo, vi sentite, si sentono  —  to feel · present"
+      }
+    },
+    {
+      "front": "trovarsi · presente",
+      "back": {
+        "es": "mi trovo, ti trovi, si trova, ci troviamo, vi trovate, si trovano  —  encontrarse · presente",
+        "en": "mi trovo, ti trovi, si trova, ci troviamo, vi trovate, si trovano  —  to be located · present"
+      }
+    },
+    {
+      "front": "fermarsi · presente",
+      "back": {
+        "es": "mi fermo, ti fermi, si ferma, ci fermiamo, vi fermate, si fermano  —  detenerse / parar · presente",
+        "en": "mi fermo, ti fermi, si ferma, ci fermiamo, vi fermate, si fermano  —  to stop · present"
+      }
+    },
+    {
+      "front": "arrabbiarsi · presente",
+      "back": {
+        "es": "mi arrabbio, ti arrabbi, si arrabbia, ci arrabbiamo, vi arrabbiate, si arrabbiano  —  enfadarse · presente",
+        "en": "mi arrabbio, ti arrabbi, si arrabbia, ci arrabbiamo, vi arrabbiate, si arrabbiano  —  to get angry · present"
+      }
+    },
+    {
+      "front": "Mi sveglio alle sette e mi alzo subito.",
+      "back": {
+        "es": "Me despierto a las siete y me levanto enseguida.",
+        "en": "I wake up at seven and get up straight away."
+      }
+    },
+    {
+      "front": "Mi lavo i denti dopo cena.",
+      "back": {
+        "es": "Me lavo los dientes después de cenar.",
+        "en": "I brush my teeth after dinner."
+      }
+    },
+    {
+      "front": "Ci vediamo alle otto davanti al cinema.",
+      "back": {
+        "es": "Nos vemos a las ocho delante del cine.",
+        "en": "We'll meet at eight in front of the cinema."
+      }
+    },
+    {
+      "front": "Mi diverto molto con i miei amici.",
+      "back": {
+        "es": "Me divierto mucho con mis amigos.",
+        "en": "I have a lot of fun with my friends."
+      }
+    },
+    {
+      "front": "Come ti chiami? — Mi chiamo Luca.",
+      "back": {
+        "es": "¿Cómo te llamas? — Me llamo Luca.",
+        "en": "What is your name? — My name is Luca."
+      }
+    },
+    {
+      "front": "Non posso venire, devo lavorare.",
+      "back": {
+        "es": "No puedo venir, tengo que trabajar.",
+        "en": "I can't come, I have to work."
+      }
+    },
+    {
+      "front": "Voglio imparare l'italiano.",
+      "back": {
+        "es": "Quiero aprender italiano.",
+        "en": "I want to learn Italian."
+      }
+    },
+    {
+      "front": "Sai dov'è la stazione?",
+      "back": {
+        "es": "¿Sabes dónde está la estación?",
+        "en": "Do you know where the station is?"
+      }
+    },
+    {
+      "front": "Conosco un buon ristorante.",
+      "back": {
+        "es": "Conozco un buen restaurante.",
+        "en": "I know a good restaurant."
+      }
+    },
+    {
+      "front": "Sto studiando per l'esame.",
+      "back": {
+        "es": "Estoy estudiando para el examen.",
+        "en": "I am studying for the exam."
+      }
+    },
+    {
+      "front": "Esco di casa alle otto.",
+      "back": {
+        "es": "Salgo de casa a las ocho.",
+        "en": "I leave the house at eight."
+      }
+    },
+    {
+      "front": "Do una mano a mia madre.",
+      "back": {
+        "es": "Echo una mano a mi madre.",
+        "en": "I give my mother a hand."
+      }
+    }
+  ]
+}

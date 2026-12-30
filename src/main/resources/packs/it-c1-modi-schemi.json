@@ -1,0 +1,108 @@
+{
+  "id": "it-c1-modi-schemi",
+  "language": "it",
+  "level": "C1",
+  "title": {
+    "es": "Italiano C1: Modismos con imágenes",
+    "en": "Italian C1: Idioms with pictures"
+  },
+  "about": "Original pictures drawn for this project and released under CC0 (emoji are drawn with the Noto Color Emoji font, SIL OFL).",
+  "entries": [
+    {
+      "front": "Immagini: modi di dire con gli animali",
+      "back": {
+        "es": "Expresiones con animales: prendere il toro per le corna, una gatta da pelare, menare il can per l’aia…",
+        "en": "Idioms with animals: prendere il toro per le corna, una gatta da pelare, menare il can per l’aia…"
+      },
+      "image": "img/it-c1-modi-animali.png"
+    },
+    {
+      "front": "Immagini: modi di dire con il corpo",
+      "back": {
+        "es": "Expresiones con partes del cuerpo: la testa tra le nuvole, i piedi nel piatto, il pollice verde…",
+        "en": "Idioms with the body: la testa tra le nuvole, i piedi nel piatto, il pollice verde…"
+      },
+      "image": "img/it-c1-modi-corpo.png"
+    },
+    {
+      "front": "Immagini: modi di dire con il cibo",
+      "back": {
+        "es": "Expresiones con comida: cercare il pelo nell’uovo, essere alla frutta, la ciliegina sulla torta…",
+        "en": "Idioms with food: cercare il pelo nell’uovo, essere alla frutta, la ciliegina sulla torta…"
+      },
+      "image": "img/it-c1-modi-cibo.png"
+    },
+    {
+      "front": "Immagini: modi di dire con il tempo atmosferico",
+      "back": {
+        "es": "Expresiones con el tiempo: un fulmine a ciel sereno, fare il bello e il cattivo tempo, al settimo cielo…",
+        "en": "Idioms with the weather: un fulmine a ciel sereno, fare il bello e il cattivo tempo, al settimo cielo…"
+      },
+      "image": "img/it-c1-modi-meteo.png"
+    },
+    {
+      "front": "Immagini: modi di dire con i colori",
+      "back": {
+        "es": "Expresiones con colores: vedere tutto nero, sangue blu, una notte in bianco, essere in rosso…",
+        "en": "Idioms with colours: vedere tutto nero, sangue blu, una notte in bianco, essere in rosso…"
+      },
+      "image": "img/it-c1-modi-colori.png"
+    },
+    {
+      "front": "Immagini: modi di dire con gli oggetti e le azioni",
+      "back": {
+        "es": "Expresiones con objetos y acciones: tagliare la corda, mettere i bastoni tra le ruote, battere il ferro finché è caldo…",
+        "en": "Idioms with objects and actions: tagliare la corda, mettere i bastoni tra le ruote, battere il ferro finché è caldo…"
+      },
+      "image": "img/it-c1-modi-azione.png"
+    },
+    {
+      "front": "Immagini: modi di dire sui soldi",
+      "back": {
+        "es": "Expresiones sobre el dinero: tirare la cinghia, sudare sette camicie, pagare alla romana…",
+        "en": "Idioms about money: tirare la cinghia, sudare sette camicie, pagare alla romana…"
+      },
+      "image": "img/it-c1-modi-soldi.png"
+    },
+    {
+      "front": "Immagini: modi di dire sulle emozioni",
+      "back": {
+        "es": "Expresiones sobre emociones: avere il cuore in gola, cadere dalle nuvole, non stare più nella pelle…",
+        "en": "Idioms about emotions: avere il cuore in gola, cadere dalle nuvole, non stare più nella pelle…"
+      },
+      "image": "img/it-c1-modi-emozioni.png"
+    },
+    {
+      "front": "Immagini: modi di dire sulle relazioni",
+      "back": {
+        "es": "Expresiones sobre las relaciones: come cane e gatto, fare di tutta l’erba un fascio, tagliare i ponti…",
+        "en": "Idioms about relationships: come cane e gatto, fare di tutta l’erba un fascio, tagliare i ponti…"
+      },
+      "image": "img/it-c1-modi-relazioni.png"
+    },
+    {
+      "front": "Immagini: modi di dire sul lavoro",
+      "back": {
+        "es": "Expresiones sobre el trabajo: rimboccarsi le maniche, andare a gonfie vele, essere con l’acqua alla gola…",
+        "en": "Idioms about work: rimboccarsi le maniche, andare a gonfie vele, essere con l’acqua alla gola…"
+      },
+      "image": "img/it-c1-modi-lavoro.png"
+    },
+    {
+      "front": "Immagini: modi di dire con i numeri",
+      "back": {
+        "es": "Expresiones con números: dare i numeri, quattro gatti, ai quattro venti, il sesto senso…",
+        "en": "Idioms with numbers: dare i numeri, quattro gatti, ai quattro venti, il sesto senso…"
+      },
+      "image": "img/it-c1-modi-numeri.png"
+    },
+    {
+      "front": "Immagini: modi di dire sul tempo",
+      "back": {
+        "es": "Expresiones sobre el tiempo: ammazzare il tempo, tirare tardi, una volta ogni morte di papa…",
+        "en": "Idioms about time: ammazzare il tempo, tirare tardi, una volta ogni morte di papa…"
+      },
+      "image": "img/it-c1-modi-tempo.png"
+    }
+  ]
+}

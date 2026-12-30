@@ -1,0 +1,68 @@
+{
+  "id": "it-b1-schemi",
+  "language": "it",
+  "level": "B1",
+  "title": {
+    "es": "Italiano B1: Esquemas e imágenes: condicional, subjuntivo e imperativo",
+    "en": "Italian B1: Charts and pictures: conditional, subjunctive and imperative"
+  },
+  "about": "Original grammar and vocabulary pictures drawn for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Il condizionale: presente e passato",
+      "back": {
+        "es": "Condicional simple (la raíz del futuro + -ei, -esti, -ebbe…) y compuesto (avere/essere en condicional + participio), con sus usos.",
+        "en": "Simple conditional (the future stem + -ei, -esti, -ebbe…) and compound conditional (avere/essere in the conditional + participle), with its uses."
+      },
+      "image": "img/it-b1-condizionale-schema.png"
+    },
+    {
+      "front": "L’imperativo",
+      "back": {
+        "es": "Imperativo afirmativo y negativo: tú, nosotros, vosotros y la forma de cortesía «Lei», con los irregulares y la posición de los pronombres.",
+        "en": "Affirmative and negative imperative: tu, noi, voi and the polite \"Lei\" form, with the irregular verbs and pronoun position."
+      },
+      "image": "img/it-b1-imperativo-schema.png"
+    },
+    {
+      "front": "Il congiuntivo presente",
+      "back": {
+        "es": "Subjuntivo presente: formas regulares (-i, -a, -a), los irregulares más comunes y los verbos y expresiones que lo piden.",
+        "en": "Present subjunctive: regular forms (-i, -a, -a), the most common irregular verbs and the verbs and expressions that require it."
+      },
+      "image": "img/it-b1-congiuntivo-presente.png"
+    },
+    {
+      "front": "Il periodo ipotetico: i tre tipi",
+      "back": {
+        "es": "Las frases condicionales: realidad (se + presente), posibilidad (se + imperfecto de subjuntivo) e imposibilidad (se + pluscuamperfecto de subjuntivo).",
+        "en": "Conditional sentences: real (se + present), possible (se + imperfect subjunctive) and impossible (se + past perfect subjunctive)."
+      },
+      "image": "img/it-b1-periodo-ipotetico.png"
+    },
+    {
+      "front": "I pronomi combinati",
+      "back": {
+        "es": "Pronombres dobles: mi/ti/ci/vi pasan a me/te/ce/ve; gli y le pasan a «glie-» (glielo, gliela, gliene) y se juntan al lo, la, li, le, ne.",
+        "en": "Double pronouns: mi/ti/ci/vi become me/te/ce/ve; gli and le become \"glie-\" (glielo, gliela, gliene) and join lo, la, li, le, ne."
+      },
+      "image": "img/it-b1-pronomi-combinati.png"
+    },
+    {
+      "front": "I pronomi relativi",
+      "back": {
+        "es": "Che, cui (con preposición), il quale, dove, chi y quello che: cómo unir dos frases en una.",
+        "en": "Che, cui (with a preposition), il quale, dove, chi and quello che: how to join two sentences into one."
+      },
+      "image": "img/it-b1-pronomi-relativi-schema.png"
+    },
+    {
+      "front": "Il trapassato prossimo",
+      "back": {
+        "es": "Pluscuamperfecto: imperfecto de avere/essere + participio, para una acción anterior a otra pasada.",
+        "en": "Past perfect: imperfect of avere/essere + past participle, for an action before another past one."
+      },
+      "image": "img/it-b1-trapassato.png"
+    }
+  ]
+}

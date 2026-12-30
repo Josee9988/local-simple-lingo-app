@@ -1,0 +1,390 @@
+{
+  "id": "it-a2-frasi-passato",
+  "language": "it",
+  "level": "A2",
+  "title": {
+    "es": "Italiano A2: Frases en pasado: passato prossimo e imperfetto",
+    "en": "Italian A2: Sentences in the past: passato prossimo and imperfetto"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Ieri sono andato al cinema con Marta.",
+      "back": {
+        "es": "Ayer fui al cine con Marta.",
+        "en": "Yesterday I went to the cinema with Marta."
+      }
+    },
+    {
+      "front": "Ieri sera ho mangiato una pizza.",
+      "back": {
+        "es": "Anoche comí una pizza.",
+        "en": "Last night I ate a pizza."
+      }
+    },
+    {
+      "front": "Sabato scorso abbiamo visitato il museo.",
+      "back": {
+        "es": "El sábado pasado visitamos el museo.",
+        "en": "Last Saturday we visited the museum."
+      }
+    },
+    {
+      "front": "Che cosa hai fatto ieri?",
+      "back": {
+        "es": "¿Qué hiciste ayer?",
+        "en": "What did you do yesterday?"
+      }
+    },
+    {
+      "front": "Non ho dormito bene stanotte.",
+      "back": {
+        "es": "No he dormido bien esta noche.",
+        "en": "I didn't sleep well last night."
+      }
+    },
+    {
+      "front": "Ho perso le chiavi in treno.",
+      "back": {
+        "es": "He perdido las llaves en el tren.",
+        "en": "I lost my keys on the train."
+      }
+    },
+    {
+      "front": "Sono arrivato tardi alla riunione.",
+      "back": {
+        "es": "Llegué tarde a la reunión.",
+        "en": "I arrived late at the meeting."
+      }
+    },
+    {
+      "front": "Siamo rimasti a casa tutto il giorno.",
+      "back": {
+        "es": "Nos quedamos en casa todo el día.",
+        "en": "We stayed at home all day."
+      }
+    },
+    {
+      "front": "Maria è nata a Napoli nel 1990.",
+      "back": {
+        "es": "María nació en Nápoles en 1990.",
+        "en": "Maria was born in Naples in 1990."
+      }
+    },
+    {
+      "front": "Mi sono svegliato alle sei.",
+      "back": {
+        "es": "Me desperté a las seis.",
+        "en": "I woke up at six."
+      }
+    },
+    {
+      "front": "Ci siamo conosciuti all'università.",
+      "back": {
+        "es": "Nos conocimos en la universidad.",
+        "en": "We met at university."
+      }
+    },
+    {
+      "front": "Hanno comprato una casa nuova.",
+      "back": {
+        "es": "Han comprado una casa nueva.",
+        "en": "They have bought a new house."
+      }
+    },
+    {
+      "front": "Ho appena finito di lavorare.",
+      "back": {
+        "es": "Acabo de terminar de trabajar.",
+        "en": "I have just finished working."
+      }
+    },
+    {
+      "front": "Hai già mangiato?",
+      "back": {
+        "es": "¿Ya has comido?",
+        "en": "Have you eaten yet?"
+      }
+    },
+    {
+      "front": "Non ho ancora visto quel film.",
+      "back": {
+        "es": "Todavía no he visto esa película.",
+        "en": "I haven't seen that film yet."
+      }
+    },
+    {
+      "front": "Non sono mai stato in Sicilia.",
+      "back": {
+        "es": "Nunca he estado en Sicilia.",
+        "en": "I have never been to Sicily."
+      }
+    },
+    {
+      "front": "Da bambino giocavo sempre a calcio.",
+      "back": {
+        "es": "De niño jugaba siempre al fútbol.",
+        "en": "As a child I always played football."
+      }
+    },
+    {
+      "front": "Quando ero piccolo, abitavo in campagna.",
+      "back": {
+        "es": "Cuando era pequeño, vivía en el campo.",
+        "en": "When I was little, I lived in the countryside."
+      }
+    },
+    {
+      "front": "Ogni estate andavamo al mare dai nonni.",
+      "back": {
+        "es": "Cada verano íbamos al mar a casa de los abuelos.",
+        "en": "Every summer we went to the seaside at our grandparents'."
+      }
+    },
+    {
+      "front": "Mentre cucinavo, è squillato il telefono.",
+      "back": {
+        "es": "Mientras cocinaba, sonó el teléfono.",
+        "en": "While I was cooking, the phone rang."
+      }
+    },
+    {
+      "front": "Pioveva e faceva freddo.",
+      "back": {
+        "es": "Llovía y hacía frío.",
+        "en": "It was raining and it was cold."
+      }
+    },
+    {
+      "front": "Era una bella giornata di sole.",
+      "back": {
+        "es": "Era un día soleado.",
+        "en": "It was a beautiful sunny day."
+      }
+    },
+    {
+      "front": "Eravamo stanchi, perciò siamo tornati a casa.",
+      "back": {
+        "es": "Estábamos cansados, así que volvimos a casa.",
+        "en": "We were tired, so we went home."
+      }
+    },
+    {
+      "front": "Non potevo venire perché lavoravo.",
+      "back": {
+        "es": "No podía venir porque trabajaba.",
+        "en": "I couldn't come because I was working."
+      }
+    },
+    {
+      "front": "Volevo chiamarti, ma non avevo il telefono.",
+      "back": {
+        "es": "Quería llamarte, pero no tenía el móvil.",
+        "en": "I wanted to call you, but I didn't have my phone."
+      }
+    },
+    {
+      "front": "Mentre aspettavo l'autobus, ho incontrato Luca.",
+      "back": {
+        "es": "Mientras esperaba el autobús, me encontré con Luca.",
+        "en": "While I was waiting for the bus, I met Luca."
+      }
+    },
+    {
+      "front": "Quando sono entrato, tutti ridevano.",
+      "back": {
+        "es": "Cuando entré, todos reían.",
+        "en": "When I came in, everyone was laughing."
+      }
+    },
+    {
+      "front": "Di solito mi alzavo alle sette.",
+      "back": {
+        "es": "Normalmente me levantaba a las siete.",
+        "en": "I usually got up at seven."
+      }
+    },
+    {
+      "front": "Una volta ho vissuto a Parigi.",
+      "back": {
+        "es": "Una vez viví en París.",
+        "en": "I once lived in Paris."
+      }
+    },
+    {
+      "front": "Mia nonna cucinava benissimo.",
+      "back": {
+        "es": "Mi abuela cocinaba buenísimo.",
+        "en": "My grandmother cooked really well."
+      }
+    },
+    {
+      "front": "Dieci anni fa non parlavo italiano.",
+      "back": {
+        "es": "Hace diez años no hablaba italiano.",
+        "en": "Ten years ago I didn't speak Italian."
+      }
+    },
+    {
+      "front": "Due anni fa sono andato a Venezia.",
+      "back": {
+        "es": "Hace dos años fui a Venecia.",
+        "en": "Two years ago I went to Venice."
+      }
+    },
+    {
+      "front": "Ho studiato italiano per tre anni.",
+      "back": {
+        "es": "He estudiado italiano durante tres años.",
+        "en": "I studied Italian for three years."
+      }
+    },
+    {
+      "front": "Studio italiano da tre anni.",
+      "back": {
+        "es": "Estudio italiano desde hace tres años.",
+        "en": "I have been studying Italian for three years."
+      }
+    },
+    {
+      "front": "L'anno scorso ho cambiato lavoro.",
+      "back": {
+        "es": "El año pasado cambié de trabajo.",
+        "en": "Last year I changed jobs."
+      }
+    },
+    {
+      "front": "Il mese scorso ho avuto l'influenza.",
+      "back": {
+        "es": "El mes pasado tuve la gripe.",
+        "en": "Last month I had the flu."
+      }
+    },
+    {
+      "front": "Che cosa è successo?",
+      "back": {
+        "es": "¿Qué ha pasado?",
+        "en": "What happened?"
+      }
+    },
+    {
+      "front": "È successo un incidente in autostrada.",
+      "back": {
+        "es": "Ha ocurrido un accidente en la autopista.",
+        "en": "There was an accident on the motorway."
+      }
+    },
+    {
+      "front": "Ho avuto paura quando ho sentito il rumore.",
+      "back": {
+        "es": "Tuve miedo cuando oí el ruido.",
+        "en": "I was scared when I heard the noise."
+      }
+    },
+    {
+      "front": "Ero molto felice quel giorno.",
+      "back": {
+        "es": "Estaba muy feliz aquel día.",
+        "en": "I was very happy that day."
+      }
+    },
+    {
+      "front": "Sono stato in Francia due volte.",
+      "back": {
+        "es": "He estado en Francia dos veces.",
+        "en": "I have been to France twice."
+      }
+    },
+    {
+      "front": "Abbiamo passato una bella serata.",
+      "back": {
+        "es": "Pasamos una velada agradable.",
+        "en": "We had a lovely evening."
+      }
+    },
+    {
+      "front": "Ho letto un libro bellissimo.",
+      "back": {
+        "es": "He leído un libro precioso.",
+        "en": "I read a beautiful book."
+      }
+    },
+    {
+      "front": "Ha scritto una lettera a sua madre.",
+      "back": {
+        "es": "Escribió una carta a su madre.",
+        "en": "He wrote a letter to his mother."
+      }
+    },
+    {
+      "front": "Non ho capito niente.",
+      "back": {
+        "es": "No he entendido nada.",
+        "en": "I didn't understand anything."
+      }
+    },
+    {
+      "front": "Hai visto Giulia? — L'ho vista stamattina.",
+      "back": {
+        "es": "¿Has visto a Giulia? — La vi esta mañana.",
+        "en": "Have you seen Giulia? — I saw her this morning."
+      }
+    },
+    {
+      "front": "Ho comprato dei fiori e li ho portati a mia madre.",
+      "back": {
+        "es": "Compré unas flores y se las llevé a mi madre.",
+        "en": "I bought some flowers and took them to my mother."
+      }
+    },
+    {
+      "front": "Le ho telefonato ieri.",
+      "back": {
+        "es": "La llamé ayer.",
+        "en": "I phoned her yesterday."
+      }
+    },
+    {
+      "front": "Mi ha detto la verità.",
+      "back": {
+        "es": "Me dijo la verdad.",
+        "en": "He told me the truth."
+      }
+    },
+    {
+      "front": "Che tempo faceva ieri?",
+      "back": {
+        "es": "¿Qué tiempo hacía ayer?",
+        "en": "What was the weather like yesterday?"
+      }
+    },
+    {
+      "front": "Dove sei stato in vacanza?",
+      "back": {
+        "es": "¿Dónde has estado de vacaciones?",
+        "en": "Where did you go on holiday?"
+      }
+    },
+    {
+      "front": "Sono stato a Firenze con la mia famiglia.",
+      "back": {
+        "es": "He estado en Florencia con mi familia.",
+        "en": "I went to Florence with my family."
+      }
+    },
+    {
+      "front": "Ti è piaciuto il concerto?",
+      "back": {
+        "es": "¿Te gustó el concierto?",
+        "en": "Did you like the concert?"
+      }
+    },
+    {
+      "front": "Mi sono piaciuti molto i tuoi amici.",
+      "back": {
+        "es": "Me han gustado mucho tus amigos.",
+        "en": "I liked your friends a lot."
+      }
+    }
+  ]
+}

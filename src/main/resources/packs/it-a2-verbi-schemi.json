@@ -1,0 +1,108 @@
+{
+  "id": "it-a2-verbi-schemi",
+  "language": "it",
+  "level": "A2",
+  "title": {
+    "es": "Italiano A2: Fichas de verbos: pasado, imperfecto y futuro",
+    "en": "Italian A2: Verb cards: past, imperfect and future"
+  },
+  "about": "Original pictures drawn for this project and released under CC0 (emoji are drawn with the Noto Color Emoji font, SIL OFL).",
+  "entries": [
+    {
+      "front": "Scheda del verbo: andare (passato prossimo, imperfetto, futuro)",
+      "back": {
+        "es": "Ficha del verbo «andare» (ir): passato prossimo, imperfetto, futuro semplice, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"andare\" (to go): passato prossimo, imperfetto, futuro semplice, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-a2-verbo-andare.png"
+    },
+    {
+      "front": "Scheda del verbo: fare (passato prossimo, imperfetto, futuro)",
+      "back": {
+        "es": "Ficha del verbo «fare» (hacer): passato prossimo, imperfetto, futuro semplice, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"fare\" (to do / to make): passato prossimo, imperfetto, futuro semplice, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-a2-verbo-fare.png"
+    },
+    {
+      "front": "Scheda del verbo: venire (passato prossimo, imperfetto, futuro)",
+      "back": {
+        "es": "Ficha del verbo «venire» (venir): passato prossimo, imperfetto, futuro semplice, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"venire\" (to come): passato prossimo, imperfetto, futuro semplice, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-a2-verbo-venire.png"
+    },
+    {
+      "front": "Scheda del verbo: vedere (passato prossimo, imperfetto, futuro)",
+      "back": {
+        "es": "Ficha del verbo «vedere» (ver): passato prossimo, imperfetto, futuro semplice, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"vedere\" (to see): passato prossimo, imperfetto, futuro semplice, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-a2-verbo-vedere.png"
+    },
+    {
+      "front": "Scheda del verbo: prendere (passato prossimo, imperfetto, futuro)",
+      "back": {
+        "es": "Ficha del verbo «prendere» (coger / tomar): passato prossimo, imperfetto, futuro semplice, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"prendere\" (to take): passato prossimo, imperfetto, futuro semplice, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-a2-verbo-prendere.png"
+    },
+    {
+      "front": "Scheda del verbo: dire (passato prossimo, imperfetto, futuro)",
+      "back": {
+        "es": "Ficha del verbo «dire» (decir): passato prossimo, imperfetto, futuro semplice, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"dire\" (to say): passato prossimo, imperfetto, futuro semplice, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-a2-verbo-dire.png"
+    },
+    {
+      "front": "Scheda del verbo: scrivere (passato prossimo, imperfetto, futuro)",
+      "back": {
+        "es": "Ficha del verbo «scrivere» (escribir): passato prossimo, imperfetto, futuro semplice, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"scrivere\" (to write): passato prossimo, imperfetto, futuro semplice, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-a2-verbo-scrivere.png"
+    },
+    {
+      "front": "Scheda del verbo: leggere (passato prossimo, imperfetto, futuro)",
+      "back": {
+        "es": "Ficha del verbo «leggere» (leer): passato prossimo, imperfetto, futuro semplice, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"leggere\" (to read): passato prossimo, imperfetto, futuro semplice, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-a2-verbo-leggere.png"
+    },
+    {
+      "front": "Scheda del verbo: mettere (passato prossimo, imperfetto, futuro)",
+      "back": {
+        "es": "Ficha del verbo «mettere» (poner / meter): passato prossimo, imperfetto, futuro semplice, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"mettere\" (to put): passato prossimo, imperfetto, futuro semplice, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-a2-verbo-mettere.png"
+    },
+    {
+      "front": "Scheda del verbo: uscire (passato prossimo, imperfetto, futuro)",
+      "back": {
+        "es": "Ficha del verbo «uscire» (salir): passato prossimo, imperfetto, futuro semplice, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"uscire\" (to go out): passato prossimo, imperfetto, futuro semplice, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-a2-verbo-uscire.png"
+    },
+    {
+      "front": "Scheda del verbo: bere (passato prossimo, imperfetto, futuro)",
+      "back": {
+        "es": "Ficha del verbo «bere» (beber): passato prossimo, imperfetto, futuro semplice, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"bere\" (to drink): passato prossimo, imperfetto, futuro semplice, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-a2-verbo-bere.png"
+    },
+    {
+      "front": "Scheda del verbo: dare (passato prossimo, imperfetto, futuro)",
+      "back": {
+        "es": "Ficha del verbo «dare» (dar): passato prossimo, imperfetto, futuro semplice, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"dare\" (to give): passato prossimo, imperfetto, futuro semplice, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-a2-verbo-dare.png"
+    }
+  ]
+}

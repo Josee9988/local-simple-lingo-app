@@ -1,0 +1,306 @@
+{
+  "id": "fr-a2-quotidien-sante",
+  "language": "fr",
+  "level": "A2",
+  "title": {
+    "es": "Francés A2: rutina diaria y salud",
+    "en": "French A2: daily routine and health"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "se réveiller",
+      "back": {
+        "es": "despertarse",
+        "en": "to wake up"
+      }
+    },
+    {
+      "front": "se lever",
+      "back": {
+        "es": "levantarse",
+        "en": "to get up"
+      }
+    },
+    {
+      "front": "se laver",
+      "back": {
+        "es": "lavarse",
+        "en": "to wash"
+      }
+    },
+    {
+      "front": "s'habiller",
+      "back": {
+        "es": "vestirse",
+        "en": "to get dressed"
+      }
+    },
+    {
+      "front": "prendre une douche",
+      "back": {
+        "es": "ducharse",
+        "en": "to take a shower"
+      }
+    },
+    {
+      "front": "prendre le petit-déjeuner",
+      "back": {
+        "es": "desayunar",
+        "en": "to have breakfast"
+      }
+    },
+    {
+      "front": "sortir",
+      "back": {
+        "es": "salir",
+        "en": "to go out"
+      }
+    },
+    {
+      "front": "rentrer",
+      "back": {
+        "es": "volver a casa",
+        "en": "to come home"
+      }
+    },
+    {
+      "front": "cuisiner",
+      "back": {
+        "es": "cocinar",
+        "en": "to cook"
+      }
+    },
+    {
+      "front": "nettoyer",
+      "back": {
+        "es": "limpiar",
+        "en": "to clean"
+      }
+    },
+    {
+      "front": "faire les courses",
+      "back": {
+        "es": "hacer la compra",
+        "en": "to do the shopping"
+      }
+    },
+    {
+      "front": "se reposer",
+      "back": {
+        "es": "descansar",
+        "en": "to rest"
+      }
+    },
+    {
+      "front": "se coucher",
+      "back": {
+        "es": "acostarse",
+        "en": "to go to bed"
+      }
+    },
+    {
+      "front": "s'endormir",
+      "back": {
+        "es": "dormirse",
+        "en": "to fall asleep"
+      }
+    },
+    {
+      "front": "le week-end",
+      "back": {
+        "es": "el fin de semana",
+        "en": "weekend"
+      }
+    },
+    {
+      "front": "le temps libre",
+      "back": {
+        "es": "el tiempo libre",
+        "en": "free time"
+      }
+    },
+    {
+      "front": "se promener",
+      "back": {
+        "es": "pasear",
+        "en": "to go for a walk"
+      }
+    },
+    {
+      "front": "faire du sport",
+      "back": {
+        "es": "hacer deporte",
+        "en": "to do sport"
+      }
+    },
+    {
+      "front": "jouer",
+      "back": {
+        "es": "jugar / tocar",
+        "en": "to play"
+      }
+    },
+    {
+      "front": "chanter",
+      "back": {
+        "es": "cantar",
+        "en": "to sing"
+      }
+    },
+    {
+      "front": "danser",
+      "back": {
+        "es": "bailar",
+        "en": "to dance"
+      }
+    },
+    {
+      "front": "le corps",
+      "back": {
+        "es": "el cuerpo",
+        "en": "body"
+      }
+    },
+    {
+      "front": "la tête",
+      "back": {
+        "es": "la cabeza",
+        "en": "head"
+      }
+    },
+    {
+      "front": "l'œil",
+      "back": {
+        "es": "el ojo",
+        "en": "eye"
+      }
+    },
+    {
+      "front": "les yeux",
+      "back": {
+        "es": "los ojos",
+        "en": "eyes"
+      }
+    },
+    {
+      "front": "l'oreille",
+      "back": {
+        "es": "la oreja / el oído",
+        "en": "ear"
+      }
+    },
+    {
+      "front": "le nez",
+      "back": {
+        "es": "la nariz",
+        "en": "nose"
+      }
+    },
+    {
+      "front": "la bouche",
+      "back": {
+        "es": "la boca",
+        "en": "mouth"
+      }
+    },
+    {
+      "front": "la dent",
+      "back": {
+        "es": "el diente",
+        "en": "tooth"
+      }
+    },
+    {
+      "front": "la main",
+      "back": {
+        "es": "la mano",
+        "en": "hand"
+      }
+    },
+    {
+      "front": "le bras",
+      "back": {
+        "es": "el brazo",
+        "en": "arm"
+      }
+    },
+    {
+      "front": "la jambe",
+      "back": {
+        "es": "la pierna",
+        "en": "leg"
+      }
+    },
+    {
+      "front": "le pied",
+      "back": {
+        "es": "el pie",
+        "en": "foot"
+      }
+    },
+    {
+      "front": "le dos",
+      "back": {
+        "es": "la espalda",
+        "en": "back"
+      }
+    },
+    {
+      "front": "le ventre",
+      "back": {
+        "es": "la barriga",
+        "en": "belly"
+      }
+    },
+    {
+      "front": "le cœur",
+      "back": {
+        "es": "el corazón",
+        "en": "heart"
+      }
+    },
+    {
+      "front": "le médecin",
+      "back": {
+        "es": "el médico",
+        "en": "doctor"
+      }
+    },
+    {
+      "front": "la fièvre",
+      "back": {
+        "es": "la fiebre",
+        "en": "fever"
+      }
+    },
+    {
+      "front": "le rhume",
+      "back": {
+        "es": "el resfriado",
+        "en": "cold"
+      }
+    },
+    {
+      "front": "la toux",
+      "back": {
+        "es": "la tos",
+        "en": "cough"
+      }
+    },
+    {
+      "front": "j'ai mal à la tête",
+      "back": {
+        "es": "me duele la cabeza",
+        "en": "I have a headache"
+      }
+    },
+    {
+      "front": "je suis fatigué",
+      "back": {
+        "es": "estoy cansado",
+        "en": "I'm tired"
+      }
+    }
+  ]
+}

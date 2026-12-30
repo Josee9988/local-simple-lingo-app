@@ -1,0 +1,100 @@
+{
+  "id": "it-b2-grammatica-schemi",
+  "language": "it",
+  "level": "B2",
+  "title": {
+    "es": "Italiano B2: Esquemas de gramática",
+    "en": "Italian B2: Grammar charts"
+  },
+  "about": "Original pictures drawn for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Schema: fare, lasciare, sentire, vedere + infinito",
+      "back": {
+        "es": "Construcción causativa y de percepción: «faccio riparare», «lo lascio uscire», «ho sentito suonare».",
+        "en": "Causative and perception constructions: \"faccio riparare\", \"lo lascio uscire\", \"ho sentito suonare\"."
+      },
+      "image": "img/it-b2-causativo.png"
+    },
+    {
+      "front": "Schema: il participio presente e passato",
+      "back": {
+        "es": "Participio presente (sorridente, cantante) y pasado como adjetivo o nombre, y su uso en frases implícitas.",
+        "en": "Present and past participles as adjectives or nouns (sorridente, cantante) and their use in implicit clauses."
+      },
+      "image": "img/it-b2-participio-presente.png"
+    },
+    {
+      "front": "Schema: le frasi scisse",
+      "back": {
+        "es": "Cómo poner énfasis: «è a Marco che ho scritto», «sono stato io a…», «è proprio questo che voglio».",
+        "en": "How to add emphasis: \"è a Marco che ho scritto\", \"sono stato io a…\", \"è proprio questo che voglio\"."
+      },
+      "image": "img/it-b2-frasi-scisse.png"
+    },
+    {
+      "front": "Schema: il periodo ipotetico completo",
+      "back": {
+        "es": "Los tres tipos de condicional más los dos tipos mixtos, con ejemplos de cada uno.",
+        "en": "The three types of conditional sentence plus the two mixed types, with an example of each."
+      },
+      "image": "img/it-b2-periodo-ipotetico-misto.png"
+    },
+    {
+      "front": "Schema: dal verbo al nome",
+      "back": {
+        "es": "Doce verbos y su nombre (decidere → la decisione, partire → la partenza…) para escribir con más formalidad.",
+        "en": "Twelve verbs and their noun (decidere → la decisione, partire → la partenza…) for more formal writing."
+      },
+      "image": "img/it-b2-nominalizzazione.png"
+    },
+    {
+      "front": "Schema: dall’aggettivo al nome astratto",
+      "back": {
+        "es": "Doce adjetivos y su sustantivo abstracto (triste → la tristezza, libero → la libertà…).",
+        "en": "Twelve adjectives and their abstract noun (triste → la tristezza, libero → la libertà…)."
+      },
+      "image": "img/it-b2-nomi-astratti.png"
+    },
+    {
+      "front": "Schema: gerundio e participio nelle frasi implicite",
+      "back": {
+        "es": "Cómo acortar una subordinada con gerundio o participio: «studiando», «essendo stanco», «finito il lavoro».",
+        "en": "How to shorten a subordinate clause with a gerund or participle: \"studiando\", \"essendo stanco\", \"finito il lavoro\"."
+      },
+      "image": "img/it-b2-gerundio-implicite.png"
+    },
+    {
+      "front": "Schema: quando serve il congiuntivo",
+      "back": {
+        "es": "Lista de expresiones de emoción, voluntad, probabilidad, opinión y duda que piden subjuntivo.",
+        "en": "List of expressions of emotion, will, probability, opinion and doubt that require the subjunctive."
+      },
+      "image": "img/it-b2-quando-congiuntivo.png"
+    },
+    {
+      "front": "Schema: locuzioni con preposizione",
+      "back": {
+        "es": "Expresiones fijas con a, in, di, da, con, per, su y senza (a piedi, in fretta, per caso…).",
+        "en": "Set expressions with a, in, di, da, con, per, su and senza (a piedi, in fretta, per caso…)."
+      },
+      "image": "img/it-b2-locuzioni-preposizioni.png"
+    },
+    {
+      "front": "Schema: i verbi del dire e del pensare",
+      "back": {
+        "es": "Qué modo sigue a affermare, sostenere, ritenere, negare, ammettere…: indicativo o subjuntivo.",
+        "en": "Which mood follows affermare, sostenere, ritenere, negare, ammettere…: indicative or subjunctive."
+      },
+      "image": "img/it-b2-verbi-del-dire.png"
+    },
+    {
+      "front": "Schema: locuzioni di tempo",
+      "back": {
+        "es": "Expresiones temporales: nel frattempo, al più presto, d’ora in poi, ormai, finora, poco fa…",
+        "en": "Time expressions: nel frattempo, al più presto, d’ora in poi, ormai, finora, poco fa…"
+      },
+      "image": "img/it-b2-locuzioni-tempo.png"
+    }
+  ]
+}

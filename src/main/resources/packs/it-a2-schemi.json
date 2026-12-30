@@ -1,0 +1,68 @@
+{
+  "id": "it-a2-schemi",
+  "language": "it",
+  "level": "A2",
+  "title": {
+    "es": "Italiano A2: Esquemas e imágenes: pasado, futuro y pronombres",
+    "en": "Italian A2: Charts and pictures: past, future and pronouns"
+  },
+  "about": "Original grammar and vocabulary pictures drawn for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Passato prossimo: avere o essere + participio",
+      "back": {
+        "es": "El pretérito perfecto italiano: auxiliar (avere o essere) en presente + participio. Participios regulares: -ato, -uto, -ito; y los irregulares más comunes.",
+        "en": "The Italian present perfect: auxiliary (avere or essere) in the present + past participle. Regular participles: -ato, -uto, -ito; and the most common irregular ones."
+      },
+      "image": "img/it-a2-passato-prossimo-schema.png"
+    },
+    {
+      "front": "Passato prossimo: essere o avere?",
+      "back": {
+        "es": "Cómo elegir el auxiliar: «essere» con verbos de movimiento y de cambio, reflexivos y «piacere»; «avere» con casi todos los demás.",
+        "en": "How to choose the auxiliary: \"essere\" with verbs of motion and change, reflexives and \"piacere\"; \"avere\" with almost all the others."
+      },
+      "image": "img/it-a2-essere-o-avere.png"
+    },
+    {
+      "front": "L’imperfetto: forme e usi",
+      "back": {
+        "es": "Imperfecto: terminaciones regulares (-avo, -evo, -ivo), los pocos irregulares (essere, fare, dire, bere) y para qué se usa.",
+        "en": "Imperfect: regular endings (-avo, -evo, -ivo), the few irregular verbs (essere, fare, dire, bere) and what it is used for."
+      },
+      "image": "img/it-a2-imperfetto-schema.png"
+    },
+    {
+      "front": "Passato prossimo o imperfetto?",
+      "back": {
+        "es": "Cuándo usar cada pasado: el passato prossimo para acciones terminadas y el imperfetto para hábitos, descripciones y acciones en curso.",
+        "en": "When to use each past tense: passato prossimo for finished actions, imperfetto for habits, descriptions and ongoing actions."
+      },
+      "image": "img/it-a2-pp-o-imperfetto.png"
+    },
+    {
+      "front": "Il futuro semplice",
+      "back": {
+        "es": "Futuro simple: terminaciones -ò, -ai, -à, -emo, -ete, -anno sobre el infinitivo (-are → -erò) y los verbos con raíz irregular.",
+        "en": "Simple future: endings -ò, -ai, -à, -emo, -ete, -anno on the infinitive (-are → -erò) and verbs with an irregular stem."
+      },
+      "image": "img/it-a2-futuro-schema.png"
+    },
+    {
+      "front": "Passato, presente e futuro: la linea del tempo",
+      "back": {
+        "es": "Los tres tiempos con su verbo de ejemplo y las palabras que los acompañan: ieri, oggi, domani…",
+        "en": "The three times with an example verb and the words that go with them: ieri, oggi, domani…"
+      },
+      "image": "img/it-a2-linea-del-tempo.png"
+    },
+    {
+      "front": "I pronomi diretti e indiretti",
+      "back": {
+        "es": "Pronombres átonos de complemento directo (lo, la, li, le) e indirecto (gli, le) y su posición antes del verbo.",
+        "en": "Unstressed direct (lo, la, li, le) and indirect (gli, le) object pronouns and their position before the verb."
+      },
+      "image": "img/it-a2-pronomi-schema.png"
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "id": "en-a1-food",
+  "language": "en",
+  "level": "A1",
+  "title": {
+    "es": "Inglés A1: comida y bebida",
+    "en": "English A1: food and drink"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "coffee",
+      "back": {
+        "es": "café"
+      }
+    },
+    {
+      "front": "tea",
+      "back": {
+        "es": "té"
+      }
+    },
+    {
+      "front": "milk",
+      "back": {
+        "es": "leche"
+      }
+    },
+    {
+      "front": "water",
+      "back": {
+        "es": "agua"
+      }
+    },
+    {
+      "front": "wine",
+      "back": {
+        "es": "vino"
+      }
+    },
+    {
+      "front": "beer",
+      "back": {
+        "es": "cerveza"
+      }
+    },
+    {
+      "front": "juice",
+      "back": {
+        "es": "zumo"
+      }
+    },
+    {
+      "front": "breakfast",
+      "back": {
+        "es": "desayuno"
+      }
+    },
+    {
+      "front": "lunch",
+      "back": {
+        "es": "almuerzo / comida"
+      }
+    },
+    {
+      "front": "dinner",
+      "back": {
+        "es": "cena"
+      }
+    },
+    {
+      "front": "bread",
+      "back": {
+        "es": "pan"
+      }
+    },
+    {
+      "front": "butter",
+      "back": {
+        "es": "mantequilla"
+      }
+    },
+    {
+      "front": "cheese",
+      "back": {
+        "es": "queso"
+      }
+    },
+    {
+      "front": "egg",
+      "back": {
+        "es": "huevo"
+      }
+    },
+    {
+      "front": "meat",
+      "back": {
+        "es": "carne"
+      }
+    },
+    {
+      "front": "fish",
+      "back": {
+        "es": "pescado"
+      }
+    },
+    {
+      "front": "chicken",
+      "back": {
+        "es": "pollo"
+      }
+    },
+    {
+      "front": "ham",
+      "back": {
+        "es": "jamón"
+      }
+    },
+    {
+      "front": "rice",
+      "back": {
+        "es": "arroz"
+      }
+    },
+    {
+      "front": "pasta",
+      "back": {
+        "es": "pasta"
+      }
+    },
+    {
+      "front": "soup",
+      "back": {
+        "es": "sopa"
+      }
+    },
+    {
+      "front": "salad",
+      "back": {
+        "es": "ensalada"
+      }
+    },
+    {
+      "front": "vegetables",
+      "back": {
+        "es": "verduras"
+      }
+    },
+    {
+      "front": "fruit",
+      "back": {
+        "es": "fruta"
+      }
+    },
+    {
+      "front": "apple",
+      "back": {
+        "es": "manzana"
+      }
+    },
+    {
+      "front": "orange",
+      "back": {
+        "es": "naranja"
+      }
+    },
+    {
+      "front": "strawberry",
+      "back": {
+        "es": "fresa"
+      }
+    },
+    {
+      "front": "tomato",
+      "back": {
+        "es": "tomate"
+      }
+    },
+    {
+      "front": "potato",
+      "back": {
+        "es": "patata"
+      }
+    },
+    {
+      "front": "onion",
+      "back": {
+        "es": "cebolla"
+      }
+    },
+    {
+      "front": "salt",
+      "back": {
+        "es": "sal"
+      }
+    },
+    {
+      "front": "pepper",
+      "back": {
+        "es": "pimienta"
+      }
+    },
+    {
+      "front": "sugar",
+      "back": {
+        "es": "azúcar"
+      }
+    },
+    {
+      "front": "cake",
+      "back": {
+        "es": "tarta / pastel"
+      }
+    },
+    {
+      "front": "ice cream",
+      "back": {
+        "es": "helado"
+      }
+    },
+    {
+      "front": "plate",
+      "back": {
+        "es": "plato"
+      }
+    },
+    {
+      "front": "glass",
+      "back": {
+        "es": "vaso"
+      }
+    },
+    {
+      "front": "fork",
+      "back": {
+        "es": "tenedor"
+      }
+    },
+    {
+      "front": "knife",
+      "back": {
+        "es": "cuchillo"
+      }
+    },
+    {
+      "front": "spoon",
+      "back": {
+        "es": "cuchara"
+      }
+    },
+    {
+      "front": "bottle",
+      "back": {
+        "es": "botella"
+      }
+    },
+    {
+      "front": "menu",
+      "back": {
+        "es": "carta / menú"
+      }
+    }
+  ]
+}

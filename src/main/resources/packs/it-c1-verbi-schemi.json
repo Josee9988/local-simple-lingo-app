@@ -1,0 +1,92 @@
+{
+  "id": "it-c1-verbi-schemi",
+  "language": "it",
+  "level": "C1",
+  "title": {
+    "es": "Italiano C1: Fichas de verbos: tiempos compuestos",
+    "en": "Italian C1: Verb cards: compound tenses"
+  },
+  "about": "Original pictures drawn for this project and released under CC0 (emoji are drawn with the Noto Color Emoji font, SIL OFL).",
+  "entries": [
+    {
+      "front": "Scheda del verbo: essere (futuro anteriore, condizionale passato, congiuntivo trapassato)",
+      "back": {
+        "es": "Ficha del verbo «essere» (ser / estar): futuro anteriore, condizionale passato, congiuntivo trapassato, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"essere\" (to be): futuro anteriore, condizionale passato, congiuntivo trapassato, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-c1-verbo-essere.png"
+    },
+    {
+      "front": "Scheda del verbo: avere (futuro anteriore, condizionale passato, congiuntivo trapassato)",
+      "back": {
+        "es": "Ficha del verbo «avere» (tener / haber): futuro anteriore, condizionale passato, congiuntivo trapassato, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"avere\" (to have): futuro anteriore, condizionale passato, congiuntivo trapassato, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-c1-verbo-avere.png"
+    },
+    {
+      "front": "Scheda del verbo: andare (futuro anteriore, condizionale passato, congiuntivo trapassato)",
+      "back": {
+        "es": "Ficha del verbo «andare» (ir): futuro anteriore, condizionale passato, congiuntivo trapassato, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"andare\" (to go): futuro anteriore, condizionale passato, congiuntivo trapassato, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-c1-verbo-andare.png"
+    },
+    {
+      "front": "Scheda del verbo: fare (futuro anteriore, condizionale passato, congiuntivo trapassato)",
+      "back": {
+        "es": "Ficha del verbo «fare» (hacer): futuro anteriore, condizionale passato, congiuntivo trapassato, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"fare\" (to do / to make): futuro anteriore, condizionale passato, congiuntivo trapassato, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-c1-verbo-fare.png"
+    },
+    {
+      "front": "Scheda del verbo: venire (futuro anteriore, condizionale passato, congiuntivo trapassato)",
+      "back": {
+        "es": "Ficha del verbo «venire» (venir): futuro anteriore, condizionale passato, congiuntivo trapassato, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"venire\" (to come): futuro anteriore, condizionale passato, congiuntivo trapassato, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-c1-verbo-venire.png"
+    },
+    {
+      "front": "Scheda del verbo: dire (futuro anteriore, condizionale passato, congiuntivo trapassato)",
+      "back": {
+        "es": "Ficha del verbo «dire» (decir): futuro anteriore, condizionale passato, congiuntivo trapassato, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"dire\" (to say): futuro anteriore, condizionale passato, congiuntivo trapassato, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-c1-verbo-dire.png"
+    },
+    {
+      "front": "Scheda del verbo: vedere (futuro anteriore, condizionale passato, congiuntivo trapassato)",
+      "back": {
+        "es": "Ficha del verbo «vedere» (ver): futuro anteriore, condizionale passato, congiuntivo trapassato, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"vedere\" (to see): futuro anteriore, condizionale passato, congiuntivo trapassato, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-c1-verbo-vedere.png"
+    },
+    {
+      "front": "Scheda del verbo: volere (futuro anteriore, condizionale passato, congiuntivo trapassato)",
+      "back": {
+        "es": "Ficha del verbo «volere» (querer): futuro anteriore, condizionale passato, congiuntivo trapassato, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"volere\" (to want): futuro anteriore, condizionale passato, congiuntivo trapassato, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-c1-verbo-volere.png"
+    },
+    {
+      "front": "Scheda del verbo: potere (futuro anteriore, condizionale passato, congiuntivo trapassato)",
+      "back": {
+        "es": "Ficha del verbo «potere» (poder): futuro anteriore, condizionale passato, congiuntivo trapassato, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"potere\" (can / to be able): futuro anteriore, condizionale passato, congiuntivo trapassato, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-c1-verbo-potere.png"
+    },
+    {
+      "front": "Scheda del verbo: dovere (futuro anteriore, condizionale passato, congiuntivo trapassato)",
+      "back": {
+        "es": "Ficha del verbo «dovere» (deber / tener que): futuro anteriore, condizionale passato, congiuntivo trapassato, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"dovere\" (must / to have to): futuro anteriore, condizionale passato, congiuntivo trapassato, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-c1-verbo-dovere.png"
+    }
+  ]
+}

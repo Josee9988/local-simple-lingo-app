@@ -1,0 +1,376 @@
+{
+  "id": "it-a1-articoli-plurali",
+  "language": "it",
+  "level": "A1",
+  "title": {
+    "es": "Italiano A1: Artículos y plurales con ejemplos",
+    "en": "Italian A1: Articles and plurals with examples"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "il libro → i libri",
+      "back": {
+        "es": "el libro → los libros",
+        "en": "the book → the books"
+      }
+    },
+    {
+      "front": "il tavolo → i tavoli",
+      "back": {
+        "es": "la mesa → las mesas",
+        "en": "the table → the tables"
+      }
+    },
+    {
+      "front": "il ragazzo → i ragazzi",
+      "back": {
+        "es": "el chico → los chicos",
+        "en": "the boy → the boys"
+      }
+    },
+    {
+      "front": "la casa → le case",
+      "back": {
+        "es": "la casa → las casas",
+        "en": "the house → the houses"
+      }
+    },
+    {
+      "front": "la ragazza → le ragazze",
+      "back": {
+        "es": "la chica → las chicas",
+        "en": "the girl → the girls"
+      }
+    },
+    {
+      "front": "la finestra → le finestre",
+      "back": {
+        "es": "la ventana → las ventanas",
+        "en": "the window → the windows"
+      }
+    },
+    {
+      "front": "lo studente → gli studenti",
+      "back": {
+        "es": "el estudiante → los estudiantes",
+        "en": "the student → the students"
+      }
+    },
+    {
+      "front": "lo zaino → gli zaini",
+      "back": {
+        "es": "la mochila → las mochilas",
+        "en": "the backpack → the backpacks"
+      }
+    },
+    {
+      "front": "lo specchio → gli specchi",
+      "back": {
+        "es": "el espejo → los espejos",
+        "en": "the mirror → the mirrors"
+      }
+    },
+    {
+      "front": "l'amico → gli amici",
+      "back": {
+        "es": "el amigo → los amigos",
+        "en": "the friend → the friends"
+      }
+    },
+    {
+      "front": "l'amica → le amiche",
+      "back": {
+        "es": "la amiga → las amigas",
+        "en": "the (female) friend → the friends"
+      }
+    },
+    {
+      "front": "l'albero → gli alberi",
+      "back": {
+        "es": "el árbol → los árboles",
+        "en": "the tree → the trees"
+      }
+    },
+    {
+      "front": "l'isola → le isole",
+      "back": {
+        "es": "la isla → las islas",
+        "en": "the island → the islands"
+      }
+    },
+    {
+      "front": "il ristorante → i ristoranti",
+      "back": {
+        "es": "el restaurante → los restaurantes",
+        "en": "the restaurant → the restaurants"
+      }
+    },
+    {
+      "front": "la lezione → le lezioni",
+      "back": {
+        "es": "la clase → las clases",
+        "en": "the lesson → the lessons"
+      }
+    },
+    {
+      "front": "il fiore → i fiori",
+      "back": {
+        "es": "la flor → las flores",
+        "en": "the flower → the flowers"
+      }
+    },
+    {
+      "front": "la notte → le notti",
+      "back": {
+        "es": "la noche → las noches",
+        "en": "the night → the nights"
+      }
+    },
+    {
+      "front": "il cane → i cani",
+      "back": {
+        "es": "el perro → los perros",
+        "en": "the dog → the dogs"
+      }
+    },
+    {
+      "front": "il gatto → i gatti",
+      "back": {
+        "es": "el gato → los gatos",
+        "en": "the cat → the cats"
+      }
+    },
+    {
+      "front": "il film → i film",
+      "back": {
+        "es": "la película → las películas (no cambia)",
+        "en": "the film → the films (no change)"
+      }
+    },
+    {
+      "front": "il caffè → i caffè",
+      "back": {
+        "es": "el café → los cafés (no cambia)",
+        "en": "the coffee → the coffees (no change)"
+      }
+    },
+    {
+      "front": "la città → le città",
+      "back": {
+        "es": "la ciudad → las ciudades (no cambia)",
+        "en": "the city → the cities (no change)"
+      }
+    },
+    {
+      "front": "il bar → i bar",
+      "back": {
+        "es": "el bar → los bares (no cambia)",
+        "en": "the bar → the bars (no change)"
+      }
+    },
+    {
+      "front": "l'uomo → gli uomini",
+      "back": {
+        "es": "el hombre → los hombres",
+        "en": "the man → the men"
+      }
+    },
+    {
+      "front": "la mano → le mani",
+      "back": {
+        "es": "la mano → las manos",
+        "en": "the hand → the hands"
+      }
+    },
+    {
+      "front": "il dito → le dita",
+      "back": {
+        "es": "el dedo → los dedos",
+        "en": "the finger → the fingers"
+      }
+    },
+    {
+      "front": "l'uovo → le uova",
+      "back": {
+        "es": "el huevo → los huevos",
+        "en": "the egg → the eggs"
+      }
+    },
+    {
+      "front": "il medico → i medici",
+      "back": {
+        "es": "el médico → los médicos",
+        "en": "the doctor → the doctors"
+      }
+    },
+    {
+      "front": "l'amico → gli amici (c + i)",
+      "back": {
+        "es": "el amigo → los amigos (suena /tʃ/)",
+        "en": "the friend → the friends (sounds /tʃ/)"
+      }
+    },
+    {
+      "front": "il parco → i parchi",
+      "back": {
+        "es": "el parque → los parques (c → ch)",
+        "en": "the park → the parks (c → ch)"
+      }
+    },
+    {
+      "front": "il lago → i laghi",
+      "back": {
+        "es": "el lago → los lagos (g → gh)",
+        "en": "the lake → the lakes (g → gh)"
+      }
+    },
+    {
+      "front": "la banca → le banche",
+      "back": {
+        "es": "el banco → los bancos (c → ch)",
+        "en": "the bank → the banks (c → ch)"
+      }
+    },
+    {
+      "front": "la bugia → le bugie",
+      "back": {
+        "es": "la mentira → las mentiras",
+        "en": "the lie → the lies"
+      }
+    },
+    {
+      "front": "un libro, uno studente, una casa, un'amica",
+      "back": {
+        "es": "un libro, un estudiante, una casa, una amiga",
+        "en": "a book, a student, a house, a (female) friend"
+      }
+    },
+    {
+      "front": "Ho un fratello e una sorella.",
+      "back": {
+        "es": "Tengo un hermano y una hermana.",
+        "en": "I have a brother and a sister."
+      }
+    },
+    {
+      "front": "C'è un gatto sul divano.",
+      "back": {
+        "es": "Hay un gato en el sofá.",
+        "en": "There is a cat on the sofa."
+      }
+    },
+    {
+      "front": "Ci sono due gatti sul divano.",
+      "back": {
+        "es": "Hay dos gatos en el sofá.",
+        "en": "There are two cats on the sofa."
+      }
+    },
+    {
+      "front": "Ho molti amici in Italia.",
+      "back": {
+        "es": "Tengo muchos amigos en Italia.",
+        "en": "I have many friends in Italy."
+      }
+    },
+    {
+      "front": "Ho poche amiche qui.",
+      "back": {
+        "es": "Tengo pocas amigas aquí.",
+        "en": "I have few female friends here."
+      }
+    },
+    {
+      "front": "un bel libro, due bei libri",
+      "back": {
+        "es": "un bonito libro, dos bonitos libros",
+        "en": "a nice book, two nice books"
+      }
+    },
+    {
+      "front": "una bella casa, due belle case",
+      "back": {
+        "es": "una bonita casa, dos bonitas casas",
+        "en": "a beautiful house, two beautiful houses"
+      }
+    },
+    {
+      "front": "un ragazzo alto, due ragazzi alti",
+      "back": {
+        "es": "un chico alto, dos chicos altos",
+        "en": "a tall boy, two tall boys"
+      }
+    },
+    {
+      "front": "una ragazza alta, due ragazze alte",
+      "back": {
+        "es": "una chica alta, dos chicas altas",
+        "en": "a tall girl, two tall girls"
+      }
+    },
+    {
+      "front": "un caffè italiano, due caffè italiani",
+      "back": {
+        "es": "un café italiano, dos cafés italianos",
+        "en": "an Italian coffee, two Italian coffees"
+      }
+    },
+    {
+      "front": "La pizza è buona.",
+      "back": {
+        "es": "La pizza está buena.",
+        "en": "The pizza is good."
+      }
+    },
+    {
+      "front": "Le pizze sono buone.",
+      "back": {
+        "es": "Las pizzas están buenas.",
+        "en": "The pizzas are good."
+      }
+    },
+    {
+      "front": "Il libro è sul tavolo.",
+      "back": {
+        "es": "El libro está sobre la mesa.",
+        "en": "The book is on the table."
+      }
+    },
+    {
+      "front": "I libri sono sul tavolo.",
+      "back": {
+        "es": "Los libros están sobre la mesa.",
+        "en": "The books are on the table."
+      }
+    },
+    {
+      "front": "Gli studenti sono in classe.",
+      "back": {
+        "es": "Los estudiantes están en clase.",
+        "en": "The students are in class."
+      }
+    },
+    {
+      "front": "Le studentesse sono in biblioteca.",
+      "back": {
+        "es": "Las estudiantes están en la biblioteca.",
+        "en": "The (female) students are in the library."
+      }
+    },
+    {
+      "front": "L'italiano è una lingua bella.",
+      "back": {
+        "es": "El italiano es una lengua bonita.",
+        "en": "Italian is a beautiful language."
+      }
+    },
+    {
+      "front": "La lingua italiana è musicale.",
+      "back": {
+        "es": "La lengua italiana es musical.",
+        "en": "The Italian language is musical."
+      }
+    }
+  ]
+}

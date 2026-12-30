@@ -1,0 +1,292 @@
+{
+  "id": "de-a2-alltag-gesundheit",
+  "language": "de",
+  "level": "A2",
+  "title": {
+    "es": "Alemán A2: rutina diaria y salud",
+    "en": "German A2: daily routine and health"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "aufwachen",
+      "back": {
+        "es": "despertarse",
+        "en": "to wake up"
+      }
+    },
+    {
+      "front": "aufstehen",
+      "back": {
+        "es": "levantarse",
+        "en": "to get up"
+      }
+    },
+    {
+      "front": "sich waschen",
+      "back": {
+        "es": "lavarse",
+        "en": "to wash"
+      }
+    },
+    {
+      "front": "sich anziehen",
+      "back": {
+        "es": "vestirse",
+        "en": "to get dressed"
+      }
+    },
+    {
+      "front": "duschen",
+      "back": {
+        "es": "ducharse",
+        "en": "to shower"
+      }
+    },
+    {
+      "front": "frühstücken",
+      "back": {
+        "es": "desayunar",
+        "en": "to have breakfast"
+      }
+    },
+    {
+      "front": "ausgehen",
+      "back": {
+        "es": "salir",
+        "en": "to go out"
+      }
+    },
+    {
+      "front": "nach Hause kommen",
+      "back": {
+        "es": "volver a casa",
+        "en": "to come home"
+      }
+    },
+    {
+      "front": "kochen",
+      "back": {
+        "es": "cocinar",
+        "en": "to cook"
+      }
+    },
+    {
+      "front": "putzen",
+      "back": {
+        "es": "limpiar",
+        "en": "to clean"
+      }
+    },
+    {
+      "front": "einkaufen",
+      "back": {
+        "es": "hacer la compra",
+        "en": "to go shopping"
+      }
+    },
+    {
+      "front": "sich ausruhen",
+      "back": {
+        "es": "descansar",
+        "en": "to rest"
+      }
+    },
+    {
+      "front": "ins Bett gehen",
+      "back": {
+        "es": "irse a la cama",
+        "en": "to go to bed"
+      }
+    },
+    {
+      "front": "einschlafen",
+      "back": {
+        "es": "dormirse",
+        "en": "to fall asleep"
+      }
+    },
+    {
+      "front": "das Wochenende",
+      "back": {
+        "es": "el fin de semana",
+        "en": "weekend"
+      }
+    },
+    {
+      "front": "die Freizeit",
+      "back": {
+        "es": "el tiempo libre",
+        "en": "free time"
+      }
+    },
+    {
+      "front": "spazieren gehen",
+      "back": {
+        "es": "pasear",
+        "en": "to go for a walk"
+      }
+    },
+    {
+      "front": "Sport treiben",
+      "back": {
+        "es": "hacer deporte",
+        "en": "to do sport"
+      }
+    },
+    {
+      "front": "singen",
+      "back": {
+        "es": "cantar",
+        "en": "to sing"
+      }
+    },
+    {
+      "front": "tanzen",
+      "back": {
+        "es": "bailar",
+        "en": "to dance"
+      }
+    },
+    {
+      "front": "der Körper",
+      "back": {
+        "es": "el cuerpo",
+        "en": "body"
+      }
+    },
+    {
+      "front": "der Kopf",
+      "back": {
+        "es": "la cabeza",
+        "en": "head"
+      }
+    },
+    {
+      "front": "das Auge",
+      "back": {
+        "es": "el ojo",
+        "en": "eye"
+      }
+    },
+    {
+      "front": "das Ohr",
+      "back": {
+        "es": "la oreja / el oído",
+        "en": "ear"
+      }
+    },
+    {
+      "front": "die Nase",
+      "back": {
+        "es": "la nariz",
+        "en": "nose"
+      }
+    },
+    {
+      "front": "der Mund",
+      "back": {
+        "es": "la boca",
+        "en": "mouth"
+      }
+    },
+    {
+      "front": "der Zahn",
+      "back": {
+        "es": "el diente",
+        "en": "tooth"
+      }
+    },
+    {
+      "front": "die Hand",
+      "back": {
+        "es": "la mano",
+        "en": "hand"
+      }
+    },
+    {
+      "front": "der Arm",
+      "back": {
+        "es": "el brazo",
+        "en": "arm"
+      }
+    },
+    {
+      "front": "das Bein",
+      "back": {
+        "es": "la pierna",
+        "en": "leg"
+      }
+    },
+    {
+      "front": "der Fuß",
+      "back": {
+        "es": "el pie",
+        "en": "foot"
+      }
+    },
+    {
+      "front": "der Rücken",
+      "back": {
+        "es": "la espalda",
+        "en": "back"
+      }
+    },
+    {
+      "front": "der Bauch",
+      "back": {
+        "es": "la barriga",
+        "en": "belly"
+      }
+    },
+    {
+      "front": "das Herz",
+      "back": {
+        "es": "el corazón",
+        "en": "heart"
+      }
+    },
+    {
+      "front": "der Arzt",
+      "back": {
+        "es": "el médico",
+        "en": "doctor"
+      }
+    },
+    {
+      "front": "das Fieber",
+      "back": {
+        "es": "la fiebre",
+        "en": "fever"
+      }
+    },
+    {
+      "front": "die Erkältung",
+      "back": {
+        "es": "el resfriado",
+        "en": "cold"
+      }
+    },
+    {
+      "front": "der Husten",
+      "back": {
+        "es": "la tos",
+        "en": "cough"
+      }
+    },
+    {
+      "front": "Ich habe Kopfschmerzen",
+      "back": {
+        "es": "me duele la cabeza",
+        "en": "I have a headache"
+      }
+    },
+    {
+      "front": "Ich bin müde",
+      "back": {
+        "es": "estoy cansado",
+        "en": "I'm tired"
+      }
+    }
+  ]
+}

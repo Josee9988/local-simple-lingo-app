@@ -1,0 +1,292 @@
+{
+  "id": "it-b1-societa",
+  "language": "it",
+  "level": "B1",
+  "title": {
+    "es": "Italiano B1: Sociedad, medios y tecnología",
+    "en": "Italian B1: Society, media and technology"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "la società",
+      "back": {
+        "es": "la sociedad",
+        "en": "society"
+      }
+    },
+    {
+      "front": "il governo",
+      "back": {
+        "es": "el gobierno",
+        "en": "government"
+      }
+    },
+    {
+      "front": "le elezioni",
+      "back": {
+        "es": "las elecciones",
+        "en": "elections"
+      }
+    },
+    {
+      "front": "la legge",
+      "back": {
+        "es": "la ley",
+        "en": "law"
+      }
+    },
+    {
+      "front": "il cittadino",
+      "back": {
+        "es": "el ciudadano",
+        "en": "citizen"
+      }
+    },
+    {
+      "front": "i diritti",
+      "back": {
+        "es": "los derechos",
+        "en": "rights"
+      }
+    },
+    {
+      "front": "la notizia",
+      "back": {
+        "es": "la noticia",
+        "en": "news item"
+      }
+    },
+    {
+      "front": "il giornale",
+      "back": {
+        "es": "el periódico",
+        "en": "newspaper"
+      }
+    },
+    {
+      "front": "la rivista",
+      "back": {
+        "es": "la revista",
+        "en": "magazine"
+      }
+    },
+    {
+      "front": "il telegiornale",
+      "back": {
+        "es": "el telediario",
+        "en": "TV news"
+      }
+    },
+    {
+      "front": "l'intervista",
+      "back": {
+        "es": "la entrevista (prensa)",
+        "en": "interview (press)"
+      }
+    },
+    {
+      "front": "la pubblicità",
+      "back": {
+        "es": "la publicidad",
+        "en": "advertising"
+      }
+    },
+    {
+      "front": "la rete",
+      "back": {
+        "es": "la red / internet",
+        "en": "the web"
+      }
+    },
+    {
+      "front": "il sito",
+      "back": {
+        "es": "el sitio web",
+        "en": "website"
+      }
+    },
+    {
+      "front": "l'applicazione",
+      "back": {
+        "es": "la aplicación",
+        "en": "app"
+      }
+    },
+    {
+      "front": "la password",
+      "back": {
+        "es": "la contraseña",
+        "en": "password"
+      }
+    },
+    {
+      "front": "scaricare",
+      "back": {
+        "es": "descargar",
+        "en": "to download"
+      }
+    },
+    {
+      "front": "caricare",
+      "back": {
+        "es": "subir / cargar",
+        "en": "to upload"
+      }
+    },
+    {
+      "front": "condividere",
+      "back": {
+        "es": "compartir",
+        "en": "to share"
+      }
+    },
+    {
+      "front": "il social",
+      "back": {
+        "es": "la red social",
+        "en": "social network"
+      }
+    },
+    {
+      "front": "l'ambiente",
+      "back": {
+        "es": "el medio ambiente",
+        "en": "environment"
+      }
+    },
+    {
+      "front": "l'inquinamento",
+      "back": {
+        "es": "la contaminación",
+        "en": "pollution"
+      }
+    },
+    {
+      "front": "il riciclaggio",
+      "back": {
+        "es": "el reciclaje",
+        "en": "recycling"
+      }
+    },
+    {
+      "front": "il cambiamento climatico",
+      "back": {
+        "es": "el cambio climático",
+        "en": "climate change"
+      }
+    },
+    {
+      "front": "l'energia",
+      "back": {
+        "es": "la energía",
+        "en": "energy"
+      }
+    },
+    {
+      "front": "il rifiuto",
+      "back": {
+        "es": "el residuo",
+        "en": "waste"
+      }
+    },
+    {
+      "front": "la scelta",
+      "back": {
+        "es": "la elección",
+        "en": "choice"
+      }
+    },
+    {
+      "front": "il problema",
+      "back": {
+        "es": "el problema",
+        "en": "problem"
+      }
+    },
+    {
+      "front": "la soluzione",
+      "back": {
+        "es": "la solución",
+        "en": "solution"
+      }
+    },
+    {
+      "front": "il vantaggio",
+      "back": {
+        "es": "la ventaja",
+        "en": "advantage"
+      }
+    },
+    {
+      "front": "lo svantaggio",
+      "back": {
+        "es": "la desventaja",
+        "en": "disadvantage"
+      }
+    },
+    {
+      "front": "la differenza",
+      "back": {
+        "es": "la diferencia",
+        "en": "difference"
+      }
+    },
+    {
+      "front": "l'opinione",
+      "back": {
+        "es": "la opinión",
+        "en": "opinion"
+      }
+    },
+    {
+      "front": "il dibattito",
+      "back": {
+        "es": "el debate",
+        "en": "debate"
+      }
+    },
+    {
+      "front": "la maggioranza",
+      "back": {
+        "es": "la mayoría",
+        "en": "majority"
+      }
+    },
+    {
+      "front": "la minoranza",
+      "back": {
+        "es": "la minoría",
+        "en": "minority"
+      }
+    },
+    {
+      "front": "l'immigrazione",
+      "back": {
+        "es": "la inmigración",
+        "en": "immigration"
+      }
+    },
+    {
+      "front": "la cultura",
+      "back": {
+        "es": "la cultura",
+        "en": "culture"
+      }
+    },
+    {
+      "front": "la tradizione",
+      "back": {
+        "es": "la tradición",
+        "en": "tradition"
+      }
+    },
+    {
+      "front": "la festa",
+      "back": {
+        "es": "la fiesta",
+        "en": "holiday / party"
+      }
+    }
+  ]
+}

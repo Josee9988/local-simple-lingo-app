@@ -1,0 +1,292 @@
+{
+  "id": "fr-a1-famille-maison",
+  "language": "fr",
+  "level": "A1",
+  "title": {
+    "es": "Francés A1: familia, casa y colores",
+    "en": "French A1: family, home and colours"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "la famille",
+      "back": {
+        "es": "la familia",
+        "en": "family"
+      }
+    },
+    {
+      "front": "la mère",
+      "back": {
+        "es": "la madre",
+        "en": "mother"
+      }
+    },
+    {
+      "front": "le père",
+      "back": {
+        "es": "el padre",
+        "en": "father"
+      }
+    },
+    {
+      "front": "le frère",
+      "back": {
+        "es": "el hermano",
+        "en": "brother"
+      }
+    },
+    {
+      "front": "la sœur",
+      "back": {
+        "es": "la hermana",
+        "en": "sister"
+      }
+    },
+    {
+      "front": "le fils",
+      "back": {
+        "es": "el hijo",
+        "en": "son"
+      }
+    },
+    {
+      "front": "la fille",
+      "back": {
+        "es": "la hija / la chica",
+        "en": "daughter / girl"
+      }
+    },
+    {
+      "front": "le grand-père",
+      "back": {
+        "es": "el abuelo",
+        "en": "grandfather"
+      }
+    },
+    {
+      "front": "la grand-mère",
+      "back": {
+        "es": "la abuela",
+        "en": "grandmother"
+      }
+    },
+    {
+      "front": "l'oncle",
+      "back": {
+        "es": "el tío",
+        "en": "uncle"
+      }
+    },
+    {
+      "front": "la tante",
+      "back": {
+        "es": "la tía",
+        "en": "aunt"
+      }
+    },
+    {
+      "front": "le mari",
+      "back": {
+        "es": "el marido",
+        "en": "husband"
+      }
+    },
+    {
+      "front": "la femme",
+      "back": {
+        "es": "la mujer / la esposa",
+        "en": "woman / wife"
+      }
+    },
+    {
+      "front": "l'ami",
+      "back": {
+        "es": "el amigo",
+        "en": "friend"
+      }
+    },
+    {
+      "front": "l'enfant",
+      "back": {
+        "es": "el niño",
+        "en": "child"
+      }
+    },
+    {
+      "front": "le voisin",
+      "back": {
+        "es": "el vecino",
+        "en": "neighbour"
+      }
+    },
+    {
+      "front": "la maison",
+      "back": {
+        "es": "la casa",
+        "en": "house"
+      }
+    },
+    {
+      "front": "l'appartement",
+      "back": {
+        "es": "el piso",
+        "en": "flat"
+      }
+    },
+    {
+      "front": "la chambre",
+      "back": {
+        "es": "la habitación",
+        "en": "bedroom"
+      }
+    },
+    {
+      "front": "la cuisine",
+      "back": {
+        "es": "la cocina",
+        "en": "kitchen"
+      }
+    },
+    {
+      "front": "la salle de bain",
+      "back": {
+        "es": "el baño",
+        "en": "bathroom"
+      }
+    },
+    {
+      "front": "le salon",
+      "back": {
+        "es": "el salón",
+        "en": "living room"
+      }
+    },
+    {
+      "front": "la porte",
+      "back": {
+        "es": "la puerta",
+        "en": "door"
+      }
+    },
+    {
+      "front": "la fenêtre",
+      "back": {
+        "es": "la ventana",
+        "en": "window"
+      }
+    },
+    {
+      "front": "la table",
+      "back": {
+        "es": "la mesa",
+        "en": "table"
+      }
+    },
+    {
+      "front": "la chaise",
+      "back": {
+        "es": "la silla",
+        "en": "chair"
+      }
+    },
+    {
+      "front": "le lit",
+      "back": {
+        "es": "la cama",
+        "en": "bed"
+      }
+    },
+    {
+      "front": "la clé",
+      "back": {
+        "es": "la llave",
+        "en": "key"
+      }
+    },
+    {
+      "front": "le livre",
+      "back": {
+        "es": "el libro",
+        "en": "book"
+      }
+    },
+    {
+      "front": "le téléphone",
+      "back": {
+        "es": "el teléfono",
+        "en": "phone"
+      }
+    },
+    {
+      "front": "rouge",
+      "back": {
+        "es": "rojo",
+        "en": "red"
+      }
+    },
+    {
+      "front": "bleu",
+      "back": {
+        "es": "azul",
+        "en": "blue"
+      }
+    },
+    {
+      "front": "vert",
+      "back": {
+        "es": "verde",
+        "en": "green"
+      }
+    },
+    {
+      "front": "jaune",
+      "back": {
+        "es": "amarillo",
+        "en": "yellow"
+      }
+    },
+    {
+      "front": "noir",
+      "back": {
+        "es": "negro",
+        "en": "black"
+      }
+    },
+    {
+      "front": "blanc",
+      "back": {
+        "es": "blanco",
+        "en": "white"
+      }
+    },
+    {
+      "front": "gris",
+      "back": {
+        "es": "gris",
+        "en": "grey"
+      }
+    },
+    {
+      "front": "petit",
+      "back": {
+        "es": "pequeño",
+        "en": "small"
+      }
+    },
+    {
+      "front": "grand",
+      "back": {
+        "es": "grande / alto",
+        "en": "big / tall"
+      }
+    },
+    {
+      "front": "nouveau",
+      "back": {
+        "es": "nuevo",
+        "en": "new"
+      }
+    }
+  ]
+}

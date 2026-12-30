@@ -1,0 +1,376 @@
+{
+  "id": "it-c1-modi-di-dire",
+  "language": "it",
+  "level": "C1",
+  "title": {
+    "es": "Italiano C1: Modismos y locuciones frecuentes",
+    "en": "Italian C1: Common idioms and set phrases"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Essere in alto mare.",
+      "back": {
+        "es": "Estar muy lejos de terminar.",
+        "en": "To be far from finishing."
+      }
+    },
+    {
+      "front": "Gettare la spugna.",
+      "back": {
+        "es": "Tirar la toalla.",
+        "en": "To throw in the towel."
+      }
+    },
+    {
+      "front": "Giocare a carte scoperte.",
+      "back": {
+        "es": "Jugar con las cartas sobre la mesa.",
+        "en": "To play with one's cards on the table."
+      }
+    },
+    {
+      "front": "Fare il bello e il cattivo tempo.",
+      "back": {
+        "es": "Hacer y deshacer a su antojo.",
+        "en": "To call the shots."
+      }
+    },
+    {
+      "front": "Fare un buco nell'acqua.",
+      "back": {
+        "es": "Dar en el vacío / fracasar.",
+        "en": "To draw a blank / to fail."
+      }
+    },
+    {
+      "front": "Sentirsi un pesce fuor d'acqua.",
+      "back": {
+        "es": "Sentirse como pez fuera del agua.",
+        "en": "To feel like a fish out of water."
+      }
+    },
+    {
+      "front": "Avere un diavolo per capello.",
+      "back": {
+        "es": "Estar de un humor de perros.",
+        "en": "To be hopping mad."
+      }
+    },
+    {
+      "front": "Avere il cuore in gola.",
+      "back": {
+        "es": "Tener el corazón en un puño.",
+        "en": "To have one's heart in one's mouth."
+      }
+    },
+    {
+      "front": "Avere la luna storta.",
+      "back": {
+        "es": "Estar de mal humor.",
+        "en": "To be in a bad mood."
+      }
+    },
+    {
+      "front": "Avere qualcosa sulla punta della lingua.",
+      "back": {
+        "es": "Tener algo en la punta de la lengua.",
+        "en": "To have something on the tip of one's tongue."
+      }
+    },
+    {
+      "front": "Mettere il carro davanti ai buoi.",
+      "back": {
+        "es": "Poner el carro delante de los bueyes.",
+        "en": "To put the cart before the horse."
+      }
+    },
+    {
+      "front": "Mettere la pulce nell'orecchio.",
+      "back": {
+        "es": "Meter una duda en la cabeza.",
+        "en": "To put a bug in someone's ear."
+      }
+    },
+    {
+      "front": "Mettere i puntini sulle i.",
+      "back": {
+        "es": "Poner los puntos sobre las íes.",
+        "en": "To dot the i's."
+      }
+    },
+    {
+      "front": "Mettere il dito nella piaga.",
+      "back": {
+        "es": "Poner el dedo en la llaga.",
+        "en": "To touch a sore spot."
+      }
+    },
+    {
+      "front": "Mettere alle strette.",
+      "back": {
+        "es": "Poner entre la espada y la pared.",
+        "en": "To corner someone."
+      }
+    },
+    {
+      "front": "Tirare l'acqua al proprio mulino.",
+      "back": {
+        "es": "Arrimar el ascua a su sardina.",
+        "en": "To bring grist to one's own mill."
+      }
+    },
+    {
+      "front": "Tirare le somme.",
+      "back": {
+        "es": "Sacar conclusiones.",
+        "en": "To sum up / to draw conclusions."
+      }
+    },
+    {
+      "front": "Tagliare i ponti con qualcuno.",
+      "back": {
+        "es": "Romper los puentes con alguien.",
+        "en": "To cut ties with someone."
+      }
+    },
+    {
+      "front": "Stare con le mani in mano.",
+      "back": {
+        "es": "Estar de brazos cruzados.",
+        "en": "To sit twiddling one's thumbs."
+      }
+    },
+    {
+      "front": "Restare di stucco.",
+      "back": {
+        "es": "Quedarse de piedra.",
+        "en": "To be dumbfounded."
+      }
+    },
+    {
+      "front": "Restare a secco.",
+      "back": {
+        "es": "Quedarse sin blanca / sin gasolina.",
+        "en": "To run out (of money or fuel)."
+      }
+    },
+    {
+      "front": "Salvare capra e cavoli.",
+      "back": {
+        "es": "Nadar y guardar la ropa.",
+        "en": "To have it both ways."
+      }
+    },
+    {
+      "front": "Saltare di palo in frasca.",
+      "back": {
+        "es": "Saltar de un tema a otro.",
+        "en": "To jump from one subject to another."
+      }
+    },
+    {
+      "front": "Avere l'acqua alla gola.",
+      "back": {
+        "es": "Estar con el agua al cuello.",
+        "en": "To be in deep trouble."
+      }
+    },
+    {
+      "front": "Sputare il rospo.",
+      "back": {
+        "es": "Soltar lo que se lleva dentro.",
+        "en": "To spit it out."
+      }
+    },
+    {
+      "front": "Svegliare il can che dorme.",
+      "back": {
+        "es": "Despertar al perro dormido.",
+        "en": "To let sleeping dogs lie (do the opposite)."
+      }
+    },
+    {
+      "front": "Uscire dai gangheri.",
+      "back": {
+        "es": "Salirse de sus casillas.",
+        "en": "To fly off the handle."
+      }
+    },
+    {
+      "front": "Vedere tutto nero.",
+      "back": {
+        "es": "Verlo todo negro.",
+        "en": "To see everything in black."
+      }
+    },
+    {
+      "front": "Vendere la pelle dell'orso prima di averlo ucciso.",
+      "back": {
+        "es": "Vender la piel del oso antes de cazarlo.",
+        "en": "To count one's chickens before they hatch."
+      }
+    },
+    {
+      "front": "Andare a rotoli.",
+      "back": {
+        "es": "Irse al traste.",
+        "en": "To go to pieces."
+      }
+    },
+    {
+      "front": "Andare in fumo.",
+      "back": {
+        "es": "Quedar en nada.",
+        "en": "To go up in smoke."
+      }
+    },
+    {
+      "front": "Andare a farsi benedire.",
+      "back": {
+        "es": "Irse al garete.",
+        "en": "To go down the drain."
+      }
+    },
+    {
+      "front": "Battere la fiacca.",
+      "back": {
+        "es": "Hacer el vago.",
+        "en": "To slack off."
+      }
+    },
+    {
+      "front": "Cadere a pennello.",
+      "back": {
+        "es": "Venir como anillo al dedo.",
+        "en": "To fit like a glove."
+      }
+    },
+    {
+      "front": "Cercare il pelo nell'uovo.",
+      "back": {
+        "es": "Buscar tres pies al gato.",
+        "en": "To split hairs."
+      }
+    },
+    {
+      "front": "Dare il benservito.",
+      "back": {
+        "es": "Despedir a alguien.",
+        "en": "To give someone their marching orders."
+      }
+    },
+    {
+      "front": "Dare man forte.",
+      "back": {
+        "es": "Echar una mano / apoyar.",
+        "en": "To lend support."
+      }
+    },
+    {
+      "front": "Dire pane al pane e vino al vino.",
+      "back": {
+        "es": "Llamar al pan pan y al vino vino.",
+        "en": "To call a spade a spade."
+      }
+    },
+    {
+      "front": "Fare di tutta l'erba un fascio.",
+      "back": {
+        "es": "Meter a todos en el mismo saco.",
+        "en": "To lump everything together."
+      }
+    },
+    {
+      "front": "Fare il passo più lungo della gamba.",
+      "back": {
+        "es": "Dar un paso más largo que la pierna.",
+        "en": "To bite off more than one can chew."
+      }
+    },
+    {
+      "front": "Farla franca.",
+      "back": {
+        "es": "Salirse con la suya / librarse.",
+        "en": "To get away with it."
+      }
+    },
+    {
+      "front": "Gettare fumo negli occhi.",
+      "back": {
+        "es": "Echar humo / engañar.",
+        "en": "To throw dust in someone's eyes."
+      }
+    },
+    {
+      "front": "Lavarsene le mani.",
+      "back": {
+        "es": "Lavarse las manos.",
+        "en": "To wash one's hands of it."
+      }
+    },
+    {
+      "front": "Non stare nella pelle.",
+      "back": {
+        "es": "No caber en sí de gozo.",
+        "en": "To be bursting with excitement."
+      }
+    },
+    {
+      "front": "Perdere il filo del discorso.",
+      "back": {
+        "es": "Perder el hilo.",
+        "en": "To lose the thread."
+      }
+    },
+    {
+      "front": "Prendere piede.",
+      "back": {
+        "es": "Arraigar / ganar terreno.",
+        "en": "To catch on."
+      }
+    },
+    {
+      "front": "Rompere le scatole a qualcuno.",
+      "back": {
+        "es": "Dar la lata a alguien.",
+        "en": "To get on someone's nerves."
+      }
+    },
+    {
+      "front": "Stare sulle spine.",
+      "back": {
+        "es": "Estar en ascuas.",
+        "en": "To be on tenterhooks."
+      }
+    },
+    {
+      "front": "Toccare il cielo con un dito.",
+      "back": {
+        "es": "Tocar el cielo con las manos.",
+        "en": "To be over the moon."
+      }
+    },
+    {
+      "front": "Ficcare il naso negli affari altrui.",
+      "back": {
+        "es": "Meter las narices en asuntos ajenos.",
+        "en": "To poke one's nose into other people's business."
+      }
+    },
+    {
+      "front": "Chiudere un occhio.",
+      "back": {
+        "es": "Hacer la vista gorda.",
+        "en": "To turn a blind eye."
+      }
+    },
+    {
+      "front": "Essere al capolinea.",
+      "back": {
+        "es": "Haber llegado al final del trayecto.",
+        "en": "To have reached the end of the line."
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "it-c2-schemi",
+  "language": "it",
+  "level": "C2",
+  "title": {
+    "es": "Italiano C2: Esquemas e imágenes: construcciones, matices y proverbios",
+    "en": "Italian C2: Charts and pictures: constructions, nuances and proverbs"
+  },
+  "about": "Original grammar and vocabulary pictures drawn for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Le proposizioni implicite",
+      "back": {
+        "es": "Cómo condensar una subordinada con gerundio, participio o infinitivo: «Finita la lezione, uscì», «Pur essendo stanco…», «Dopo aver mangiato…».",
+        "en": "How to condense a subordinate clause with a gerund, participle or infinitive: \"Finita la lezione, uscì\", \"Pur essendo stanco…\", \"Dopo aver mangiato…\"."
+      },
+      "image": "img/it-c2-forme-implicite.png"
+    },
+    {
+      "front": "Forme letterarie e arcaismi",
+      "back": {
+        "es": "Palabras y formas propias de la lengua literaria: egli/ella/essi, altresì, giammai, ove, uopo, apócopes y la inversión del orden.",
+        "en": "Words and forms of literary Italian: egli/ella/essi, altresì, giammai, ove, uopo, apocope and word-order inversion."
+      },
+      "image": "img/it-c2-registro-letterario-schema.png"
+    },
+    {
+      "front": "Proverbi italiani",
+      "back": {
+        "es": "Diez proverbios italianos con su explicación en italiano sencillo. Mira qué situación describen y recuerda su equivalente en tu idioma.",
+        "en": "Ten Italian proverbs with an explanation in simple Italian. Think of the situation each describes and recall its equivalent in your language."
+      },
+      "image": "img/it-c2-proverbi-schema.png"
+    },
+    {
+      "front": "Sfumature di intensità",
+      "back": {
+        "es": "Escalas de intensidad: sinónimos ordenados de menos a más fuerte (arrabbiato → furioso, bello → magnifico…), útiles para elegir la palabra exacta.",
+        "en": "Scales of intensity: synonyms ordered from weaker to stronger (arrabbiato → furioso, bello → magnifico…), useful to choose the exact word."
+      },
+      "image": "img/it-c2-sfumature-intensita.png"
+    },
+    {
+      "front": "Nomi alterati e falsi alterati",
+      "back": {
+        "es": "Los sufijos alterativos (-ino, -etto, -one, -accio, -uccio…) y los «falsos alterados», que parecen un diminutivo pero son otra palabra.",
+        "en": "Alterative suffixes (-ino, -etto, -one, -accio, -uccio…) and \"false alterations\", which look like a diminutive but are a different word."
+      },
+      "image": "img/it-c2-alterati.png"
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "id": "it-a2-corpo",
+  "language": "it",
+  "level": "A2",
+  "title": {
+    "es": "Italiano A2: Cuerpo y salud",
+    "en": "Italian A2: Body and health"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "il corpo",
+      "back": {
+        "es": "el cuerpo",
+        "en": "body"
+      }
+    },
+    {
+      "front": "la testa",
+      "back": {
+        "es": "la cabeza",
+        "en": "head"
+      }
+    },
+    {
+      "front": "il viso",
+      "back": {
+        "es": "la cara",
+        "en": "face"
+      }
+    },
+    {
+      "front": "l'occhio",
+      "back": {
+        "es": "el ojo",
+        "en": "eye"
+      }
+    },
+    {
+      "front": "l'orecchio",
+      "back": {
+        "es": "el oído / la oreja",
+        "en": "ear"
+      }
+    },
+    {
+      "front": "il naso",
+      "back": {
+        "es": "la nariz",
+        "en": "nose"
+      }
+    },
+    {
+      "front": "la bocca",
+      "back": {
+        "es": "la boca",
+        "en": "mouth"
+      }
+    },
+    {
+      "front": "il dente",
+      "back": {
+        "es": "el diente",
+        "en": "tooth"
+      }
+    },
+    {
+      "front": "il collo",
+      "back": {
+        "es": "el cuello",
+        "en": "neck"
+      }
+    },
+    {
+      "front": "la spalla",
+      "back": {
+        "es": "el hombro",
+        "en": "shoulder"
+      }
+    },
+    {
+      "front": "il braccio",
+      "back": {
+        "es": "el brazo",
+        "en": "arm"
+      }
+    },
+    {
+      "front": "la mano",
+      "back": {
+        "es": "la mano",
+        "en": "hand"
+      }
+    },
+    {
+      "front": "il dito",
+      "back": {
+        "es": "el dedo",
+        "en": "finger"
+      }
+    },
+    {
+      "front": "la schiena",
+      "back": {
+        "es": "la espalda",
+        "en": "back"
+      }
+    },
+    {
+      "front": "la pancia",
+      "back": {
+        "es": "la barriga",
+        "en": "belly"
+      }
+    },
+    {
+      "front": "la gamba",
+      "back": {
+        "es": "la pierna",
+        "en": "leg"
+      }
+    },
+    {
+      "front": "il ginocchio",
+      "back": {
+        "es": "la rodilla",
+        "en": "knee"
+      }
+    },
+    {
+      "front": "il piede",
+      "back": {
+        "es": "el pie",
+        "en": "foot"
+      }
+    },
+    {
+      "front": "il cuore",
+      "back": {
+        "es": "el corazón",
+        "en": "heart"
+      }
+    },
+    {
+      "front": "la salute",
+      "back": {
+        "es": "la salud",
+        "en": "health"
+      }
+    },
+    {
+      "front": "il medico",
+      "back": {
+        "es": "el médico",
+        "en": "doctor"
+      }
+    },
+    {
+      "front": "l'ospedale",
+      "back": {
+        "es": "el hospital",
+        "en": "hospital"
+      }
+    },
+    {
+      "front": "la medicina",
+      "back": {
+        "es": "la medicina",
+        "en": "medicine"
+      }
+    },
+    {
+      "front": "la febbre",
+      "back": {
+        "es": "la fiebre",
+        "en": "fever"
+      }
+    },
+    {
+      "front": "il raffreddore",
+      "back": {
+        "es": "el resfriado",
+        "en": "cold (illness)"
+      }
+    },
+    {
+      "front": "la tosse",
+      "back": {
+        "es": "la tos",
+        "en": "cough"
+      }
+    },
+    {
+      "front": "il mal di testa",
+      "back": {
+        "es": "el dolor de cabeza",
+        "en": "headache"
+      }
+    },
+    {
+      "front": "il mal di gola",
+      "back": {
+        "es": "el dolor de garganta",
+        "en": "sore throat"
+      }
+    },
+    {
+      "front": "il dolore",
+      "back": {
+        "es": "el dolor",
+        "en": "pain"
+      }
+    },
+    {
+      "front": "stare male",
+      "back": {
+        "es": "encontrarse mal",
+        "en": "to feel ill"
+      }
+    },
+    {
+      "front": "sentirsi bene",
+      "back": {
+        "es": "sentirse bien",
+        "en": "to feel well"
+      }
+    },
+    {
+      "front": "avere fame",
+      "back": {
+        "es": "tener hambre",
+        "en": "to be hungry"
+      }
+    },
+    {
+      "front": "avere sete",
+      "back": {
+        "es": "tener sed",
+        "en": "to be thirsty"
+      }
+    },
+    {
+      "front": "avere sonno",
+      "back": {
+        "es": "tener sueño",
+        "en": "to be sleepy"
+      }
+    },
+    {
+      "front": "essere stanco",
+      "back": {
+        "es": "estar cansado",
+        "en": "to be tired"
+      }
+    },
+    {
+      "front": "fa male",
+      "back": {
+        "es": "duele",
+        "en": "it hurts"
+      }
+    },
+    {
+      "front": "guarire",
+      "back": {
+        "es": "curarse / sanar",
+        "en": "to recover"
+      }
+    },
+    {
+      "front": "la ricetta medica",
+      "back": {
+        "es": "la receta médica",
+        "en": "prescription"
+      }
+    }
+  ]
+}

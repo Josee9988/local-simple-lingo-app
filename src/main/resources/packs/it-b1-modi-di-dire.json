@@ -1,0 +1,243 @@
+{
+  "id": "it-b1-modi-di-dire",
+  "language": "it",
+  "level": "B1",
+  "title": {
+    "es": "Italiano B1: Modismos y expresiones italianas",
+    "en": "Italian B1: Italian idioms and expressions"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "in bocca al lupo!",
+      "back": {
+        "es": "¡mucha suerte! (lit. a la boca del lobo)",
+        "en": "good luck! (lit. into the wolf's mouth)"
+      }
+    },
+    {
+      "front": "crepi!",
+      "back": {
+        "es": "respuesta a «in bocca al lupo»",
+        "en": "reply to \"in bocca al lupo\""
+      }
+    },
+    {
+      "front": "avere le mani in pasta",
+      "back": {
+        "es": "estar metido en el asunto",
+        "en": "to have a hand in things"
+      }
+    },
+    {
+      "front": "non vedere l'ora",
+      "back": {
+        "es": "estar deseando",
+        "en": "to be looking forward to"
+      }
+    },
+    {
+      "front": "prendere in giro",
+      "back": {
+        "es": "tomar el pelo",
+        "en": "to make fun of"
+      }
+    },
+    {
+      "front": "essere al verde",
+      "back": {
+        "es": "estar sin blanca",
+        "en": "to be broke"
+      }
+    },
+    {
+      "front": "costare un occhio della testa",
+      "back": {
+        "es": "costar un ojo de la cara",
+        "en": "to cost an arm and a leg"
+      }
+    },
+    {
+      "front": "avere un chiodo fisso",
+      "back": {
+        "es": "tener una idea fija",
+        "en": "to be obsessed with something"
+      }
+    },
+    {
+      "front": "colpo di fulmine",
+      "back": {
+        "es": "flechazo",
+        "en": "love at first sight"
+      }
+    },
+    {
+      "front": "essere in forma",
+      "back": {
+        "es": "estar en forma",
+        "en": "to be in good shape"
+      }
+    },
+    {
+      "front": "fare una figuraccia",
+      "back": {
+        "es": "quedar mal / hacer el ridículo",
+        "en": "to make a fool of oneself"
+      }
+    },
+    {
+      "front": "mettere i bastoni tra le ruote",
+      "back": {
+        "es": "poner palos en las ruedas",
+        "en": "to put a spanner in the works"
+      }
+    },
+    {
+      "front": "piove sul bagnato",
+      "back": {
+        "es": "llueve sobre mojado",
+        "en": "it never rains but it pours"
+      }
+    },
+    {
+      "front": "chi dorme non piglia pesci",
+      "back": {
+        "es": "a quien madruga Dios le ayuda (lit. quien duerme no pesca)",
+        "en": "the early bird catches the worm"
+      }
+    },
+    {
+      "front": "meglio tardi che mai",
+      "back": {
+        "es": "más vale tarde que nunca",
+        "en": "better late than never"
+      }
+    },
+    {
+      "front": "l'abito non fa il monaco",
+      "back": {
+        "es": "el hábito no hace al monje",
+        "en": "don't judge a book by its cover"
+      }
+    },
+    {
+      "front": "tra il dire e il fare c'è di mezzo il mare",
+      "back": {
+        "es": "del dicho al hecho hay mucho trecho",
+        "en": "easier said than done"
+      }
+    },
+    {
+      "front": "ogni lasciata è persa",
+      "back": {
+        "es": "quien no aprovecha pierde",
+        "en": "seize the chance"
+      }
+    },
+    {
+      "front": "non c'è due senza tre",
+      "back": {
+        "es": "no hay dos sin tres",
+        "en": "good/bad things come in threes"
+      }
+    },
+    {
+      "front": "essere nato con la camicia",
+      "back": {
+        "es": "haber nacido de pie",
+        "en": "to be born lucky"
+      }
+    },
+    {
+      "front": "in men che non si dica",
+      "back": {
+        "es": "en un abrir y cerrar de ojos",
+        "en": "in no time at all"
+      }
+    },
+    {
+      "front": "a occhio e croce",
+      "back": {
+        "es": "a ojo de buen cubero",
+        "en": "roughly"
+      }
+    },
+    {
+      "front": "acqua in bocca!",
+      "back": {
+        "es": "¡ni una palabra!",
+        "en": "mum's the word!"
+      }
+    },
+    {
+      "front": "fare orecchie da mercante",
+      "back": {
+        "es": "hacer oídos sordos",
+        "en": "to turn a deaf ear"
+      }
+    },
+    {
+      "front": "ci vuole pazienza",
+      "back": {
+        "es": "hace falta paciencia",
+        "en": "it takes patience"
+      }
+    },
+    {
+      "front": "che sbadato!",
+      "back": {
+        "es": "¡qué despistado!",
+        "en": "how absent-minded!"
+      }
+    },
+    {
+      "front": "senza dubbio",
+      "back": {
+        "es": "sin duda",
+        "en": "without a doubt"
+      }
+    },
+    {
+      "front": "per carità!",
+      "back": {
+        "es": "¡por favor, no! / ¡ni hablar!",
+        "en": "heaven forbid!"
+      }
+    },
+    {
+      "front": "magari fosse vero",
+      "back": {
+        "es": "ojalá fuera verdad",
+        "en": "if only it were true"
+      }
+    },
+    {
+      "front": "ma dai!",
+      "back": {
+        "es": "¡venga ya!",
+        "en": "come on!"
+      }
+    },
+    {
+      "front": "mamma mia!",
+      "back": {
+        "es": "¡madre mía!",
+        "en": "my goodness!"
+      }
+    },
+    {
+      "front": "boh",
+      "back": {
+        "es": "ni idea",
+        "en": "no idea"
+      }
+    },
+    {
+      "front": "figurati!",
+      "back": {
+        "es": "¡no hay de qué!",
+        "en": "don't mention it!"
+      }
+    }
+  ]
+}

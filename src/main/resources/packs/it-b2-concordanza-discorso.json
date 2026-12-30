@@ -1,0 +1,383 @@
+{
+  "id": "it-b2-concordanza-discorso",
+  "language": "it",
+  "level": "B2",
+  "title": {
+    "es": "Italiano B2: Discurso indirecto, concordancia y condiciones complejas",
+    "en": "Italian B2: Reported speech, sequence of tenses and complex conditions"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Ha detto: \"Verrò domani.\" → Ha detto che sarebbe venuto il giorno dopo.",
+      "back": {
+        "es": "Dijo: «Vendré mañana.» → Dijo que vendría al día siguiente.",
+        "en": "He said: \"I'll come tomorrow.\" → He said he would come the next day."
+      }
+    },
+    {
+      "front": "Mi ha detto che oggi non poteva uscire.",
+      "back": {
+        "es": "Me dijo que hoy no podía salir.",
+        "en": "He told me he couldn't go out today."
+      }
+    },
+    {
+      "front": "Mi ha detto: \"Sono stanco.\" → Mi ha detto che era stanco.",
+      "back": {
+        "es": "Me dijo: «Estoy cansado.» → Me dijo que estaba cansado.",
+        "en": "He told me: \"I'm tired.\" → He told me he was tired."
+      }
+    },
+    {
+      "front": "Mi ha chiesto se volevo un caffè.",
+      "back": {
+        "es": "Me preguntó si quería un café.",
+        "en": "He asked me if I wanted a coffee."
+      }
+    },
+    {
+      "front": "Ha chiesto che cosa avessimo fatto.",
+      "back": {
+        "es": "Preguntó qué habíamos hecho.",
+        "en": "He asked what we had done."
+      }
+    },
+    {
+      "front": "Mi ha detto di aspettare.",
+      "back": {
+        "es": "Me dijo que esperase.",
+        "en": "He told me to wait."
+      }
+    },
+    {
+      "front": "Mi ha pregato di non dirlo a nessuno.",
+      "back": {
+        "es": "Me rogó que no se lo dijera a nadie.",
+        "en": "He begged me not to tell anyone."
+      }
+    },
+    {
+      "front": "Mi ha promesso che avrebbe telefonato.",
+      "back": {
+        "es": "Me prometió que llamaría.",
+        "en": "He promised me he would phone."
+      }
+    },
+    {
+      "front": "Disse che il giorno prima era stato a Roma.",
+      "back": {
+        "es": "Dijo que el día anterior había estado en Roma.",
+        "en": "He said he had been to Rome the day before."
+      }
+    },
+    {
+      "front": "Pensavo che tu fossi a casa.",
+      "back": {
+        "es": "Pensaba que estabas en casa.",
+        "en": "I thought you were at home."
+      }
+    },
+    {
+      "front": "Credevo che avesse già finito.",
+      "back": {
+        "es": "Creía que ya había terminado.",
+        "en": "I thought he had already finished."
+      }
+    },
+    {
+      "front": "Speravo che venissi anche tu.",
+      "back": {
+        "es": "Esperaba que vinieras tú también.",
+        "en": "I was hoping you would come too."
+      }
+    },
+    {
+      "front": "Volevo che mi dicessi la verità.",
+      "back": {
+        "es": "Quería que me dijeras la verdad.",
+        "en": "I wanted you to tell me the truth."
+      }
+    },
+    {
+      "front": "Sembrava che nessuno capisse.",
+      "back": {
+        "es": "Parecía que nadie entendía.",
+        "en": "It seemed that nobody understood."
+      }
+    },
+    {
+      "front": "Era necessario che ci fosse più tempo.",
+      "back": {
+        "es": "Era necesario que hubiera más tiempo.",
+        "en": "It was necessary for there to be more time."
+      }
+    },
+    {
+      "front": "Avevo paura che fosse troppo tardi.",
+      "back": {
+        "es": "Temía que fuera demasiado tarde.",
+        "en": "I was afraid it was too late."
+      }
+    },
+    {
+      "front": "Se avessi saputo che venivi, ti avrei aspettato.",
+      "back": {
+        "es": "Si hubiera sabido que venías, te habría esperado.",
+        "en": "If I had known you were coming, I would have waited for you."
+      }
+    },
+    {
+      "front": "Se non fossi stato malato, sarei venuto.",
+      "back": {
+        "es": "Si no hubiera estado enfermo, habría venido.",
+        "en": "If I hadn't been ill, I would have come."
+      }
+    },
+    {
+      "front": "Se avessi più soldi, ora starei in vacanza.",
+      "back": {
+        "es": "Si tuviera más dinero, ahora estaría de vacaciones.",
+        "en": "If I had more money, I would be on holiday now."
+      }
+    },
+    {
+      "front": "Se avessi studiato allora, oggi parlerei meglio.",
+      "back": {
+        "es": "Si hubiera estudiado entonces, hoy hablaría mejor.",
+        "en": "If I had studied then, I would speak better today."
+      }
+    },
+    {
+      "front": "Magari fosse vero!",
+      "back": {
+        "es": "¡Ojalá fuera verdad!",
+        "en": "If only it were true!"
+      }
+    },
+    {
+      "front": "Magari me l'avessi detto prima!",
+      "back": {
+        "es": "¡Ojalá me lo hubieras dicho antes!",
+        "en": "If only you had told me before!"
+      }
+    },
+    {
+      "front": "Come se niente fosse.",
+      "back": {
+        "es": "Como si nada.",
+        "en": "As if nothing had happened."
+      }
+    },
+    {
+      "front": "Parla come se sapesse tutto.",
+      "back": {
+        "es": "Habla como si lo supiera todo.",
+        "en": "He talks as if he knew everything."
+      }
+    },
+    {
+      "front": "Per quanto mi sforzi, non ci riesco.",
+      "back": {
+        "es": "Por más que me esfuerzo, no lo consigo.",
+        "en": "However hard I try, I can't do it."
+      }
+    },
+    {
+      "front": "Sebbene fosse tardi, abbiamo continuato.",
+      "back": {
+        "es": "Aunque era tarde, continuamos.",
+        "en": "Although it was late, we carried on."
+      }
+    },
+    {
+      "front": "Quantunque sia difficile, non è impossibile.",
+      "back": {
+        "es": "Aunque sea difícil, no es imposible.",
+        "en": "Although it is difficult, it is not impossible."
+      }
+    },
+    {
+      "front": "Anche se piove, usciamo.",
+      "back": {
+        "es": "Aunque llueva, salimos.",
+        "en": "Even if it rains, we'll go out."
+      }
+    },
+    {
+      "front": "Anche se pioveva, siamo usciti.",
+      "back": {
+        "es": "Aunque llovía, salimos.",
+        "en": "Even though it was raining, we went out."
+      }
+    },
+    {
+      "front": "Purché tu sia sincero, ti perdono.",
+      "back": {
+        "es": "Con tal de que seas sincero, te perdono.",
+        "en": "As long as you are honest, I forgive you."
+      }
+    },
+    {
+      "front": "Nel caso in cui tu non possa venire, avvisami.",
+      "back": {
+        "es": "En caso de que no puedas venir, avísame.",
+        "en": "In case you can't come, let me know."
+      }
+    },
+    {
+      "front": "Qualora aveste bisogno, chiamateci.",
+      "back": {
+        "es": "Si necesitarais algo, llamadnos.",
+        "en": "Should you need anything, call us."
+      }
+    },
+    {
+      "front": "Ammesso che sia vero, che cosa cambia?",
+      "back": {
+        "es": "Admitiendo que sea verdad, ¿qué cambia?",
+        "en": "Assuming it's true, what changes?"
+      }
+    },
+    {
+      "front": "Dato che sei qui, aiutami.",
+      "back": {
+        "es": "Ya que estás aquí, ayúdame.",
+        "en": "Since you are here, help me."
+      }
+    },
+    {
+      "front": "Visto che non rispondi, ti scrivo.",
+      "back": {
+        "es": "Como no contestas, te escribo.",
+        "en": "Since you don't answer, I'll write to you."
+      }
+    },
+    {
+      "front": "Siccome pioveva, siamo rimasti dentro.",
+      "back": {
+        "es": "Como llovía, nos quedamos dentro.",
+        "en": "Since it was raining, we stayed inside."
+      }
+    },
+    {
+      "front": "Poiché è tardi, andiamo via.",
+      "back": {
+        "es": "Puesto que es tarde, nos vamos.",
+        "en": "Since it is late, we are leaving."
+      }
+    },
+    {
+      "front": "Affinché tutti capiscano, parlerò lentamente.",
+      "back": {
+        "es": "Para que todos entiendan, hablaré despacio.",
+        "en": "So that everyone understands, I'll speak slowly."
+      }
+    },
+    {
+      "front": "Ti scrivo perché tu sappia la verità.",
+      "back": {
+        "es": "Te escribo para que sepas la verdad.",
+        "en": "I'm writing to you so that you know the truth."
+      }
+    },
+    {
+      "front": "Fa tutto lui, senza che nessuno glielo chieda.",
+      "back": {
+        "es": "Lo hace todo él, sin que nadie se lo pida.",
+        "en": "He does everything, without anyone asking him."
+      }
+    },
+    {
+      "front": "Esco prima che cominci a piovere.",
+      "back": {
+        "es": "Salgo antes de que empiece a llover.",
+        "en": "I'm going out before it starts to rain."
+      }
+    },
+    {
+      "front": "Resto finché non torni.",
+      "back": {
+        "es": "Me quedo hasta que vuelvas.",
+        "en": "I'll stay until you come back."
+      }
+    },
+    {
+      "front": "Chiunque sia stato, dovrà pagare.",
+      "back": {
+        "es": "Quienquiera que haya sido, tendrá que pagar.",
+        "en": "Whoever it was, will have to pay."
+      }
+    },
+    {
+      "front": "Qualunque sia la tua scelta, ti appoggerò.",
+      "back": {
+        "es": "Sea cual sea tu elección, te apoyaré.",
+        "en": "Whatever your choice, I'll support you."
+      }
+    },
+    {
+      "front": "Comunque vadano le cose, resteremo amici.",
+      "back": {
+        "es": "Como quiera que vayan las cosas, seguiremos siendo amigos.",
+        "en": "However things go, we'll stay friends."
+      }
+    },
+    {
+      "front": "Il più bel film che abbia mai visto.",
+      "back": {
+        "es": "La mejor película que he visto nunca.",
+        "en": "The best film I have ever seen."
+      }
+    },
+    {
+      "front": "Cerco una persona che sappia l'italiano.",
+      "back": {
+        "es": "Busco a una persona que sepa italiano.",
+        "en": "I'm looking for someone who knows Italian."
+      }
+    },
+    {
+      "front": "Non c'è nessuno che possa aiutarmi.",
+      "back": {
+        "es": "No hay nadie que pueda ayudarme.",
+        "en": "There is nobody who can help me."
+      }
+    },
+    {
+      "front": "Chi viene, viene; chi non viene, pazienza.",
+      "back": {
+        "es": "Quien venga, venga; quien no, paciencia.",
+        "en": "Whoever comes, comes; whoever doesn't, too bad."
+      }
+    },
+    {
+      "front": "È la prima volta che vengo qui.",
+      "back": {
+        "es": "Es la primera vez que vengo aquí.",
+        "en": "It is the first time I've come here."
+      }
+    },
+    {
+      "front": "Pare che abbiano vinto loro.",
+      "back": {
+        "es": "Parece que han ganado ellos.",
+        "en": "It seems they have won."
+      }
+    },
+    {
+      "front": "Mi pare che tu abbia ragione.",
+      "back": {
+        "es": "Me parece que tienes razón.",
+        "en": "It seems to me you are right."
+      }
+    },
+    {
+      "front": "A patto che tu non dica niente.",
+      "back": {
+        "es": "A condición de que no digas nada.",
+        "en": "On condition that you say nothing."
+      }
+    }
+  ]
+}

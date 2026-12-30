@@ -1,0 +1,140 @@
+{
+  "id": "it-c2-lessico-schemi",
+  "language": "it",
+  "level": "C2",
+  "title": {
+    "es": "Italiano C2: Esquemas de léxico y estilo",
+    "en": "Italian C2: Vocabulary and style charts"
+  },
+  "about": "Original pictures drawn for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Schema: i latinismi",
+      "back": {
+        "es": "Doce latinismos de uso diario en italiano (ad hoc, de facto, in extremis, una tantum, status quo…).",
+        "en": "Twelve everyday Latin phrases used in Italian (ad hoc, de facto, in extremis, una tantum, status quo…)."
+      },
+      "image": "img/it-c2-latinismi.png"
+    },
+    {
+      "front": "Schema: le figure retoriche",
+      "back": {
+        "es": "Doce figuras retóricas con un ejemplo cada una: metáfora, símil, metonimia, hipérbole, oxímoron…",
+        "en": "Twelve rhetorical figures with an example each: metaphor, simile, metonymy, hyperbole, oxymoron…"
+      },
+      "image": "img/it-c2-figure-retoriche.png"
+    },
+    {
+      "front": "Schema: il linguaggio burocratico",
+      "back": {
+        "es": "Fórmulas del lenguaje administrativo y su equivalente sencillo (si prega di, ai sensi di, con la presente…).",
+        "en": "Formulas of administrative language and their plain equivalent (si prega di, ai sensi di, con la presente…)."
+      },
+      "image": "img/it-c2-burocratese.png"
+    },
+    {
+      "front": "Schema: parole comuni e letterarie",
+      "back": {
+        "es": "Palabras de uso común y su equivalente literario o poético (casa → dimora, cavallo → destriero…).",
+        "en": "Common words and their literary or poetic equivalent (casa → dimora, cavallo → destriero…)."
+      },
+      "image": "img/it-c2-lessico-letterario.png"
+    },
+    {
+      "front": "Schema: anglicismi e alternative italiane",
+      "back": {
+        "es": "Diez anglicismos frecuentes y su alternativa italiana (meeting → riunione, deadline → scadenza…).",
+        "en": "Ten frequent anglicisms and their Italian alternative (meeting → riunione, deadline → scadenza…)."
+      },
+      "image": "img/it-c2-anglicismi.png"
+    },
+    {
+      "front": "Schema: le interiezioni",
+      "back": {
+        "es": "Interjecciones del habla: ahi, uffa, beh, macché, magari, mamma mia, accidenti…",
+        "en": "Spoken interjections: ahi, uffa, beh, macché, magari, mamma mia, accidenti…"
+      },
+      "image": "img/it-c2-interiezioni.png"
+    },
+    {
+      "front": "Schema: espressioni con stare e fare",
+      "back": {
+        "es": "Expresiones frecuentes con «stare» (starci, stare a cuore) y «fare» (fare caso a, farcela, fare a meno di).",
+        "en": "Frequent expressions with \"stare\" (starci, stare a cuore) and \"fare\" (fare caso a, farcela, fare a meno di)."
+      },
+      "image": "img/it-c2-stare-fare.png"
+    },
+    {
+      "front": "Schema: le collocazioni verbo + nome",
+      "back": {
+        "es": "Qué verbo va con qué nombre: prendere una decisione, fare una domanda, correre un rischio…",
+        "en": "Which verb goes with which noun: prendere una decisione, fare una domanda, correre un rischio…"
+      },
+      "image": "img/it-c2-collocazioni.png"
+    },
+    {
+      "front": "Schema: avverbi e connettivi colti",
+      "back": {
+        "es": "Palabras cultas que se leen más que se dicen: altresì, nondimeno, giammai, ebbene, ahimè, finanche…",
+        "en": "Learned words that are read more than said: altresì, nondimeno, giammai, ebbene, ahimè, finanche…"
+      },
+      "image": "img/it-c2-avverbi-colti.png"
+    },
+    {
+      "front": "Schema: le correlative",
+      "back": {
+        "es": "Parejas de palabras: sia… sia, né… né, non solo… ma anche, tanto… quanto, più… più.",
+        "en": "Word pairs: sia… sia, né… né, non solo… ma anche, tanto… quanto, più… più."
+      },
+      "image": "img/it-c2-correlative.png"
+    },
+    {
+      "front": "Schema: il condizionale giornalistico",
+      "back": {
+        "es": "El condicional de noticia no confirmada: «il ministro si sarebbe dimesso».",
+        "en": "The conditional for unconfirmed news: \"il ministro si sarebbe dimesso\"."
+      },
+      "image": "img/it-c2-condizionale-giornalistico.png"
+    },
+    {
+      "front": "Schema: futuro e futuro anteriore per supporre",
+      "back": {
+        "es": "Futuro de probabilidad: «sarà vero», «saranno le tre», «avrà perso il treno».",
+        "en": "The future of probability: \"sarà vero\", \"saranno le tre\", \"avrà perso il treno\"."
+      },
+      "image": "img/it-c2-futuro-epistemico.png"
+    },
+    {
+      "front": "Schema: la punteggiatura italiana",
+      "back": {
+        "es": "Usos de punto y coma, dos puntos, comillas «», raya, puntos suspensivos, apóstrofo y acento (è / e).",
+        "en": "Uses of the semicolon, colon, «» quotation marks, dash, ellipsis, apostrophe and accent (è / e)."
+      },
+      "image": "img/it-c2-punteggiatura.png"
+    },
+    {
+      "front": "Schema: le abbreviazioni",
+      "back": {
+        "es": "Abreviaturas frecuentes en textos escritos: dott., sig.ra, ecc., p. es., N.B., cfr., S.p.A.",
+        "en": "Common abbreviations in written texts: dott., sig.ra, ecc., p. es., N.B., cfr., S.p.A."
+      },
+      "image": "img/it-c2-abbreviazioni.png"
+    },
+    {
+      "front": "Schema: le famiglie di verbi",
+      "back": {
+        "es": "Verbos derivados de un verbo base con prefijo: mettere → permettere, promettere; porre → proporre; tenere → ottenere.",
+        "en": "Verbs derived from a base verb with a prefix: mettere → permettere, promettere; porre → proporre; tenere → ottenere."
+      },
+      "image": "img/it-c2-famiglie-di-verbi.png"
+    },
+    {
+      "front": "Schema: i tempi della narrazione",
+      "back": {
+        "es": "Cuándo usar passato remoto, prossimo, imperfetto, presente histórico y trapassato al contar una historia.",
+        "en": "When to use passato remoto, prossimo, imperfetto, historical present and trapassato when telling a story."
+      },
+      "image": "img/it-c2-tempi-narrazione.png"
+    }
+  ]
+}

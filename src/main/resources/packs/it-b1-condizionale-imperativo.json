@@ -1,0 +1,376 @@
+{
+  "id": "it-b1-condizionale-imperativo",
+  "language": "it",
+  "level": "B1",
+  "title": {
+    "es": "Italiano B1: Condizionale e imperativo: conjugaciones",
+    "en": "Italian B1: Conditional and imperative: conjugations"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "essere · condizionale presente",
+      "back": {
+        "es": "sarei, saresti, sarebbe, saremmo, sareste, sarebbero  —  ser / estar · condicional simple",
+        "en": "sarei, saresti, sarebbe, saremmo, sareste, sarebbero  —  to be · present conditional"
+      }
+    },
+    {
+      "front": "avere · condizionale presente",
+      "back": {
+        "es": "avrei, avresti, avrebbe, avremmo, avreste, avrebbero  —  tener / haber · condicional simple",
+        "en": "avrei, avresti, avrebbe, avremmo, avreste, avrebbero  —  to have · present conditional"
+      }
+    },
+    {
+      "front": "fare · condizionale presente",
+      "back": {
+        "es": "farei, faresti, farebbe, faremmo, fareste, farebbero  —  hacer · condicional simple",
+        "en": "farei, faresti, farebbe, faremmo, fareste, farebbero  —  to do / to make · present conditional"
+      }
+    },
+    {
+      "front": "andare · condizionale presente",
+      "back": {
+        "es": "andrei, andresti, andrebbe, andremmo, andreste, andrebbero  —  ir · condicional simple",
+        "en": "andrei, andresti, andrebbe, andremmo, andreste, andrebbero  —  to go · present conditional"
+      }
+    },
+    {
+      "front": "venire · condizionale presente",
+      "back": {
+        "es": "verrei, verresti, verrebbe, verremmo, verreste, verrebbero  —  venir · condicional simple",
+        "en": "verrei, verresti, verrebbe, verremmo, verreste, verrebbero  —  to come · present conditional"
+      }
+    },
+    {
+      "front": "dire · condizionale presente",
+      "back": {
+        "es": "direi, diresti, direbbe, diremmo, direste, direbbero  —  decir · condicional simple",
+        "en": "direi, diresti, direbbe, diremmo, direste, direbbero  —  to say · present conditional"
+      }
+    },
+    {
+      "front": "potere · condizionale presente",
+      "back": {
+        "es": "potrei, potresti, potrebbe, potremmo, potreste, potrebbero  —  poder · condicional simple",
+        "en": "potrei, potresti, potrebbe, potremmo, potreste, potrebbero  —  can / to be able · present conditional"
+      }
+    },
+    {
+      "front": "volere · condizionale presente",
+      "back": {
+        "es": "vorrei, vorresti, vorrebbe, vorremmo, vorreste, vorrebbero  —  querer · condicional simple",
+        "en": "vorrei, vorresti, vorrebbe, vorremmo, vorreste, vorrebbero  —  to want · present conditional"
+      }
+    },
+    {
+      "front": "dovere · condizionale presente",
+      "back": {
+        "es": "dovrei, dovresti, dovrebbe, dovremmo, dovreste, dovrebbero  —  deber / tener que · condicional simple",
+        "en": "dovrei, dovresti, dovrebbe, dovremmo, dovreste, dovrebbero  —  must / to have to · present conditional"
+      }
+    },
+    {
+      "front": "sapere · condizionale presente",
+      "back": {
+        "es": "saprei, sapresti, saprebbe, sapremmo, sapreste, saprebbero  —  saber · condicional simple",
+        "en": "saprei, sapresti, saprebbe, sapremmo, sapreste, saprebbero  —  to know (a fact) · present conditional"
+      }
+    },
+    {
+      "front": "stare · condizionale presente",
+      "back": {
+        "es": "starei, staresti, starebbe, staremmo, stareste, starebbero  —  estar / quedarse · condicional simple",
+        "en": "starei, staresti, starebbe, staremmo, stareste, starebbero  —  to stay / to be · present conditional"
+      }
+    },
+    {
+      "front": "dare · condizionale presente",
+      "back": {
+        "es": "darei, daresti, darebbe, daremmo, dareste, darebbero  —  dar · condicional simple",
+        "en": "darei, daresti, darebbe, daremmo, dareste, darebbero  —  to give · present conditional"
+      }
+    },
+    {
+      "front": "vedere · condizionale presente",
+      "back": {
+        "es": "vedrei, vedresti, vedrebbe, vedremmo, vedreste, vedrebbero  —  ver · condicional simple",
+        "en": "vedrei, vedresti, vedrebbe, vedremmo, vedreste, vedrebbero  —  to see · present conditional"
+      }
+    },
+    {
+      "front": "bere · condizionale presente",
+      "back": {
+        "es": "berrei, berresti, berrebbe, berremmo, berreste, berrebbero  —  beber · condicional simple",
+        "en": "berrei, berresti, berrebbe, berremmo, berreste, berrebbero  —  to drink · present conditional"
+      }
+    },
+    {
+      "front": "rimanere · condizionale presente",
+      "back": {
+        "es": "rimarrei, rimarresti, rimarrebbe, rimarremmo, rimarreste, rimarrebbero  —  quedarse · condicional simple",
+        "en": "rimarrei, rimarresti, rimarrebbe, rimarremmo, rimarreste, rimarrebbero  —  to remain · present conditional"
+      }
+    },
+    {
+      "front": "parlare · condizionale presente",
+      "back": {
+        "es": "parlerei, parleresti, parlerebbe, parleremmo, parlereste, parlerebbero  —  hablar · condicional simple",
+        "en": "parlerei, parleresti, parlerebbe, parleremmo, parlereste, parlerebbero  —  to speak · present conditional"
+      }
+    },
+    {
+      "front": "mangiare · condizionale presente",
+      "back": {
+        "es": "mangerei, mangeresti, mangerebbe, mangeremmo, mangereste, mangerebbero  —  comer · condicional simple",
+        "en": "mangerei, mangeresti, mangerebbe, mangeremmo, mangereste, mangerebbero  —  to eat · present conditional"
+      }
+    },
+    {
+      "front": "cercare · condizionale presente",
+      "back": {
+        "es": "cercherei, cercheresti, cercherebbe, cercheremmo, cerchereste, cercherebbero  —  buscar · condicional simple",
+        "en": "cercherei, cercheresti, cercherebbe, cercheremmo, cerchereste, cercherebbero  —  to look for · present conditional"
+      }
+    },
+    {
+      "front": "pagare · condizionale presente",
+      "back": {
+        "es": "pagherei, pagheresti, pagherebbe, pagheremmo, paghereste, pagherebbero  —  pagar · condicional simple",
+        "en": "pagherei, pagheresti, pagherebbe, pagheremmo, paghereste, pagherebbero  —  to pay · present conditional"
+      }
+    },
+    {
+      "front": "studiare · condizionale presente",
+      "back": {
+        "es": "studierei, studieresti, studierebbe, studieremmo, studiereste, studierebbero  —  estudiar · condicional simple",
+        "en": "studierei, studieresti, studierebbe, studieremmo, studiereste, studierebbero  —  to study · present conditional"
+      }
+    },
+    {
+      "front": "viaggiare · condizionale presente",
+      "back": {
+        "es": "viaggerei, viaggeresti, viaggerebbe, viaggeremmo, viaggereste, viaggerebbero  —  viajar · condicional simple",
+        "en": "viaggerei, viaggeresti, viaggerebbe, viaggeremmo, viaggereste, viaggerebbero  —  to travel · present conditional"
+      }
+    },
+    {
+      "front": "partire · condizionale presente",
+      "back": {
+        "es": "partirei, partiresti, partirebbe, partiremmo, partireste, partirebbero  —  salir / partir · condicional simple",
+        "en": "partirei, partiresti, partirebbe, partiremmo, partireste, partirebbero  —  to leave · present conditional"
+      }
+    },
+    {
+      "front": "capire · condizionale presente",
+      "back": {
+        "es": "capirei, capiresti, capirebbe, capiremmo, capireste, capirebbero  —  entender · condicional simple",
+        "en": "capirei, capiresti, capirebbe, capiremmo, capireste, capirebbero  —  to understand · present conditional"
+      }
+    },
+    {
+      "front": "finire · condizionale presente",
+      "back": {
+        "es": "finirei, finiresti, finirebbe, finiremmo, finireste, finirebbero  —  terminar · condicional simple",
+        "en": "finirei, finiresti, finirebbe, finiremmo, finireste, finirebbero  —  to finish · present conditional"
+      }
+    },
+    {
+      "front": "dormire · condizionale presente",
+      "back": {
+        "es": "dormirei, dormiresti, dormirebbe, dormiremmo, dormireste, dormirebbero  —  dormir · condicional simple",
+        "en": "dormirei, dormiresti, dormirebbe, dormiremmo, dormireste, dormirebbero  —  to sleep · present conditional"
+      }
+    },
+    {
+      "front": "tenere · condizionale presente",
+      "back": {
+        "es": "terrei, terresti, terrebbe, terremmo, terreste, terrebbero  —  tener / sujetar · condicional simple",
+        "en": "terrei, terresti, terrebbe, terremmo, terreste, terrebbero  —  to hold / to keep · present conditional"
+      }
+    },
+    {
+      "front": "vivere · condizionale presente",
+      "back": {
+        "es": "vivrei, vivresti, vivrebbe, vivremmo, vivreste, vivrebbero  —  vivir · condicional simple",
+        "en": "vivrei, vivresti, vivrebbe, vivremmo, vivreste, vivrebbero  —  to live · present conditional"
+      }
+    },
+    {
+      "front": "uscire · condizionale presente",
+      "back": {
+        "es": "uscirei, usciresti, uscirebbe, usciremmo, uscireste, uscirebbero  —  salir · condicional simple",
+        "en": "uscirei, usciresti, uscirebbe, usciremmo, uscireste, uscirebbero  —  to go out · present conditional"
+      }
+    },
+    {
+      "front": "scegliere · condizionale presente",
+      "back": {
+        "es": "sceglierei, sceglieresti, sceglierebbe, sceglieremmo, scegliereste, sceglierebbero  —  elegir · condicional simple",
+        "en": "sceglierei, sceglieresti, sceglierebbe, sceglieremmo, scegliereste, sceglierebbero  —  to choose · present conditional"
+      }
+    },
+    {
+      "front": "prendere · condizionale presente",
+      "back": {
+        "es": "prenderei, prenderesti, prenderebbe, prenderemmo, prendereste, prenderebbero  —  coger / tomar · condicional simple",
+        "en": "prenderei, prenderesti, prenderebbe, prenderemmo, prendereste, prenderebbero  —  to take · present conditional"
+      }
+    },
+    {
+      "front": "parlare · imperativo",
+      "back": {
+        "es": "parla (tu), parli (Lei), parliamo (noi), parlate (voi)  —  hablar · imperativo",
+        "en": "parla (tu), parli (Lei), parliamo (noi), parlate (voi)  —  to speak · imperative"
+      }
+    },
+    {
+      "front": "ascoltare · imperativo",
+      "back": {
+        "es": "ascolta (tu), ascolti (Lei), ascoltiamo (noi), ascoltate (voi)  —  escuchar · imperativo",
+        "en": "ascolta (tu), ascolti (Lei), ascoltiamo (noi), ascoltate (voi)  —  to listen · imperative"
+      }
+    },
+    {
+      "front": "aspettare · imperativo",
+      "back": {
+        "es": "aspetta (tu), aspetti (Lei), aspettiamo (noi), aspettate (voi)  —  esperar · imperativo",
+        "en": "aspetta (tu), aspetti (Lei), aspettiamo (noi), aspettate (voi)  —  to wait · imperative"
+      }
+    },
+    {
+      "front": "ripetere · imperativo",
+      "back": {
+        "es": "ripeti (tu), ripeta (Lei), ripetiamo (noi), ripetete (voi)  —  repetir · imperativo",
+        "en": "ripeti (tu), ripeta (Lei), ripetiamo (noi), ripetete (voi)  —  to repeat · imperative"
+      }
+    },
+    {
+      "front": "scrivere · imperativo",
+      "back": {
+        "es": "scrivi (tu), scriva (Lei), scriviamo (noi), scrivete (voi)  —  escribir · imperativo",
+        "en": "scrivi (tu), scriva (Lei), scriviamo (noi), scrivete (voi)  —  to write · imperative"
+      }
+    },
+    {
+      "front": "leggere · imperativo",
+      "back": {
+        "es": "leggi (tu), legga (Lei), leggiamo (noi), leggete (voi)  —  leer · imperativo",
+        "en": "leggi (tu), legga (Lei), leggiamo (noi), leggete (voi)  —  to read · imperative"
+      }
+    },
+    {
+      "front": "chiudere · imperativo",
+      "back": {
+        "es": "chiudi (tu), chiuda (Lei), chiudiamo (noi), chiudete (voi)  —  cerrar · imperativo",
+        "en": "chiudi (tu), chiuda (Lei), chiudiamo (noi), chiudete (voi)  —  to close · imperative"
+      }
+    },
+    {
+      "front": "prendere · imperativo",
+      "back": {
+        "es": "prendi (tu), prenda (Lei), prendiamo (noi), prendete (voi)  —  coger / tomar · imperativo",
+        "en": "prendi (tu), prenda (Lei), prendiamo (noi), prendete (voi)  —  to take · imperative"
+      }
+    },
+    {
+      "front": "mettere · imperativo",
+      "back": {
+        "es": "metti (tu), metta (Lei), mettiamo (noi), mettete (voi)  —  poner / meter · imperativo",
+        "en": "metti (tu), metta (Lei), mettiamo (noi), mettete (voi)  —  to put · imperative"
+      }
+    },
+    {
+      "front": "aprire · imperativo",
+      "back": {
+        "es": "apri (tu), apra (Lei), apriamo (noi), aprite (voi)  —  abrir · imperativo",
+        "en": "apri (tu), apra (Lei), apriamo (noi), aprite (voi)  —  to open · imperative"
+      }
+    },
+    {
+      "front": "partire · imperativo",
+      "back": {
+        "es": "parti (tu), parta (Lei), partiamo (noi), partite (voi)  —  salir / partir · imperativo",
+        "en": "parti (tu), parta (Lei), partiamo (noi), partite (voi)  —  to leave · imperative"
+      }
+    },
+    {
+      "front": "finire · imperativo",
+      "back": {
+        "es": "finisci (tu), finisca (Lei), finiamo (noi), finite (voi)  —  terminar · imperativo",
+        "en": "finisci (tu), finisca (Lei), finiamo (noi), finite (voi)  —  to finish · imperative"
+      }
+    },
+    {
+      "front": "pulire · imperativo",
+      "back": {
+        "es": "pulisci (tu), pulisca (Lei), puliamo (noi), pulite (voi)  —  limpiar · imperativo",
+        "en": "pulisci (tu), pulisca (Lei), puliamo (noi), pulite (voi)  —  to clean · imperative"
+      }
+    },
+    {
+      "front": "andare · imperativo",
+      "back": {
+        "es": "va'/vai (tu), vada (Lei), andiamo (noi), andate (voi)  —  ir · imperativo",
+        "en": "va'/vai (tu), vada (Lei), andiamo (noi), andate (voi)  —  to go · imperative"
+      }
+    },
+    {
+      "front": "venire · imperativo",
+      "back": {
+        "es": "vieni (tu), venga (Lei), veniamo (noi), venite (voi)  —  venir · imperativo",
+        "en": "vieni (tu), venga (Lei), veniamo (noi), venite (voi)  —  to come · imperative"
+      }
+    },
+    {
+      "front": "dire · imperativo",
+      "back": {
+        "es": "di' (tu), dica (Lei), diciamo (noi), dite (voi)  —  decir · imperativo",
+        "en": "di' (tu), dica (Lei), diciamo (noi), dite (voi)  —  to say · imperative"
+      }
+    },
+    {
+      "front": "fare · imperativo",
+      "back": {
+        "es": "fa'/fai (tu), faccia (Lei), facciamo (noi), fate (voi)  —  hacer · imperativo",
+        "en": "fa'/fai (tu), faccia (Lei), facciamo (noi), fate (voi)  —  to do / to make · imperative"
+      }
+    },
+    {
+      "front": "essere · imperativo",
+      "back": {
+        "es": "sii (tu), sia (Lei), siamo (noi), siate (voi)  —  ser / estar · imperativo",
+        "en": "sii (tu), sia (Lei), siamo (noi), siate (voi)  —  to be · imperative"
+      }
+    },
+    {
+      "front": "avere · imperativo",
+      "back": {
+        "es": "abbi (tu), abbia (Lei), abbiamo (noi), abbiate (voi)  —  tener / haber · imperativo",
+        "en": "abbi (tu), abbia (Lei), abbiamo (noi), abbiate (voi)  —  to have · imperative"
+      }
+    },
+    {
+      "front": "dare · imperativo",
+      "back": {
+        "es": "da'/dai (tu), dia (Lei), diamo (noi), date (voi)  —  dar · imperativo",
+        "en": "da'/dai (tu), dia (Lei), diamo (noi), date (voi)  —  to give · imperative"
+      }
+    },
+    {
+      "front": "stare · imperativo",
+      "back": {
+        "es": "sta'/stai (tu), stia (Lei), stiamo (noi), state (voi)  —  estar / quedarse · imperativo",
+        "en": "sta'/stai (tu), stia (Lei), stiamo (noi), state (voi)  —  to stay / to be · imperative"
+      }
+    },
+    {
+      "front": "uscire · imperativo",
+      "back": {
+        "es": "esci (tu), esca (Lei), usciamo (noi), uscite (voi)  —  salir · imperativo",
+        "en": "esci (tu), esca (Lei), usciamo (noi), uscite (voi)  —  to go out · imperative"
+      }
+    }
+  ]
+}

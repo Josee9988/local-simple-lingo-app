@@ -1,0 +1,376 @@
+{
+  "id": "it-c2-forme-rare",
+  "language": "it",
+  "level": "C2",
+  "title": {
+    "es": "Italiano C2: Formas compuestas poco frecuentes: conjugaciones",
+    "en": "Italian C2: Rarer compound forms: conjugations"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "stare · condizionale passato",
+      "back": {
+        "es": "sarei stato/a, saresti stato/a, sarebbe stato/a, saremmo stati/e, sareste stati/e, sarebbero stati/e  —  estar / quedarse · condicional perfecto",
+        "en": "sarei stato/a, saresti stato/a, sarebbe stato/a, saremmo stati/e, sareste stati/e, sarebbero stati/e  —  to stay / to be · past conditional"
+      }
+    },
+    {
+      "front": "dare · condizionale passato",
+      "back": {
+        "es": "avrei dato, avresti dato, avrebbe dato, avremmo dato, avreste dato, avrebbero dato  —  dar · condicional perfecto",
+        "en": "avrei dato, avresti dato, avrebbe dato, avremmo dato, avreste dato, avrebbero dato  —  to give · past conditional"
+      }
+    },
+    {
+      "front": "sapere · condizionale passato",
+      "back": {
+        "es": "avrei saputo, avresti saputo, avrebbe saputo, avremmo saputo, avreste saputo, avrebbero saputo  —  saber · condicional perfecto",
+        "en": "avrei saputo, avresti saputo, avrebbe saputo, avremmo saputo, avreste saputo, avrebbero saputo  —  to know (a fact) · past conditional"
+      }
+    },
+    {
+      "front": "rimanere · condizionale passato",
+      "back": {
+        "es": "sarei rimasto/a, saresti rimasto/a, sarebbe rimasto/a, saremmo rimasti/e, sareste rimasti/e, sarebbero rimasti/e  —  quedarse · condicional perfecto",
+        "en": "sarei rimasto/a, saresti rimasto/a, sarebbe rimasto/a, saremmo rimasti/e, sareste rimasti/e, sarebbero rimasti/e  —  to remain · past conditional"
+      }
+    },
+    {
+      "front": "tenere · condizionale passato",
+      "back": {
+        "es": "avrei tenuto, avresti tenuto, avrebbe tenuto, avremmo tenuto, avreste tenuto, avrebbero tenuto  —  tener / sujetar · condicional perfecto",
+        "en": "avrei tenuto, avresti tenuto, avrebbe tenuto, avremmo tenuto, avreste tenuto, avrebbero tenuto  —  to hold / to keep · past conditional"
+      }
+    },
+    {
+      "front": "prendere · condizionale passato",
+      "back": {
+        "es": "avrei preso, avresti preso, avrebbe preso, avremmo preso, avreste preso, avrebbero preso  —  coger / tomar · condicional perfecto",
+        "en": "avrei preso, avresti preso, avrebbe preso, avremmo preso, avreste preso, avrebbero preso  —  to take · past conditional"
+      }
+    },
+    {
+      "front": "mettere · condizionale passato",
+      "back": {
+        "es": "avrei messo, avresti messo, avrebbe messo, avremmo messo, avreste messo, avrebbero messo  —  poner / meter · condicional perfecto",
+        "en": "avrei messo, avresti messo, avrebbe messo, avremmo messo, avreste messo, avrebbero messo  —  to put · past conditional"
+      }
+    },
+    {
+      "front": "scrivere · condizionale passato",
+      "back": {
+        "es": "avrei scritto, avresti scritto, avrebbe scritto, avremmo scritto, avreste scritto, avrebbero scritto  —  escribir · condicional perfecto",
+        "en": "avrei scritto, avresti scritto, avrebbe scritto, avremmo scritto, avreste scritto, avrebbero scritto  —  to write · past conditional"
+      }
+    },
+    {
+      "front": "leggere · condizionale passato",
+      "back": {
+        "es": "avrei letto, avresti letto, avrebbe letto, avremmo letto, avreste letto, avrebbero letto  —  leer · condicional perfecto",
+        "en": "avrei letto, avresti letto, avrebbe letto, avremmo letto, avreste letto, avrebbero letto  —  to read · past conditional"
+      }
+    },
+    {
+      "front": "vivere · condizionale passato",
+      "back": {
+        "es": "avrei vissuto, avresti vissuto, avrebbe vissuto, avremmo vissuto, avreste vissuto, avrebbero vissuto  —  vivir · condicional perfecto",
+        "en": "avrei vissuto, avresti vissuto, avrebbe vissuto, avremmo vissuto, avreste vissuto, avrebbero vissuto  —  to live · past conditional"
+      }
+    },
+    {
+      "front": "stare · congiuntivo passato",
+      "back": {
+        "es": "sia stato/a, sia stato/a, sia stato/a, siamo stati/e, siate stati/e, siano stati/e  —  estar / quedarse · subjuntivo perfecto",
+        "en": "sia stato/a, sia stato/a, sia stato/a, siamo stati/e, siate stati/e, siano stati/e  —  to stay / to be · past subjunctive"
+      }
+    },
+    {
+      "front": "dare · congiuntivo passato",
+      "back": {
+        "es": "abbia dato, abbia dato, abbia dato, abbiamo dato, abbiate dato, abbiano dato  —  dar · subjuntivo perfecto",
+        "en": "abbia dato, abbia dato, abbia dato, abbiamo dato, abbiate dato, abbiano dato  —  to give · past subjunctive"
+      }
+    },
+    {
+      "front": "rimanere · congiuntivo passato",
+      "back": {
+        "es": "sia rimasto/a, sia rimasto/a, sia rimasto/a, siamo rimasti/e, siate rimasti/e, siano rimasti/e  —  quedarse · subjuntivo perfecto",
+        "en": "sia rimasto/a, sia rimasto/a, sia rimasto/a, siamo rimasti/e, siate rimasti/e, siano rimasti/e  —  to remain · past subjunctive"
+      }
+    },
+    {
+      "front": "tenere · congiuntivo passato",
+      "back": {
+        "es": "abbia tenuto, abbia tenuto, abbia tenuto, abbiamo tenuto, abbiate tenuto, abbiano tenuto  —  tener / sujetar · subjuntivo perfecto",
+        "en": "abbia tenuto, abbia tenuto, abbia tenuto, abbiamo tenuto, abbiate tenuto, abbiano tenuto  —  to hold / to keep · past subjunctive"
+      }
+    },
+    {
+      "front": "prendere · congiuntivo passato",
+      "back": {
+        "es": "abbia preso, abbia preso, abbia preso, abbiamo preso, abbiate preso, abbiano preso  —  coger / tomar · subjuntivo perfecto",
+        "en": "abbia preso, abbia preso, abbia preso, abbiamo preso, abbiate preso, abbiano preso  —  to take · past subjunctive"
+      }
+    },
+    {
+      "front": "mettere · congiuntivo passato",
+      "back": {
+        "es": "abbia messo, abbia messo, abbia messo, abbiamo messo, abbiate messo, abbiano messo  —  poner / meter · subjuntivo perfecto",
+        "en": "abbia messo, abbia messo, abbia messo, abbiamo messo, abbiate messo, abbiano messo  —  to put · past subjunctive"
+      }
+    },
+    {
+      "front": "scrivere · congiuntivo passato",
+      "back": {
+        "es": "abbia scritto, abbia scritto, abbia scritto, abbiamo scritto, abbiate scritto, abbiano scritto  —  escribir · subjuntivo perfecto",
+        "en": "abbia scritto, abbia scritto, abbia scritto, abbiamo scritto, abbiate scritto, abbiano scritto  —  to write · past subjunctive"
+      }
+    },
+    {
+      "front": "leggere · congiuntivo passato",
+      "back": {
+        "es": "abbia letto, abbia letto, abbia letto, abbiamo letto, abbiate letto, abbiano letto  —  leer · subjuntivo perfecto",
+        "en": "abbia letto, abbia letto, abbia letto, abbiamo letto, abbiate letto, abbiano letto  —  to read · past subjunctive"
+      }
+    },
+    {
+      "front": "vivere · congiuntivo passato",
+      "back": {
+        "es": "abbia vissuto, abbia vissuto, abbia vissuto, abbiamo vissuto, abbiate vissuto, abbiano vissuto  —  vivir · subjuntivo perfecto",
+        "en": "abbia vissuto, abbia vissuto, abbia vissuto, abbiamo vissuto, abbiate vissuto, abbiano vissuto  —  to live · past subjunctive"
+      }
+    },
+    {
+      "front": "uscire · congiuntivo passato",
+      "back": {
+        "es": "sia uscito/a, sia uscito/a, sia uscito/a, siamo usciti/e, siate usciti/e, siano usciti/e  —  salir · subjuntivo perfecto",
+        "en": "sia uscito/a, sia uscito/a, sia uscito/a, siamo usciti/e, siate usciti/e, siano usciti/e  —  to go out · past subjunctive"
+      }
+    },
+    {
+      "front": "scegliere · congiuntivo passato",
+      "back": {
+        "es": "abbia scelto, abbia scelto, abbia scelto, abbiamo scelto, abbiate scelto, abbiano scelto  —  elegir · subjuntivo perfecto",
+        "en": "abbia scelto, abbia scelto, abbia scelto, abbiamo scelto, abbiate scelto, abbiano scelto  —  to choose · past subjunctive"
+      }
+    },
+    {
+      "front": "bere · congiuntivo passato",
+      "back": {
+        "es": "abbia bevuto, abbia bevuto, abbia bevuto, abbiamo bevuto, abbiate bevuto, abbiano bevuto  —  beber · subjuntivo perfecto",
+        "en": "abbia bevuto, abbia bevuto, abbia bevuto, abbiamo bevuto, abbiate bevuto, abbiano bevuto  —  to drink · past subjunctive"
+      }
+    },
+    {
+      "front": "potere · futuro anteriore",
+      "back": {
+        "es": "avrò potuto, avrai potuto, avrà potuto, avremo potuto, avrete potuto, avranno potuto  —  poder · futuro perfecto (futuro anteriore)",
+        "en": "avrò potuto, avrai potuto, avrà potuto, avremo potuto, avrete potuto, avranno potuto  —  can / to be able · future perfect (futuro anteriore)"
+      }
+    },
+    {
+      "front": "volere · futuro anteriore",
+      "back": {
+        "es": "avrò voluto, avrai voluto, avrà voluto, avremo voluto, avrete voluto, avranno voluto  —  querer · futuro perfecto (futuro anteriore)",
+        "en": "avrò voluto, avrai voluto, avrà voluto, avremo voluto, avrete voluto, avranno voluto  —  to want · future perfect (futuro anteriore)"
+      }
+    },
+    {
+      "front": "dovere · futuro anteriore",
+      "back": {
+        "es": "avrò dovuto, avrai dovuto, avrà dovuto, avremo dovuto, avrete dovuto, avranno dovuto  —  deber / tener que · futuro perfecto (futuro anteriore)",
+        "en": "avrò dovuto, avrai dovuto, avrà dovuto, avremo dovuto, avrete dovuto, avranno dovuto  —  must / to have to · future perfect (futuro anteriore)"
+      }
+    },
+    {
+      "front": "sapere · futuro anteriore",
+      "back": {
+        "es": "avrò saputo, avrai saputo, avrà saputo, avremo saputo, avrete saputo, avranno saputo  —  saber · futuro perfecto (futuro anteriore)",
+        "en": "avrò saputo, avrai saputo, avrà saputo, avremo saputo, avrete saputo, avranno saputo  —  to know (a fact) · future perfect (futuro anteriore)"
+      }
+    },
+    {
+      "front": "stare · futuro anteriore",
+      "back": {
+        "es": "sarò stato/a, sarai stato/a, sarà stato/a, saremo stati/e, sarete stati/e, saranno stati/e  —  estar / quedarse · futuro perfecto (futuro anteriore)",
+        "en": "sarò stato/a, sarai stato/a, sarà stato/a, saremo stati/e, sarete stati/e, saranno stati/e  —  to stay / to be · future perfect (futuro anteriore)"
+      }
+    },
+    {
+      "front": "dare · futuro anteriore",
+      "back": {
+        "es": "avrò dato, avrai dato, avrà dato, avremo dato, avrete dato, avranno dato  —  dar · futuro perfecto (futuro anteriore)",
+        "en": "avrò dato, avrai dato, avrà dato, avremo dato, avrete dato, avranno dato  —  to give · future perfect (futuro anteriore)"
+      }
+    },
+    {
+      "front": "prendere · futuro anteriore",
+      "back": {
+        "es": "avrò preso, avrai preso, avrà preso, avremo preso, avrete preso, avranno preso  —  coger / tomar · futuro perfecto (futuro anteriore)",
+        "en": "avrò preso, avrai preso, avrà preso, avremo preso, avrete preso, avranno preso  —  to take · future perfect (futuro anteriore)"
+      }
+    },
+    {
+      "front": "mettere · futuro anteriore",
+      "back": {
+        "es": "avrò messo, avrai messo, avrà messo, avremo messo, avrete messo, avranno messo  —  poner / meter · futuro perfecto (futuro anteriore)",
+        "en": "avrò messo, avrai messo, avrà messo, avremo messo, avrete messo, avranno messo  —  to put · future perfect (futuro anteriore)"
+      }
+    },
+    {
+      "front": "scrivere · futuro anteriore",
+      "back": {
+        "es": "avrò scritto, avrai scritto, avrà scritto, avremo scritto, avrete scritto, avranno scritto  —  escribir · futuro perfecto (futuro anteriore)",
+        "en": "avrò scritto, avrai scritto, avrà scritto, avremo scritto, avrete scritto, avranno scritto  —  to write · future perfect (futuro anteriore)"
+      }
+    },
+    {
+      "front": "leggere · futuro anteriore",
+      "back": {
+        "es": "avrò letto, avrai letto, avrà letto, avremo letto, avrete letto, avranno letto  —  leer · futuro perfecto (futuro anteriore)",
+        "en": "avrò letto, avrai letto, avrà letto, avremo letto, avrete letto, avranno letto  —  to read · future perfect (futuro anteriore)"
+      }
+    },
+    {
+      "front": "vivere · futuro anteriore",
+      "back": {
+        "es": "avrò vissuto, avrai vissuto, avrà vissuto, avremo vissuto, avrete vissuto, avranno vissuto  —  vivir · futuro perfecto (futuro anteriore)",
+        "en": "avrò vissuto, avrai vissuto, avrà vissuto, avremo vissuto, avrete vissuto, avranno vissuto  —  to live · future perfect (futuro anteriore)"
+      }
+    },
+    {
+      "front": "scegliere · futuro anteriore",
+      "back": {
+        "es": "avrò scelto, avrai scelto, avrà scelto, avremo scelto, avrete scelto, avranno scelto  —  elegir · futuro perfecto (futuro anteriore)",
+        "en": "avrò scelto, avrai scelto, avrà scelto, avremo scelto, avrete scelto, avranno scelto  —  to choose · future perfect (futuro anteriore)"
+      }
+    },
+    {
+      "front": "potere · trapassato remoto",
+      "back": {
+        "es": "ebbi potuto, avesti potuto, ebbe potuto, avemmo potuto, aveste potuto, ebbero potuto  —  poder · pretérito anterior (trapassato remoto)",
+        "en": "ebbi potuto, avesti potuto, ebbe potuto, avemmo potuto, aveste potuto, ebbero potuto  —  can / to be able · past anterior (trapassato remoto)"
+      }
+    },
+    {
+      "front": "prendere · trapassato remoto",
+      "back": {
+        "es": "ebbi preso, avesti preso, ebbe preso, avemmo preso, aveste preso, ebbero preso  —  coger / tomar · pretérito anterior (trapassato remoto)",
+        "en": "ebbi preso, avesti preso, ebbe preso, avemmo preso, aveste preso, ebbero preso  —  to take · past anterior (trapassato remoto)"
+      }
+    },
+    {
+      "front": "mettere · trapassato remoto",
+      "back": {
+        "es": "ebbi messo, avesti messo, ebbe messo, avemmo messo, aveste messo, ebbero messo  —  poner / meter · pretérito anterior (trapassato remoto)",
+        "en": "ebbi messo, avesti messo, ebbe messo, avemmo messo, aveste messo, ebbero messo  —  to put · past anterior (trapassato remoto)"
+      }
+    },
+    {
+      "front": "scrivere · trapassato remoto",
+      "back": {
+        "es": "ebbi scritto, avesti scritto, ebbe scritto, avemmo scritto, aveste scritto, ebbero scritto  —  escribir · pretérito anterior (trapassato remoto)",
+        "en": "ebbi scritto, avesti scritto, ebbe scritto, avemmo scritto, aveste scritto, ebbero scritto  —  to write · past anterior (trapassato remoto)"
+      }
+    },
+    {
+      "front": "leggere · trapassato remoto",
+      "back": {
+        "es": "ebbi letto, avesti letto, ebbe letto, avemmo letto, aveste letto, ebbero letto  —  leer · pretérito anterior (trapassato remoto)",
+        "en": "ebbi letto, avesti letto, ebbe letto, avemmo letto, aveste letto, ebbero letto  —  to read · past anterior (trapassato remoto)"
+      }
+    },
+    {
+      "front": "vivere · trapassato remoto",
+      "back": {
+        "es": "ebbi vissuto, avesti vissuto, ebbe vissuto, avemmo vissuto, aveste vissuto, ebbero vissuto  —  vivir · pretérito anterior (trapassato remoto)",
+        "en": "ebbi vissuto, avesti vissuto, ebbe vissuto, avemmo vissuto, aveste vissuto, ebbero vissuto  —  to live · past anterior (trapassato remoto)"
+      }
+    },
+    {
+      "front": "scegliere · trapassato remoto",
+      "back": {
+        "es": "ebbi scelto, avesti scelto, ebbe scelto, avemmo scelto, aveste scelto, ebbero scelto  —  elegir · pretérito anterior (trapassato remoto)",
+        "en": "ebbi scelto, avesti scelto, ebbe scelto, avemmo scelto, aveste scelto, ebbero scelto  —  to choose · past anterior (trapassato remoto)"
+      }
+    },
+    {
+      "front": "rimanere · trapassato remoto",
+      "back": {
+        "es": "fui rimasto/a, fosti rimasto/a, fu rimasto/a, fummo rimasti/e, foste rimasti/e, furono rimasti/e  —  quedarse · pretérito anterior (trapassato remoto)",
+        "en": "fui rimasto/a, fosti rimasto/a, fu rimasto/a, fummo rimasti/e, foste rimasti/e, furono rimasti/e  —  to remain · past anterior (trapassato remoto)"
+      }
+    },
+    {
+      "front": "tenere · trapassato remoto",
+      "back": {
+        "es": "ebbi tenuto, avesti tenuto, ebbe tenuto, avemmo tenuto, aveste tenuto, ebbero tenuto  —  tener / sujetar · pretérito anterior (trapassato remoto)",
+        "en": "ebbi tenuto, avesti tenuto, ebbe tenuto, avemmo tenuto, aveste tenuto, ebbero tenuto  —  to hold / to keep · past anterior (trapassato remoto)"
+      }
+    },
+    {
+      "front": "dare · trapassato remoto",
+      "back": {
+        "es": "ebbi dato, avesti dato, ebbe dato, avemmo dato, aveste dato, ebbero dato  —  dar · pretérito anterior (trapassato remoto)",
+        "en": "ebbi dato, avesti dato, ebbe dato, avemmo dato, aveste dato, ebbero dato  —  to give · past anterior (trapassato remoto)"
+      }
+    },
+    {
+      "front": "stare · trapassato remoto",
+      "back": {
+        "es": "fui stato/a, fosti stato/a, fu stato/a, fummo stati/e, foste stati/e, furono stati/e  —  estar / quedarse · pretérito anterior (trapassato remoto)",
+        "en": "fui stato/a, fosti stato/a, fu stato/a, fummo stati/e, foste stati/e, furono stati/e  —  to stay / to be · past anterior (trapassato remoto)"
+      }
+    },
+    {
+      "front": "sapere · trapassato remoto",
+      "back": {
+        "es": "ebbi saputo, avesti saputo, ebbe saputo, avemmo saputo, aveste saputo, ebbero saputo  —  saber · pretérito anterior (trapassato remoto)",
+        "en": "ebbi saputo, avesti saputo, ebbe saputo, avemmo saputo, aveste saputo, ebbero saputo  —  to know (a fact) · past anterior (trapassato remoto)"
+      }
+    },
+    {
+      "front": "stare · congiuntivo trapassato",
+      "back": {
+        "es": "fossi stato/a, fossi stato/a, fosse stato/a, fossimo stati/e, foste stati/e, fossero stati/e  —  estar / quedarse · subjuntivo pluscuamperfecto",
+        "en": "fossi stato/a, fossi stato/a, fosse stato/a, fossimo stati/e, foste stati/e, fossero stati/e  —  to stay / to be · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "dare · congiuntivo trapassato",
+      "back": {
+        "es": "avessi dato, avessi dato, avesse dato, avessimo dato, aveste dato, avessero dato  —  dar · subjuntivo pluscuamperfecto",
+        "en": "avessi dato, avessi dato, avesse dato, avessimo dato, aveste dato, avessero dato  —  to give · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "tenere · congiuntivo trapassato",
+      "back": {
+        "es": "avessi tenuto, avessi tenuto, avesse tenuto, avessimo tenuto, aveste tenuto, avessero tenuto  —  tener / sujetar · subjuntivo pluscuamperfecto",
+        "en": "avessi tenuto, avessi tenuto, avesse tenuto, avessimo tenuto, aveste tenuto, avessero tenuto  —  to hold / to keep · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "scegliere · congiuntivo trapassato",
+      "back": {
+        "es": "avessi scelto, avessi scelto, avesse scelto, avessimo scelto, aveste scelto, avessero scelto  —  elegir · subjuntivo pluscuamperfecto",
+        "en": "avessi scelto, avessi scelto, avesse scelto, avessimo scelto, aveste scelto, avessero scelto  —  to choose · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "bere · congiuntivo trapassato",
+      "back": {
+        "es": "avessi bevuto, avessi bevuto, avesse bevuto, avessimo bevuto, aveste bevuto, avessero bevuto  —  beber · subjuntivo pluscuamperfecto",
+        "en": "avessi bevuto, avessi bevuto, avesse bevuto, avessimo bevuto, aveste bevuto, avessero bevuto  —  to drink · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "mettere · congiuntivo trapassato",
+      "back": {
+        "es": "avessi messo, avessi messo, avesse messo, avessimo messo, aveste messo, avessero messo  —  poner / meter · subjuntivo pluscuamperfecto",
+        "en": "avessi messo, avessi messo, avesse messo, avessimo messo, aveste messo, avessero messo  —  to put · pluperfect subjunctive"
+      }
+    }
+  ]
+}

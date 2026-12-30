@@ -1,0 +1,264 @@
+{
+  "id": "en-a1-numbers",
+  "language": "en",
+  "level": "A1",
+  "title": {
+    "es": "Inglés A1: números, días y meses",
+    "en": "English A1: numbers, days and months"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "zero",
+      "back": {
+        "es": "cero"
+      }
+    },
+    {
+      "front": "one",
+      "back": {
+        "es": "uno"
+      }
+    },
+    {
+      "front": "two",
+      "back": {
+        "es": "dos"
+      }
+    },
+    {
+      "front": "three",
+      "back": {
+        "es": "tres"
+      }
+    },
+    {
+      "front": "four",
+      "back": {
+        "es": "cuatro"
+      }
+    },
+    {
+      "front": "five",
+      "back": {
+        "es": "cinco"
+      }
+    },
+    {
+      "front": "six",
+      "back": {
+        "es": "seis"
+      }
+    },
+    {
+      "front": "seven",
+      "back": {
+        "es": "siete"
+      }
+    },
+    {
+      "front": "eight",
+      "back": {
+        "es": "ocho"
+      }
+    },
+    {
+      "front": "nine",
+      "back": {
+        "es": "nueve"
+      }
+    },
+    {
+      "front": "ten",
+      "back": {
+        "es": "diez"
+      }
+    },
+    {
+      "front": "eleven",
+      "back": {
+        "es": "once"
+      }
+    },
+    {
+      "front": "twelve",
+      "back": {
+        "es": "doce"
+      }
+    },
+    {
+      "front": "thirteen",
+      "back": {
+        "es": "trece"
+      }
+    },
+    {
+      "front": "fifteen",
+      "back": {
+        "es": "quince"
+      }
+    },
+    {
+      "front": "twenty",
+      "back": {
+        "es": "veinte"
+      }
+    },
+    {
+      "front": "thirty",
+      "back": {
+        "es": "treinta"
+      }
+    },
+    {
+      "front": "fifty",
+      "back": {
+        "es": "cincuenta"
+      }
+    },
+    {
+      "front": "one hundred",
+      "back": {
+        "es": "cien"
+      }
+    },
+    {
+      "front": "one thousand",
+      "back": {
+        "es": "mil"
+      }
+    },
+    {
+      "front": "Monday",
+      "back": {
+        "es": "lunes"
+      }
+    },
+    {
+      "front": "Tuesday",
+      "back": {
+        "es": "martes"
+      }
+    },
+    {
+      "front": "Wednesday",
+      "back": {
+        "es": "miércoles"
+      }
+    },
+    {
+      "front": "Thursday",
+      "back": {
+        "es": "jueves"
+      }
+    },
+    {
+      "front": "Friday",
+      "back": {
+        "es": "viernes"
+      }
+    },
+    {
+      "front": "Saturday",
+      "back": {
+        "es": "sábado"
+      }
+    },
+    {
+      "front": "Sunday",
+      "back": {
+        "es": "domingo"
+      }
+    },
+    {
+      "front": "January",
+      "back": {
+        "es": "enero"
+      }
+    },
+    {
+      "front": "February",
+      "back": {
+        "es": "febrero"
+      }
+    },
+    {
+      "front": "March",
+      "back": {
+        "es": "marzo"
+      }
+    },
+    {
+      "front": "April",
+      "back": {
+        "es": "abril"
+      }
+    },
+    {
+      "front": "May",
+      "back": {
+        "es": "mayo"
+      }
+    },
+    {
+      "front": "June",
+      "back": {
+        "es": "junio"
+      }
+    },
+    {
+      "front": "July",
+      "back": {
+        "es": "julio"
+      }
+    },
+    {
+      "front": "August",
+      "back": {
+        "es": "agosto"
+      }
+    },
+    {
+      "front": "September",
+      "back": {
+        "es": "septiembre"
+      }
+    },
+    {
+      "front": "October",
+      "back": {
+        "es": "octubre"
+      }
+    },
+    {
+      "front": "November",
+      "back": {
+        "es": "noviembre"
+      }
+    },
+    {
+      "front": "December",
+      "back": {
+        "es": "diciembre"
+      }
+    },
+    {
+      "front": "today",
+      "back": {
+        "es": "hoy"
+      }
+    },
+    {
+      "front": "tomorrow",
+      "back": {
+        "es": "mañana"
+      }
+    },
+    {
+      "front": "yesterday",
+      "back": {
+        "es": "ayer"
+      }
+    }
+  ]
+}

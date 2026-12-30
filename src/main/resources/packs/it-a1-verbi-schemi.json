@@ -1,0 +1,108 @@
+{
+  "id": "it-a1-verbi-schemi",
+  "language": "it",
+  "level": "A1",
+  "title": {
+    "es": "Italiano A1: Fichas de verbos: el presente de los verbos clave",
+    "en": "Italian A1: Verb cards: the present of key verbs"
+  },
+  "about": "Original pictures drawn for this project and released under CC0 (emoji are drawn with the Noto Color Emoji font, SIL OFL).",
+  "entries": [
+    {
+      "front": "Scheda del verbo: andare (presente)",
+      "back": {
+        "es": "Ficha del verbo «andare» (ir): presente, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"andare\" (to go): presente, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-a1-verbo-andare.png"
+    },
+    {
+      "front": "Scheda del verbo: fare (presente)",
+      "back": {
+        "es": "Ficha del verbo «fare» (hacer): presente, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"fare\" (to do / to make): presente, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-a1-verbo-fare.png"
+    },
+    {
+      "front": "Scheda del verbo: stare (presente)",
+      "back": {
+        "es": "Ficha del verbo «stare» (estar / quedarse): presente, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"stare\" (to stay / to be): presente, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-a1-verbo-stare.png"
+    },
+    {
+      "front": "Scheda del verbo: venire (presente)",
+      "back": {
+        "es": "Ficha del verbo «venire» (venir): presente, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"venire\" (to come): presente, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-a1-verbo-venire.png"
+    },
+    {
+      "front": "Scheda del verbo: volere (presente)",
+      "back": {
+        "es": "Ficha del verbo «volere» (querer): presente, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"volere\" (to want): presente, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-a1-verbo-volere.png"
+    },
+    {
+      "front": "Scheda del verbo: potere (presente)",
+      "back": {
+        "es": "Ficha del verbo «potere» (poder): presente, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"potere\" (can / to be able): presente, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-a1-verbo-potere.png"
+    },
+    {
+      "front": "Scheda del verbo: dovere (presente)",
+      "back": {
+        "es": "Ficha del verbo «dovere» (deber / tener que): presente, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"dovere\" (must / to have to): presente, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-a1-verbo-dovere.png"
+    },
+    {
+      "front": "Scheda del verbo: dire (presente)",
+      "back": {
+        "es": "Ficha del verbo «dire» (decir): presente, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"dire\" (to say): presente, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-a1-verbo-dire.png"
+    },
+    {
+      "front": "Scheda del verbo: sapere (presente)",
+      "back": {
+        "es": "Ficha del verbo «sapere» (saber): presente, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"sapere\" (to know (a fact)): presente, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-a1-verbo-sapere.png"
+    },
+    {
+      "front": "Scheda del verbo: uscire (presente)",
+      "back": {
+        "es": "Ficha del verbo «uscire» (salir): presente, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"uscire\" (to go out): presente, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-a1-verbo-uscire.png"
+    },
+    {
+      "front": "Scheda del verbo: dare (presente)",
+      "back": {
+        "es": "Ficha del verbo «dare» (dar): presente, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"dare\" (to give): presente, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-a1-verbo-dare.png"
+    },
+    {
+      "front": "Scheda del verbo: bere (presente)",
+      "back": {
+        "es": "Ficha del verbo «bere» (beber): presente, con su gerundio, su participio y frases de ejemplo. Las formas irregulares van en rojo.",
+        "en": "Verb card for \"bere\" (to drink): presente, with its gerund, participle and example sentences. Irregular forms are in red."
+      },
+      "image": "img/it-a1-verbo-bere.png"
+    }
+  ]
+}

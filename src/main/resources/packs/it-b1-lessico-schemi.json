@@ -1,0 +1,108 @@
+{
+  "id": "it-b1-lessico-schemi",
+  "language": "it",
+  "level": "B1",
+  "title": {
+    "es": "Italiano B1: Vocabulario temático ilustrado",
+    "en": "Italian B1: Illustrated thematic vocabulary"
+  },
+  "about": "Original pictures drawn for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Lessico illustrato: il lavoro e la carriera",
+      "back": {
+        "es": "Vocabulario del trabajo: entrevista, currículum, contrato, sueldo, vacaciones, dimisión, despido…",
+        "en": "Work vocabulary: interview, CV, contract, salary, holidays, resignation, dismissal…"
+      },
+      "image": "img/it-b1-lavoro.png"
+    },
+    {
+      "front": "Lessico illustrato: le emozioni",
+      "back": {
+        "es": "Emociones y sentimientos: nostalgia, decepción, ansiedad, vergüenza, orgullo, celos, esperanza…",
+        "en": "Emotions and feelings: nostalgia, disappointment, anxiety, shame, pride, jealousy, hope…"
+      },
+      "image": "img/it-b1-emozioni.png"
+    },
+    {
+      "front": "Lessico illustrato: la società",
+      "back": {
+        "es": "La sociedad: ciudadanía, derecho, deber, ley, gobierno, elecciones, sindicato, manifestación…",
+        "en": "Society: citizenship, right, duty, law, government, elections, union, demonstration…"
+      },
+      "image": "img/it-b1-societa.png"
+    },
+    {
+      "front": "Lessico illustrato: l’ambiente",
+      "back": {
+        "es": "Medio ambiente: contaminación, residuos, reciclaje, calentamiento global, energía renovable, sequía…",
+        "en": "Environment: pollution, waste, recycling, global warming, renewable energy, drought…"
+      },
+      "image": "img/it-b1-ambiente.png"
+    },
+    {
+      "front": "Lessico illustrato: la salute e il benessere",
+      "back": {
+        "es": "Salud y bienestar: dieta equilibrada, entrenamiento, estrés, sueño, prevención, receta, alergia…",
+        "en": "Health and well-being: balanced diet, training, stress, sleep, prevention, prescription, allergy…"
+      },
+      "image": "img/it-b1-salute.png"
+    },
+    {
+      "front": "Lessico illustrato: lo studio e l’università",
+      "back": {
+        "es": "Estudios y universidad: licenciatura, matrícula, examen, beca, facultad, tesis, diploma…",
+        "en": "Study and university: degree, enrolment, exam, scholarship, faculty, thesis, diploma…"
+      },
+      "image": "img/it-b1-istruzione.png"
+    },
+    {
+      "front": "Lessico illustrato: i media",
+      "back": {
+        "es": "Medios de comunicación: noticia, periodista, titular, directo, publicidad, redes, fake news, entrevista…",
+        "en": "Media: news, journalist, headline, live broadcast, advertising, social media, fake news, interview…"
+      },
+      "image": "img/it-b1-media.png"
+    },
+    {
+      "front": "Lessico illustrato: i soldi e la banca",
+      "back": {
+        "es": "Dinero y banco: cuenta corriente, cajero, préstamo, hipoteca, ahorro, interés, factura, alquiler, transferencia…",
+        "en": "Money and banking: current account, cash card, loan, mortgage, savings, interest, bill, rent, transfer…"
+      },
+      "image": "img/it-b1-banca.png"
+    },
+    {
+      "front": "Lessico illustrato: la burocrazia",
+      "back": {
+        "es": "Burocracia: formulario, solicitud, firma, documento de identidad, código fiscal, recibo, vencimiento…",
+        "en": "Bureaucracy: form, application, signature, ID card, tax code, receipt, deadline…"
+      },
+      "image": "img/it-b1-burocrazia.png"
+    },
+    {
+      "front": "Lessico illustrato: la casa e l’affitto",
+      "back": {
+        "es": "Casa y alquiler: contrato, propietario, inquilino, fianza, gastos de comunidad, amueblado, mudanza…",
+        "en": "Home and renting: lease, landlord, tenant, deposit, building costs, furnished, moving house…"
+      },
+      "image": "img/it-b1-casa.png"
+    },
+    {
+      "front": "Lessico illustrato: il turismo e le vacanze",
+      "back": {
+        "es": "Turismo y vacaciones: reserva, itinerario, guía, paquete, agroturismo, excursión, media pensión, aduana…",
+        "en": "Tourism and holidays: booking, itinerary, guide, package, farm stay, excursion, half board, customs…"
+      },
+      "image": "img/it-b1-turismo.png"
+    },
+    {
+      "front": "Lessico illustrato: la tecnologia e internet",
+      "back": {
+        "es": "Tecnología e internet: contraseña, descarga, actualización, red social, sitio web, aplicación, conexión, malware…",
+        "en": "Technology and internet: password, download, update, social network, website, app, connection, malware…"
+      },
+      "image": "img/it-b1-internet.png"
+    }
+  ]
+}

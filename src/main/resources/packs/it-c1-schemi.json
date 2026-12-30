@@ -1,0 +1,52 @@
+{
+  "id": "it-c1-schemi",
+  "language": "it",
+  "level": "C1",
+  "title": {
+    "es": "Italiano C1: Esquemas e imágenes: tiempos compuestos, registro y expresiones",
+    "en": "Italian C1: Charts and pictures: compound tenses, register and expressions"
+  },
+  "about": "Original grammar and vocabulary pictures drawn for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Futuro anteriore, trapassato remoto e condizionale passato",
+      "back": {
+        "es": "Los tiempos compuestos «avanzados»: futuro anterior (avrò mangiato), pluscuamperfecto remoto (ebbi mangiato) y condicional compuesto (avrei mangiato).",
+        "en": "The \"advanced\" compound tenses: future perfect (avrò mangiato), remote past perfect (ebbi mangiato) and conditional perfect (avrei mangiato)."
+      },
+      "image": "img/it-c1-tempi-composti-schema.png"
+    },
+    {
+      "front": "Congiuntivo o indicativo?",
+      "back": {
+        "es": "Cuándo pide subjuntivo y cuándo indicativo: opinión, duda, certeza, emoción, relativas con superlativo, indefinidos y conjunciones de tiempo.",
+        "en": "When to use the subjunctive and when the indicative: opinion, doubt, certainty, emotion, relative clauses with a superlative, indefinites and time conjunctions."
+      },
+      "image": "img/it-c1-congiuntivo-o-indicativo.png"
+    },
+    {
+      "front": "Registro informale, neutro e formale",
+      "back": {
+        "es": "La misma idea dicha en tres registros: con amigos, en situaciones normales y en contextos formales o escritos.",
+        "en": "The same idea in three registers: with friends, in everyday situations, and in formal or written contexts."
+      },
+      "image": "img/it-c1-registro-formale.png"
+    },
+    {
+      "front": "Ci, ne e i verbi pronominali",
+      "back": {
+        "es": "Los usos de «ci» y «ne» (lugar, cosa, cantidad) y los verbos pronominales más frecuentes: farcela, cavarsela, andarsene, prendersela…",
+        "en": "The uses of \"ci\" and \"ne\" (place, thing, quantity) and the most frequent pronominal verbs: farcela, cavarsela, andarsene, prendersela…"
+      },
+      "image": "img/it-c1-particelle-ci-ne.png"
+    },
+    {
+      "front": "Modi di dire con animali, colori e corpo",
+      "back": {
+        "es": "Frases hechas muy italianas con su sentido figurado: in bocca al lupo, essere al verde, avere le mani bucate…",
+        "en": "Very Italian set phrases with their figurative meaning: in bocca al lupo, essere al verde, avere le mani bucate…"
+      },
+      "image": "img/it-c1-modi-di-dire-schema.png"
+    }
+  ]
+}

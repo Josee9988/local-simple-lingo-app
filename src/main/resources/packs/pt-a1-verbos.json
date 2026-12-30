@@ -1,0 +1,306 @@
+{
+  "id": "pt-a1-verbos",
+  "language": "pt",
+  "level": "A1",
+  "title": {
+    "es": "Portugués A1: verbos esenciales",
+    "en": "Portuguese A1: essential verbs"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "ser",
+      "back": {
+        "es": "ser",
+        "en": "to be (permanent)"
+      }
+    },
+    {
+      "front": "estar",
+      "back": {
+        "es": "estar",
+        "en": "to be (state, place)"
+      }
+    },
+    {
+      "front": "ter",
+      "back": {
+        "es": "tener",
+        "en": "to have"
+      }
+    },
+    {
+      "front": "fazer",
+      "back": {
+        "es": "hacer",
+        "en": "to do / to make"
+      }
+    },
+    {
+      "front": "ir",
+      "back": {
+        "es": "ir",
+        "en": "to go"
+      }
+    },
+    {
+      "front": "vir",
+      "back": {
+        "es": "venir",
+        "en": "to come"
+      }
+    },
+    {
+      "front": "dizer",
+      "back": {
+        "es": "decir",
+        "en": "to say"
+      }
+    },
+    {
+      "front": "ver",
+      "back": {
+        "es": "ver",
+        "en": "to see"
+      }
+    },
+    {
+      "front": "saber",
+      "back": {
+        "es": "saber",
+        "en": "to know (a fact)"
+      }
+    },
+    {
+      "front": "conhecer",
+      "back": {
+        "es": "conocer",
+        "en": "to know (a person)"
+      }
+    },
+    {
+      "front": "querer",
+      "back": {
+        "es": "querer",
+        "en": "to want"
+      }
+    },
+    {
+      "front": "poder",
+      "back": {
+        "es": "poder",
+        "en": "can / to be able"
+      }
+    },
+    {
+      "front": "dever",
+      "back": {
+        "es": "deber",
+        "en": "must / to owe"
+      }
+    },
+    {
+      "front": "comer",
+      "back": {
+        "es": "comer",
+        "en": "to eat"
+      }
+    },
+    {
+      "front": "beber",
+      "back": {
+        "es": "beber",
+        "en": "to drink"
+      }
+    },
+    {
+      "front": "dormir",
+      "back": {
+        "es": "dormir",
+        "en": "to sleep"
+      }
+    },
+    {
+      "front": "falar",
+      "back": {
+        "es": "hablar",
+        "en": "to speak"
+      }
+    },
+    {
+      "front": "perceber",
+      "back": {
+        "es": "entender (Portugal)",
+        "en": "to understand (Portugal)"
+      }
+    },
+    {
+      "front": "entender",
+      "back": {
+        "es": "entender",
+        "en": "to understand"
+      }
+    },
+    {
+      "front": "ler",
+      "back": {
+        "es": "leer",
+        "en": "to read"
+      }
+    },
+    {
+      "front": "escrever",
+      "back": {
+        "es": "escribir",
+        "en": "to write"
+      }
+    },
+    {
+      "front": "ouvir",
+      "back": {
+        "es": "oír / escuchar",
+        "en": "to hear / to listen"
+      }
+    },
+    {
+      "front": "olhar",
+      "back": {
+        "es": "mirar",
+        "en": "to look"
+      }
+    },
+    {
+      "front": "comprar",
+      "back": {
+        "es": "comprar",
+        "en": "to buy"
+      }
+    },
+    {
+      "front": "pagar",
+      "back": {
+        "es": "pagar",
+        "en": "to pay"
+      }
+    },
+    {
+      "front": "pegar",
+      "back": {
+        "es": "coger",
+        "en": "to take / to grab"
+      }
+    },
+    {
+      "front": "dar",
+      "back": {
+        "es": "dar",
+        "en": "to give"
+      }
+    },
+    {
+      "front": "trabalhar",
+      "back": {
+        "es": "trabajar",
+        "en": "to work"
+      }
+    },
+    {
+      "front": "estudar",
+      "back": {
+        "es": "estudiar",
+        "en": "to study"
+      }
+    },
+    {
+      "front": "morar",
+      "back": {
+        "es": "vivir (en un lugar)",
+        "en": "to live (somewhere)"
+      }
+    },
+    {
+      "front": "gostar",
+      "back": {
+        "es": "gustar / querer",
+        "en": "to like"
+      }
+    },
+    {
+      "front": "abrir",
+      "back": {
+        "es": "abrir",
+        "en": "to open"
+      }
+    },
+    {
+      "front": "fechar",
+      "back": {
+        "es": "cerrar",
+        "en": "to close"
+      }
+    },
+    {
+      "front": "começar",
+      "back": {
+        "es": "empezar",
+        "en": "to begin"
+      }
+    },
+    {
+      "front": "acabar",
+      "back": {
+        "es": "terminar",
+        "en": "to finish"
+      }
+    },
+    {
+      "front": "esperar",
+      "back": {
+        "es": "esperar",
+        "en": "to wait"
+      }
+    },
+    {
+      "front": "chamar",
+      "back": {
+        "es": "llamar",
+        "en": "to call"
+      }
+    },
+    {
+      "front": "procurar",
+      "back": {
+        "es": "buscar",
+        "en": "to look for"
+      }
+    },
+    {
+      "front": "encontrar",
+      "back": {
+        "es": "encontrar",
+        "en": "to find"
+      }
+    },
+    {
+      "front": "ficar",
+      "back": {
+        "es": "quedarse",
+        "en": "to stay"
+      }
+    },
+    {
+      "front": "chegar",
+      "back": {
+        "es": "llegar",
+        "en": "to arrive"
+      }
+    },
+    {
+      "front": "sair",
+      "back": {
+        "es": "salir",
+        "en": "to leave"
+      }
+    }
+  ]
+}

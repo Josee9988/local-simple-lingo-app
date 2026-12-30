@@ -1,0 +1,116 @@
+{
+  "id": "it-c1-grammatica-schemi",
+  "language": "it",
+  "level": "C1",
+  "title": {
+    "es": "Italiano C1: Esquemas de gramática y léxico",
+    "en": "Italian C1: Grammar and vocabulary charts"
+  },
+  "about": "Original pictures drawn for this project and released under CC0 (emoji are drawn with the Noto Color Emoji font, SIL OFL).",
+  "entries": [
+    {
+      "front": "Schema: il congiuntivo nelle frasi relative",
+      "back": {
+        "es": "Subjuntivo en las relativas: cuando se busca algo hipotético, con superlativos, «unico/primo/ultimo» y negaciones.",
+        "en": "Subjunctive in relative clauses: when looking for something hypothetical, with superlatives, \"unico/primo/ultimo\" and negations."
+      },
+      "image": "img/it-c1-congiuntivo-relative.png"
+    },
+    {
+      "front": "Schema: le congiunzioni che vogliono il congiuntivo",
+      "back": {
+        "es": "Conjunciones de condición, tiempo, finalidad y concesión que piden subjuntivo: a meno che, purché, qualora, affinché, benché.",
+        "en": "Conjunctions of condition, time, purpose and concession that take the subjunctive: a meno che, purché, qualora, affinché, benché."
+      },
+      "image": "img/it-c1-congiunzioni-congiuntivo.png"
+    },
+    {
+      "front": "Schema: i pronomi relativi, tutte le forme",
+      "back": {
+        "es": "Di cui, a cui, in cui, il cui, per il quale, ciò che, chi, chiunque, dove, con ejemplos.",
+        "en": "Di cui, a cui, in cui, il cui, per il quale, ciò che, chi, chiunque, dove, with examples."
+      },
+      "image": "img/it-c1-relativi-avanzati.png"
+    },
+    {
+      "front": "Schema: verbi di movimento e avverbi",
+      "back": {
+        "es": "Los verbos de movimiento con su adverbio (andare su/giù/via, entrare, uscire, tornare indietro).",
+        "en": "Verbs of motion with their adverb (andare su/giù/via, entrare, uscire, tornare indietro)."
+      },
+      "image": "img/it-c1-movimento-avverbi.png"
+    },
+    {
+      "front": "Schema: i connettivi formali",
+      "back": {
+        "es": "Dunque, pertanto, tuttavia, nondimeno, peraltro, ossia…: conectores formales por función.",
+        "en": "Dunque, pertanto, tuttavia, nondimeno, peraltro, ossia…: formal connectors by function."
+      },
+      "image": "img/it-c1-connettivi-formali.png"
+    },
+    {
+      "front": "Schema: dal parlato allo scritto",
+      "back": {
+        "es": "Diez verbos cotidianos y su equivalente más formal (finire → ultimare, dare → fornire…).",
+        "en": "Ten everyday verbs and their more formal equivalent (finire → ultimare, dare → fornire…)."
+      },
+      "image": "img/it-c1-lessico-formale.png"
+    },
+    {
+      "front": "Schema: parole che si confondono",
+      "back": {
+        "es": "Parejas de verbos parecidos y su diferencia: conoscere/sapere, guardare/vedere, ascoltare/sentire…",
+        "en": "Pairs of similar verbs and their difference: conoscere/sapere, guardare/vedere, ascoltare/sentire…"
+      },
+      "image": "img/it-c1-parole-confuse.png"
+    },
+    {
+      "front": "Schema: l’accordo del participio passato",
+      "back": {
+        "es": "Cuándo concuerda el participio con «avere»: con lo, la, li, le y ne («ne ho mangiate tre»).",
+        "en": "When the participle agrees with \"avere\": with lo, la, li, le and ne (\"ne ho mangiate tre\")."
+      },
+      "image": "img/it-c1-accordo-participio.png"
+    },
+    {
+      "front": "Schema: il congiuntivo nelle frasi indipendenti",
+      "back": {
+        "es": "Subjuntivo sin «che» delante: augurio, deseo imposible, permiso, concesión y duda.",
+        "en": "Subjunctive without a leading \"che\": wish, impossible desire, permission, concession and doubt."
+      },
+      "image": "img/it-c1-congiuntivo-indipendente.png"
+    },
+    {
+      "front": "Schema: le formule di cortesia",
+      "back": {
+        "es": "Fórmulas de cortesía con «Lei»: pedir, rechazar, agradecer, disculparse y despedirse con el condicional.",
+        "en": "Polite formulas with \"Lei\": asking, refusing, thanking, apologising and closing with the conditional."
+      },
+      "image": "img/it-c1-cortesia.png"
+    },
+    {
+      "front": "Schema: la posizione dell’aggettivo",
+      "back": {
+        "es": "Adjetivos que cambian de sentido antes o después del nombre: grande, povero, vecchio, certo, diverso, nuovo.",
+        "en": "Adjectives that change meaning before or after the noun: grande, povero, vecchio, certo, diverso, nuovo."
+      },
+      "image": "img/it-c1-aggettivo-posizione.png"
+    },
+    {
+      "front": "Schema: i prefissi colti",
+      "back": {
+        "es": "Prefijos cultos (auto-, tele-, bio-, eco-, pluri-, iper-, neo-…) para entender palabras difíciles.",
+        "en": "Learned prefixes (auto-, tele-, bio-, eco-, pluri-, iper-, neo-…) to understand difficult words."
+      },
+      "image": "img/it-c1-prefissi-colti.png"
+    },
+    {
+      "front": "Schema: i nomi con due plurali",
+      "back": {
+        "es": "Nombres con dos plurales (braccio → bracci/braccia, osso → ossi/ossa, dito → diti/dita…).",
+        "en": "Nouns with two plurals (braccio → bracci/braccia, osso → ossi/ossa, dito → diti/dita…)."
+      },
+      "image": "img/it-c1-doppi-plurali.png"
+    }
+  ]
+}

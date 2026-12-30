@@ -1,0 +1,390 @@
+{
+  "id": "it-a1-situazioni",
+  "language": "it",
+  "level": "A1",
+  "title": {
+    "es": "Italiano A1: En el restaurante, tiendas y horarios",
+    "en": "Italian A1: At the restaurant, shops and timetables"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Un tavolo per due, per favore.",
+      "back": {
+        "es": "Una mesa para dos, por favor.",
+        "en": "A table for two, please."
+      }
+    },
+    {
+      "front": "Ho prenotato a nome Rossi.",
+      "back": {
+        "es": "He reservado a nombre de Rossi.",
+        "en": "I booked under the name Rossi."
+      }
+    },
+    {
+      "front": "Posso avere il menù?",
+      "back": {
+        "es": "¿Me trae la carta?",
+        "en": "Could I have the menu?"
+      }
+    },
+    {
+      "front": "Che cosa ci consiglia?",
+      "back": {
+        "es": "¿Qué nos recomienda?",
+        "en": "What do you recommend?"
+      }
+    },
+    {
+      "front": "Per me una pizza margherita.",
+      "back": {
+        "es": "Para mí, una pizza margarita.",
+        "en": "A margherita pizza for me."
+      }
+    },
+    {
+      "front": "Per primo prendo gli spaghetti.",
+      "back": {
+        "es": "De primero tomo espaguetis.",
+        "en": "For starters I will have spaghetti."
+      }
+    },
+    {
+      "front": "Per secondo vorrei il pesce.",
+      "back": {
+        "es": "De segundo querría el pescado.",
+        "en": "For the main course I would like the fish."
+      }
+    },
+    {
+      "front": "Da bere, acqua naturale.",
+      "back": {
+        "es": "Para beber, agua sin gas.",
+        "en": "To drink, still water."
+      }
+    },
+    {
+      "front": "Una bottiglia d'acqua frizzante, grazie.",
+      "back": {
+        "es": "Una botella de agua con gas, gracias.",
+        "en": "A bottle of sparkling water, thank you."
+      }
+    },
+    {
+      "front": "Un bicchiere di vino rosso, per favore.",
+      "back": {
+        "es": "Una copa de vino tinto, por favor.",
+        "en": "A glass of red wine, please."
+      }
+    },
+    {
+      "front": "Sono vegetariano.",
+      "back": {
+        "es": "Soy vegetariano.",
+        "en": "I am vegetarian."
+      }
+    },
+    {
+      "front": "Sono allergico alle noci.",
+      "back": {
+        "es": "Soy alérgico a las nueces.",
+        "en": "I am allergic to nuts."
+      }
+    },
+    {
+      "front": "È molto buono, complimenti!",
+      "back": {
+        "es": "Está muy bueno, ¡enhorabuena!",
+        "en": "It is very good, compliments!"
+      }
+    },
+    {
+      "front": "Il conto, per favore.",
+      "back": {
+        "es": "La cuenta, por favor.",
+        "en": "The bill, please."
+      }
+    },
+    {
+      "front": "Si può pagare con la carta?",
+      "back": {
+        "es": "¿Se puede pagar con tarjeta?",
+        "en": "Can I pay by card?"
+      }
+    },
+    {
+      "front": "Tenga pure il resto.",
+      "back": {
+        "es": "Quédese con el cambio.",
+        "en": "Keep the change."
+      }
+    },
+    {
+      "front": "Quanto costa questa maglietta?",
+      "back": {
+        "es": "¿Cuánto cuesta esta camiseta?",
+        "en": "How much is this T-shirt?"
+      }
+    },
+    {
+      "front": "Costa venti euro.",
+      "back": {
+        "es": "Cuesta veinte euros.",
+        "en": "It costs twenty euros."
+      }
+    },
+    {
+      "front": "È troppo caro per me.",
+      "back": {
+        "es": "Es demasiado caro para mí.",
+        "en": "It is too expensive for me."
+      }
+    },
+    {
+      "front": "Avete una taglia più grande?",
+      "back": {
+        "es": "¿Tienen una talla más grande?",
+        "en": "Do you have a bigger size?"
+      }
+    },
+    {
+      "front": "Posso provarlo?",
+      "back": {
+        "es": "¿Puedo probármelo?",
+        "en": "Can I try it on?"
+      }
+    },
+    {
+      "front": "Il camerino è in fondo a destra.",
+      "back": {
+        "es": "El probador está al fondo a la derecha.",
+        "en": "The fitting room is at the back on the right."
+      }
+    },
+    {
+      "front": "Lo prendo.",
+      "back": {
+        "es": "Me lo llevo.",
+        "en": "I'll take it."
+      }
+    },
+    {
+      "front": "Prendo due chili di mele.",
+      "back": {
+        "es": "Me llevo dos kilos de manzanas.",
+        "en": "I'll take two kilos of apples."
+      }
+    },
+    {
+      "front": "Mezzo chilo di pomodori, per favore.",
+      "back": {
+        "es": "Medio kilo de tomates, por favor.",
+        "en": "Half a kilo of tomatoes, please."
+      }
+    },
+    {
+      "front": "Ha del pane fresco?",
+      "back": {
+        "es": "¿Tiene pan fresco?",
+        "en": "Do you have fresh bread?"
+      }
+    },
+    {
+      "front": "Mi serve una farmacia.",
+      "back": {
+        "es": "Necesito una farmacia.",
+        "en": "I need a pharmacy."
+      }
+    },
+    {
+      "front": "Dove posso comprare i francobolli?",
+      "back": {
+        "es": "¿Dónde puedo comprar sellos?",
+        "en": "Where can I buy stamps?"
+      }
+    },
+    {
+      "front": "A che ora apre il negozio?",
+      "back": {
+        "es": "¿A qué hora abre la tienda?",
+        "en": "What time does the shop open?"
+      }
+    },
+    {
+      "front": "Chiude alle sette di sera.",
+      "back": {
+        "es": "Cierra a las siete de la tarde.",
+        "en": "It closes at seven in the evening."
+      }
+    },
+    {
+      "front": "Il museo è chiuso il lunedì.",
+      "back": {
+        "es": "El museo cierra los lunes.",
+        "en": "The museum is closed on Mondays."
+      }
+    },
+    {
+      "front": "Un biglietto per Firenze, per favore.",
+      "back": {
+        "es": "Un billete para Florencia, por favor.",
+        "en": "One ticket to Florence, please."
+      }
+    },
+    {
+      "front": "Andata e ritorno o solo andata?",
+      "back": {
+        "es": "¿Ida y vuelta o solo ida?",
+        "en": "Return or one-way?"
+      }
+    },
+    {
+      "front": "A che ora parte il prossimo treno?",
+      "back": {
+        "es": "¿A qué hora sale el próximo tren?",
+        "en": "What time does the next train leave?"
+      }
+    },
+    {
+      "front": "Parte dal binario cinque.",
+      "back": {
+        "es": "Sale de la vía cinco.",
+        "en": "It leaves from platform five."
+      }
+    },
+    {
+      "front": "Il treno ha un ritardo di dieci minuti.",
+      "back": {
+        "es": "El tren lleva diez minutos de retraso.",
+        "en": "The train is ten minutes late."
+      }
+    },
+    {
+      "front": "Devo cambiare a Bologna?",
+      "back": {
+        "es": "¿Tengo que hacer transbordo en Bolonia?",
+        "en": "Do I have to change at Bologna?"
+      }
+    },
+    {
+      "front": "Dov'è la fermata dell'autobus?",
+      "back": {
+        "es": "¿Dónde está la parada del autobús?",
+        "en": "Where is the bus stop?"
+      }
+    },
+    {
+      "front": "Questo autobus va in centro?",
+      "back": {
+        "es": "¿Este autobús va al centro?",
+        "en": "Does this bus go to the centre?"
+      }
+    },
+    {
+      "front": "Una camera singola per due notti.",
+      "back": {
+        "es": "Una habitación individual para dos noches.",
+        "en": "A single room for two nights."
+      }
+    },
+    {
+      "front": "La colazione è inclusa?",
+      "back": {
+        "es": "¿El desayuno está incluido?",
+        "en": "Is breakfast included?"
+      }
+    },
+    {
+      "front": "A che ora è il check-out?",
+      "back": {
+        "es": "¿A qué hora es la salida?",
+        "en": "What time is check-out?"
+      }
+    },
+    {
+      "front": "Il wifi non funziona.",
+      "back": {
+        "es": "El wifi no funciona.",
+        "en": "The wifi isn't working."
+      }
+    },
+    {
+      "front": "Mi può dare la chiave, per favore?",
+      "back": {
+        "es": "¿Me puede dar la llave, por favor?",
+        "en": "Could you give me the key, please?"
+      }
+    },
+    {
+      "front": "Ho perso il telefono.",
+      "back": {
+        "es": "He perdido el móvil.",
+        "en": "I have lost my phone."
+      }
+    },
+    {
+      "front": "Ho bisogno di un medico.",
+      "back": {
+        "es": "Necesito un médico.",
+        "en": "I need a doctor."
+      }
+    },
+    {
+      "front": "Mi fa male la testa.",
+      "back": {
+        "es": "Me duele la cabeza.",
+        "en": "I have a headache."
+      }
+    },
+    {
+      "front": "Ho la febbre da ieri.",
+      "back": {
+        "es": "Tengo fiebre desde ayer.",
+        "en": "I have had a fever since yesterday."
+      }
+    },
+    {
+      "front": "Chiami un'ambulanza!",
+      "back": {
+        "es": "¡Llame a una ambulancia!",
+        "en": "Call an ambulance!"
+      }
+    },
+    {
+      "front": "Aiuto!",
+      "back": {
+        "es": "¡Socorro!",
+        "en": "Help!"
+      }
+    },
+    {
+      "front": "Puoi aiutarmi, per favore?",
+      "back": {
+        "es": "¿Puedes ayudarme, por favor?",
+        "en": "Can you help me, please?"
+      }
+    },
+    {
+      "front": "Dove posso caricare il telefono?",
+      "back": {
+        "es": "¿Dónde puedo cargar el móvil?",
+        "en": "Where can I charge my phone?"
+      }
+    },
+    {
+      "front": "Mi può scrivere l'indirizzo?",
+      "back": {
+        "es": "¿Me puede escribir la dirección?",
+        "en": "Could you write the address for me?"
+      }
+    },
+    {
+      "front": "Ci vuole molto tempo?",
+      "back": {
+        "es": "¿Se tarda mucho?",
+        "en": "Does it take long?"
+      }
+    }
+  ]
+}

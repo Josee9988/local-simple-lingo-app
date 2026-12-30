@@ -1,0 +1,383 @@
+{
+  "id": "it-c2-proverbi-aforismi",
+  "language": "it",
+  "level": "C2",
+  "title": {
+    "es": "Italiano C2: Proverbios italianos (II): refranes menos conocidos",
+    "en": "Italian C2: Italian proverbs (II): lesser-known sayings"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Chi tardi arriva male alloggia.",
+      "back": {
+        "es": "Quien tarde llega mal se aloja.",
+        "en": "He who arrives late gets poor lodgings."
+      }
+    },
+    {
+      "front": "A mali estremi, estremi rimedi.",
+      "back": {
+        "es": "A grandes males, grandes remedios.",
+        "en": "Desperate times call for desperate measures."
+      }
+    },
+    {
+      "front": "Chi disprezza compra.",
+      "back": {
+        "es": "Quien desprecia, quiere comprar.",
+        "en": "He who despises wants to buy."
+      }
+    },
+    {
+      "front": "Ad ogni uccello il suo nido è bello.",
+      "back": {
+        "es": "A cada pajarillo le gusta su nido.",
+        "en": "Every bird thinks its own nest beautiful."
+      }
+    },
+    {
+      "front": "Aiutati che Dio t'aiuta.",
+      "back": {
+        "es": "Ayúdate y Dios te ayudará.",
+        "en": "God helps those who help themselves."
+      }
+    },
+    {
+      "front": "Anno nuovo, vita nuova.",
+      "back": {
+        "es": "Año nuevo, vida nueva.",
+        "en": "New year, new life."
+      }
+    },
+    {
+      "front": "Ambasciator non porta pena.",
+      "back": {
+        "es": "Al mensajero no se le castiga.",
+        "en": "Don't shoot the messenger."
+      }
+    },
+    {
+      "front": "Si può portare l'asino all'acqua, ma non si può farlo bere.",
+      "back": {
+        "es": "Puedes llevar el burro al agua, pero no hacerlo beber.",
+        "en": "You can lead a horse to water, but you can't make it drink."
+      }
+    },
+    {
+      "front": "Batti il ferro finché è caldo.",
+      "back": {
+        "es": "Hay que batir el hierro mientras está caliente.",
+        "en": "Strike while the iron is hot."
+      }
+    },
+    {
+      "front": "Cane non mangia cane.",
+      "back": {
+        "es": "Perro no come perro.",
+        "en": "Dog doesn't eat dog."
+      }
+    },
+    {
+      "front": "Chi è causa del suo mal pianga se stesso.",
+      "back": {
+        "es": "Quien es causa de su mal, que se lamente de sí mismo.",
+        "en": "He who causes his own harm should blame himself."
+      }
+    },
+    {
+      "front": "Chi ha il pane non ha i denti, e chi ha i denti non ha il pane.",
+      "back": {
+        "es": "Quien tiene pan no tiene dientes, y quien tiene dientes no tiene pan.",
+        "en": "He who has bread has no teeth, and he who has teeth has no bread."
+      }
+    },
+    {
+      "front": "Chi lascia la via vecchia per la nuova sa quel che lascia ma non sa quel che trova.",
+      "back": {
+        "es": "Quien deja el camino viejo por el nuevo sabe lo que deja, pero no lo que encuentra.",
+        "en": "He who leaves the old road for the new knows what he leaves, not what he will find."
+      }
+    },
+    {
+      "front": "Chi mal comincia mal finisce.",
+      "back": {
+        "es": "Quien mal empieza mal acaba.",
+        "en": "He who begins badly ends badly."
+      }
+    },
+    {
+      "front": "Chi rompe paga e i cocci sono suoi.",
+      "back": {
+        "es": "Quien rompe paga y los cascos son suyos.",
+        "en": "You break it, you pay for it and keep the pieces."
+      }
+    },
+    {
+      "front": "Chi vive sperando muore cantando.",
+      "back": {
+        "es": "Quien vive esperando muere cantando.",
+        "en": "He who lives on hope dies singing (hope alone won't feed you)."
+      }
+    },
+    {
+      "front": "Chi due lepri caccia, una perde e l'altra lascia.",
+      "back": {
+        "es": "Quien dos liebres persigue, una pierde y otra deja.",
+        "en": "He who chases two hares loses one and lets the other go."
+      }
+    },
+    {
+      "front": "Del senno di poi son piene le fosse.",
+      "back": {
+        "es": "La sabiduría a posteriori llena las tumbas.",
+        "en": "Hindsight fills the graves."
+      }
+    },
+    {
+      "front": "Domandare è lecito, rispondere è cortesia.",
+      "back": {
+        "es": "Preguntar es lícito, responder es cortesía.",
+        "en": "Asking is allowed, answering is courtesy."
+      }
+    },
+    {
+      "front": "È meglio un uovo oggi che una gallina domani.",
+      "back": {
+        "es": "Más vale pájaro en mano que ciento volando.",
+        "en": "A bird in the hand is worth two in the bush (lit. an egg today beats a hen tomorrow)."
+      }
+    },
+    {
+      "front": "Fatta la legge, trovato l'inganno.",
+      "back": {
+        "es": "Hecha la ley, hecha la trampa.",
+        "en": "Every law has its loophole."
+      }
+    },
+    {
+      "front": "Il fine giustifica i mezzi.",
+      "back": {
+        "es": "El fin justifica los medios.",
+        "en": "The end justifies the means."
+      }
+    },
+    {
+      "front": "Il pesce puzza dalla testa.",
+      "back": {
+        "es": "El pez se pudre por la cabeza.",
+        "en": "A fish rots from the head down."
+      }
+    },
+    {
+      "front": "In bocca chiusa non entrano mosche.",
+      "back": {
+        "es": "En boca cerrada no entran moscas.",
+        "en": "A closed mouth catches no flies."
+      }
+    },
+    {
+      "front": "La botte piccola fa il vino buono.",
+      "back": {
+        "es": "En el frasco pequeño está el buen perfume.",
+        "en": "Good things come in small packages (lit. the small barrel makes good wine)."
+      }
+    },
+    {
+      "front": "La notte porta consiglio.",
+      "back": {
+        "es": "La noche trae consejo.",
+        "en": "Sleep on it (lit. the night brings counsel)."
+      }
+    },
+    {
+      "front": "La pazienza è la virtù dei forti.",
+      "back": {
+        "es": "La paciencia es la virtud de los fuertes.",
+        "en": "Patience is the virtue of the strong."
+      }
+    },
+    {
+      "front": "L'occasione fa l'uomo ladro.",
+      "back": {
+        "es": "La ocasión hace al ladrón.",
+        "en": "Opportunity makes the thief."
+      }
+    },
+    {
+      "front": "Le bugie hanno le gambe corte.",
+      "back": {
+        "es": "Las mentiras tienen las patas cortas.",
+        "en": "Lies have short legs (they are soon found out)."
+      }
+    },
+    {
+      "front": "Ogni cosa a suo tempo.",
+      "back": {
+        "es": "Cada cosa a su tiempo.",
+        "en": "Everything in its own time."
+      }
+    },
+    {
+      "front": "Ogni scarrafone è bello a mamma sua.",
+      "back": {
+        "es": "A cada cual le parecen bonitos sus hijos.",
+        "en": "Every cockroach is beautiful to its mother."
+      }
+    },
+    {
+      "front": "Ogni promessa è debito.",
+      "back": {
+        "es": "Toda promesa es deuda.",
+        "en": "A promise is a debt."
+      }
+    },
+    {
+      "front": "Patti chiari, amicizia lunga.",
+      "back": {
+        "es": "Cuentas claras, amistades largas.",
+        "en": "Clear terms make long friendships."
+      }
+    },
+    {
+      "front": "Natale con i tuoi, Pasqua con chi vuoi.",
+      "back": {
+        "es": "La Navidad con los tuyos, la Pascua con quien quieras.",
+        "en": "Christmas with your family, Easter with whoever you like."
+      }
+    },
+    {
+      "front": "Non c'è fumo senza arrosto.",
+      "back": {
+        "es": "Cuando el río suena, agua lleva.",
+        "en": "There is no smoke without fire (lit. smoke without roast)."
+      }
+    },
+    {
+      "front": "Non c'è peggior sordo di chi non vuol sentire.",
+      "back": {
+        "es": "No hay peor sordo que el que no quiere oír.",
+        "en": "There is none so deaf as he who will not hear."
+      }
+    },
+    {
+      "front": "Non si può avere la botte piena e la moglie ubriaca.",
+      "back": {
+        "es": "No se puede tener el tonel lleno y la mujer borracha (no se puede todo).",
+        "en": "You can't have your cake and eat it."
+      }
+    },
+    {
+      "front": "Quando il gatto non c'è i topi ballano.",
+      "back": {
+        "es": "Cuando el gato no está, los ratones bailan.",
+        "en": "When the cat's away, the mice will play."
+      }
+    },
+    {
+      "front": "Tanto tuonò che piovve.",
+      "back": {
+        "es": "Tanto tronó que llovió.",
+        "en": "It thundered so much that it rained (what you feared finally happened)."
+      }
+    },
+    {
+      "front": "Tutto è bene quel che finisce bene.",
+      "back": {
+        "es": "Bien está lo que bien acaba.",
+        "en": "All's well that ends well."
+      }
+    },
+    {
+      "front": "Val più la pratica che la grammatica.",
+      "back": {
+        "es": "Vale más la práctica que la gramática.",
+        "en": "Practice is worth more than grammar."
+      }
+    },
+    {
+      "front": "Chi ha paura di morire non nasce.",
+      "back": {
+        "es": "Quien teme morir, no nace.",
+        "en": "He who fears dying should not be born."
+      }
+    },
+    {
+      "front": "Chi dà il pane ai cani perde il pane e perde i cani.",
+      "back": {
+        "es": "Quien da pan a perro ajeno, pierde el pan y el perro.",
+        "en": "He who gives bread to dogs loses the bread and the dogs."
+      }
+    },
+    {
+      "front": "Chi non ha testa abbia gambe.",
+      "back": {
+        "es": "Quien no tiene cabeza que tenga piernas.",
+        "en": "If you have no head, you need legs (forgetfulness costs effort)."
+      }
+    },
+    {
+      "front": "Cavallo che corre non ha bisogno di sprone.",
+      "back": {
+        "es": "Caballo que corre no necesita espuelas.",
+        "en": "A running horse needs no spur."
+      }
+    },
+    {
+      "front": "Bacco, tabacco e Venere riducono l'uomo in cenere.",
+      "back": {
+        "es": "Baco, tabaco y Venus reducen al hombre a cenizas.",
+        "en": "Wine, tobacco and women turn a man to ashes."
+      }
+    },
+    {
+      "front": "Ad ogni santo la sua candela.",
+      "back": {
+        "es": "A cada santo su vela / a cada uno lo suyo.",
+        "en": "To each saint his candle (to each his due)."
+      }
+    },
+    {
+      "front": "Chi la fa l'aspetti.",
+      "back": {
+        "es": "Quien la hace, que la espere.",
+        "en": "What goes around comes around."
+      }
+    },
+    {
+      "front": "Dove c'è gusto non c'è perdenza.",
+      "back": {
+        "es": "Donde hay gusto no hay pérdida.",
+        "en": "Where there is pleasure there is no loss."
+      }
+    },
+    {
+      "front": "Fra moglie e marito non mettere il dito.",
+      "back": {
+        "es": "Entre marido y mujer, nadie debe meterse.",
+        "en": "Never come between husband and wife."
+      }
+    },
+    {
+      "front": "Il riso fa buon sangue.",
+      "back": {
+        "es": "La risa hace buena sangre.",
+        "en": "Laughter is good for you."
+      }
+    },
+    {
+      "front": "La farina del diavolo va tutta in crusca.",
+      "back": {
+        "es": "La harina del diablo se vuelve toda salvado (lo mal ganado se pierde).",
+        "en": "Ill-gotten gains never prosper."
+      }
+    },
+    {
+      "front": "Lontano dagli occhi, lontano dal cuore.",
+      "back": {
+        "es": "Ojos que no ven, corazón que olvida.",
+        "en": "Out of sight, out of mind."
+      }
+    }
+  ]
+}

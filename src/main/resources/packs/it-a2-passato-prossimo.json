@@ -1,0 +1,404 @@
+{
+  "id": "it-a2-passato-prossimo",
+  "language": "it",
+  "level": "A2",
+  "title": {
+    "es": "Italiano A2: Passato prossimo: verbos con avere y essere",
+    "en": "Italian A2: Present perfect: verbs with avere and essere"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "parlare · passato prossimo",
+      "back": {
+        "es": "ho parlato, hai parlato, ha parlato, abbiamo parlato, avete parlato, hanno parlato  —  hablar · pretérito perfecto (passato prossimo)",
+        "en": "ho parlato, hai parlato, ha parlato, abbiamo parlato, avete parlato, hanno parlato  —  to speak · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "mangiare · passato prossimo",
+      "back": {
+        "es": "ho mangiato, hai mangiato, ha mangiato, abbiamo mangiato, avete mangiato, hanno mangiato  —  comer · pretérito perfecto (passato prossimo)",
+        "en": "ho mangiato, hai mangiato, ha mangiato, abbiamo mangiato, avete mangiato, hanno mangiato  —  to eat · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "lavorare · passato prossimo",
+      "back": {
+        "es": "ho lavorato, hai lavorato, ha lavorato, abbiamo lavorato, avete lavorato, hanno lavorato  —  trabajar · pretérito perfecto (passato prossimo)",
+        "en": "ho lavorato, hai lavorato, ha lavorato, abbiamo lavorato, avete lavorato, hanno lavorato  —  to work · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "studiare · passato prossimo",
+      "back": {
+        "es": "ho studiato, hai studiato, ha studiato, abbiamo studiato, avete studiato, hanno studiato  —  estudiar · pretérito perfecto (passato prossimo)",
+        "en": "ho studiato, hai studiato, ha studiato, abbiamo studiato, avete studiato, hanno studiato  —  to study · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "comprare · passato prossimo",
+      "back": {
+        "es": "ho comprato, hai comprato, ha comprato, abbiamo comprato, avete comprato, hanno comprato  —  comprar · pretérito perfecto (passato prossimo)",
+        "en": "ho comprato, hai comprato, ha comprato, abbiamo comprato, avete comprato, hanno comprato  —  to buy · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "cercare · passato prossimo",
+      "back": {
+        "es": "ho cercato, hai cercato, ha cercato, abbiamo cercato, avete cercato, hanno cercato  —  buscar · pretérito perfecto (passato prossimo)",
+        "en": "ho cercato, hai cercato, ha cercato, abbiamo cercato, avete cercato, hanno cercato  —  to look for · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "pagare · passato prossimo",
+      "back": {
+        "es": "ho pagato, hai pagato, ha pagato, abbiamo pagato, avete pagato, hanno pagato  —  pagar · pretérito perfecto (passato prossimo)",
+        "en": "ho pagato, hai pagato, ha pagato, abbiamo pagato, avete pagato, hanno pagato  —  to pay · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "cominciare · passato prossimo",
+      "back": {
+        "es": "ho cominciato, hai cominciato, ha cominciato, abbiamo cominciato, avete cominciato, hanno cominciato  —  empezar · pretérito perfecto (passato prossimo)",
+        "en": "ho cominciato, hai cominciato, ha cominciato, abbiamo cominciato, avete cominciato, hanno cominciato  —  to begin · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "arrivare · passato prossimo",
+      "back": {
+        "es": "sono arrivato/a, sei arrivato/a, è arrivato/a, siamo arrivati/e, siete arrivati/e, sono arrivati/e  —  llegar · pretérito perfecto (passato prossimo)",
+        "en": "sono arrivato/a, sei arrivato/a, è arrivato/a, siamo arrivati/e, siete arrivati/e, sono arrivati/e  —  to arrive · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "tornare · passato prossimo",
+      "back": {
+        "es": "sono tornato/a, sei tornato/a, è tornato/a, siamo tornati/e, siete tornati/e, sono tornati/e  —  volver · pretérito perfecto (passato prossimo)",
+        "en": "sono tornato/a, sei tornato/a, è tornato/a, siamo tornati/e, siete tornati/e, sono tornati/e  —  to return · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "ascoltare · passato prossimo",
+      "back": {
+        "es": "ho ascoltato, hai ascoltato, ha ascoltato, abbiamo ascoltato, avete ascoltato, hanno ascoltato  —  escuchar · pretérito perfecto (passato prossimo)",
+        "en": "ho ascoltato, hai ascoltato, ha ascoltato, abbiamo ascoltato, avete ascoltato, hanno ascoltato  —  to listen · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "guardare · passato prossimo",
+      "back": {
+        "es": "ho guardato, hai guardato, ha guardato, abbiamo guardato, avete guardato, hanno guardato  —  mirar · pretérito perfecto (passato prossimo)",
+        "en": "ho guardato, hai guardato, ha guardato, abbiamo guardato, avete guardato, hanno guardato  —  to watch · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "aspettare · passato prossimo",
+      "back": {
+        "es": "ho aspettato, hai aspettato, ha aspettato, abbiamo aspettato, avete aspettato, hanno aspettato  —  esperar · pretérito perfecto (passato prossimo)",
+        "en": "ho aspettato, hai aspettato, ha aspettato, abbiamo aspettato, avete aspettato, hanno aspettato  —  to wait · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "chiamare · passato prossimo",
+      "back": {
+        "es": "ho chiamato, hai chiamato, ha chiamato, abbiamo chiamato, avete chiamato, hanno chiamato  —  llamar · pretérito perfecto (passato prossimo)",
+        "en": "ho chiamato, hai chiamato, ha chiamato, abbiamo chiamato, avete chiamato, hanno chiamato  —  to call · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "giocare · passato prossimo",
+      "back": {
+        "es": "ho giocato, hai giocato, ha giocato, abbiamo giocato, avete giocato, hanno giocato  —  jugar · pretérito perfecto (passato prossimo)",
+        "en": "ho giocato, hai giocato, ha giocato, abbiamo giocato, avete giocato, hanno giocato  —  to play · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "viaggiare · passato prossimo",
+      "back": {
+        "es": "ho viaggiato, hai viaggiato, ha viaggiato, abbiamo viaggiato, avete viaggiato, hanno viaggiato  —  viajar · pretérito perfecto (passato prossimo)",
+        "en": "ho viaggiato, hai viaggiato, ha viaggiato, abbiamo viaggiato, avete viaggiato, hanno viaggiato  —  to travel · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "cucinare · passato prossimo",
+      "back": {
+        "es": "ho cucinato, hai cucinato, ha cucinato, abbiamo cucinato, avete cucinato, hanno cucinato  —  cocinar · pretérito perfecto (passato prossimo)",
+        "en": "ho cucinato, hai cucinato, ha cucinato, abbiamo cucinato, avete cucinato, hanno cucinato  —  to cook · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "trovare · passato prossimo",
+      "back": {
+        "es": "ho trovato, hai trovato, ha trovato, abbiamo trovato, avete trovato, hanno trovato  —  encontrar · pretérito perfecto (passato prossimo)",
+        "en": "ho trovato, hai trovato, ha trovato, abbiamo trovato, avete trovato, hanno trovato  —  to find · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "aiutare · passato prossimo",
+      "back": {
+        "es": "ho aiutato, hai aiutato, ha aiutato, abbiamo aiutato, avete aiutato, hanno aiutato  —  ayudar · pretérito perfecto (passato prossimo)",
+        "en": "ho aiutato, hai aiutato, ha aiutato, abbiamo aiutato, avete aiutato, hanno aiutato  —  to help · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "credere · passato prossimo",
+      "back": {
+        "es": "ho creduto, hai creduto, ha creduto, abbiamo creduto, avete creduto, hanno creduto  —  creer · pretérito perfecto (passato prossimo)",
+        "en": "ho creduto, hai creduto, ha creduto, abbiamo creduto, avete creduto, hanno creduto  —  to believe · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "vendere · passato prossimo",
+      "back": {
+        "es": "ho venduto, hai venduto, ha venduto, abbiamo venduto, avete venduto, hanno venduto  —  vender · pretérito perfecto (passato prossimo)",
+        "en": "ho venduto, hai venduto, ha venduto, abbiamo venduto, avete venduto, hanno venduto  —  to sell · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "ricevere · passato prossimo",
+      "back": {
+        "es": "ho ricevuto, hai ricevuto, ha ricevuto, abbiamo ricevuto, avete ricevuto, hanno ricevuto  —  recibir · pretérito perfecto (passato prossimo)",
+        "en": "ho ricevuto, hai ricevuto, ha ricevuto, abbiamo ricevuto, avete ricevuto, hanno ricevuto  —  to receive · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "dormire · passato prossimo",
+      "back": {
+        "es": "ho dormito, hai dormito, ha dormito, abbiamo dormito, avete dormito, hanno dormito  —  dormir · pretérito perfecto (passato prossimo)",
+        "en": "ho dormito, hai dormito, ha dormito, abbiamo dormito, avete dormito, hanno dormito  —  to sleep · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "partire · passato prossimo",
+      "back": {
+        "es": "sono partito/a, sei partito/a, è partito/a, siamo partiti/e, siete partiti/e, sono partiti/e  —  salir / partir · pretérito perfecto (passato prossimo)",
+        "en": "sono partito/a, sei partito/a, è partito/a, siamo partiti/e, siete partiti/e, sono partiti/e  —  to leave · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "capire · passato prossimo",
+      "back": {
+        "es": "ho capito, hai capito, ha capito, abbiamo capito, avete capito, hanno capito  —  entender · pretérito perfecto (passato prossimo)",
+        "en": "ho capito, hai capito, ha capito, abbiamo capito, avete capito, hanno capito  —  to understand · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "finire · passato prossimo",
+      "back": {
+        "es": "ho finito, hai finito, ha finito, abbiamo finito, avete finito, hanno finito  —  terminar · pretérito perfecto (passato prossimo)",
+        "en": "ho finito, hai finito, ha finito, abbiamo finito, avete finito, hanno finito  —  to finish · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "preferire · passato prossimo",
+      "back": {
+        "es": "ho preferito, hai preferito, ha preferito, abbiamo preferito, avete preferito, hanno preferito  —  preferir · pretérito perfecto (passato prossimo)",
+        "en": "ho preferito, hai preferito, ha preferito, abbiamo preferito, avete preferito, hanno preferito  —  to prefer · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "pulire · passato prossimo",
+      "back": {
+        "es": "ho pulito, hai pulito, ha pulito, abbiamo pulito, avete pulito, hanno pulito  —  limpiar · pretérito perfecto (passato prossimo)",
+        "en": "ho pulito, hai pulito, ha pulito, abbiamo pulito, avete pulito, hanno pulito  —  to clean · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "essere · passato prossimo",
+      "back": {
+        "es": "sono stato/a, sei stato/a, è stato/a, siamo stati/e, siete stati/e, sono stati/e  —  ser / estar · pretérito perfecto (passato prossimo)",
+        "en": "sono stato/a, sei stato/a, è stato/a, siamo stati/e, siete stati/e, sono stati/e  —  to be · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "avere · passato prossimo",
+      "back": {
+        "es": "ho avuto, hai avuto, ha avuto, abbiamo avuto, avete avuto, hanno avuto  —  tener / haber · pretérito perfecto (passato prossimo)",
+        "en": "ho avuto, hai avuto, ha avuto, abbiamo avuto, avete avuto, hanno avuto  —  to have · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "fare · passato prossimo",
+      "back": {
+        "es": "ho fatto, hai fatto, ha fatto, abbiamo fatto, avete fatto, hanno fatto  —  hacer · pretérito perfecto (passato prossimo)",
+        "en": "ho fatto, hai fatto, ha fatto, abbiamo fatto, avete fatto, hanno fatto  —  to do / to make · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "andare · passato prossimo",
+      "back": {
+        "es": "sono andato/a, sei andato/a, è andato/a, siamo andati/e, siete andati/e, sono andati/e  —  ir · pretérito perfecto (passato prossimo)",
+        "en": "sono andato/a, sei andato/a, è andato/a, siamo andati/e, siete andati/e, sono andati/e  —  to go · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "venire · passato prossimo",
+      "back": {
+        "es": "sono venuto/a, sei venuto/a, è venuto/a, siamo venuti/e, siete venuti/e, sono venuti/e  —  venir · pretérito perfecto (passato prossimo)",
+        "en": "sono venuto/a, sei venuto/a, è venuto/a, siamo venuti/e, siete venuti/e, sono venuti/e  —  to come · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "dire · passato prossimo",
+      "back": {
+        "es": "ho detto, hai detto, ha detto, abbiamo detto, avete detto, hanno detto  —  decir · pretérito perfecto (passato prossimo)",
+        "en": "ho detto, hai detto, ha detto, abbiamo detto, avete detto, hanno detto  —  to say · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "vedere · passato prossimo",
+      "back": {
+        "es": "ho visto, hai visto, ha visto, abbiamo visto, avete visto, hanno visto  —  ver · pretérito perfecto (passato prossimo)",
+        "en": "ho visto, hai visto, ha visto, abbiamo visto, avete visto, hanno visto  —  to see · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "prendere · passato prossimo",
+      "back": {
+        "es": "ho preso, hai preso, ha preso, abbiamo preso, avete preso, hanno preso  —  coger / tomar · pretérito perfecto (passato prossimo)",
+        "en": "ho preso, hai preso, ha preso, abbiamo preso, avete preso, hanno preso  —  to take · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "mettere · passato prossimo",
+      "back": {
+        "es": "ho messo, hai messo, ha messo, abbiamo messo, avete messo, hanno messo  —  poner / meter · pretérito perfecto (passato prossimo)",
+        "en": "ho messo, hai messo, ha messo, abbiamo messo, avete messo, hanno messo  —  to put · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "scrivere · passato prossimo",
+      "back": {
+        "es": "ho scritto, hai scritto, ha scritto, abbiamo scritto, avete scritto, hanno scritto  —  escribir · pretérito perfecto (passato prossimo)",
+        "en": "ho scritto, hai scritto, ha scritto, abbiamo scritto, avete scritto, hanno scritto  —  to write · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "leggere · passato prossimo",
+      "back": {
+        "es": "ho letto, hai letto, ha letto, abbiamo letto, avete letto, hanno letto  —  leer · pretérito perfecto (passato prossimo)",
+        "en": "ho letto, hai letto, ha letto, abbiamo letto, avete letto, hanno letto  —  to read · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "chiudere · passato prossimo",
+      "back": {
+        "es": "ho chiuso, hai chiuso, ha chiuso, abbiamo chiuso, avete chiuso, hanno chiuso  —  cerrar · pretérito perfecto (passato prossimo)",
+        "en": "ho chiuso, hai chiuso, ha chiuso, abbiamo chiuso, avete chiuso, hanno chiuso  —  to close · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "aprire · passato prossimo",
+      "back": {
+        "es": "ho aperto, hai aperto, ha aperto, abbiamo aperto, avete aperto, hanno aperto  —  abrir · pretérito perfecto (passato prossimo)",
+        "en": "ho aperto, hai aperto, ha aperto, abbiamo aperto, avete aperto, hanno aperto  —  to open · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "vivere · passato prossimo",
+      "back": {
+        "es": "ho vissuto, hai vissuto, ha vissuto, abbiamo vissuto, avete vissuto, hanno vissuto  —  vivir · pretérito perfecto (passato prossimo)",
+        "en": "ho vissuto, hai vissuto, ha vissuto, abbiamo vissuto, avete vissuto, hanno vissuto  —  to live · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "perdere · passato prossimo",
+      "back": {
+        "es": "ho perso, hai perso, ha perso, abbiamo perso, avete perso, hanno perso  —  perder · pretérito perfecto (passato prossimo)",
+        "en": "ho perso, hai perso, ha perso, abbiamo perso, avete perso, hanno perso  —  to lose · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "chiedere · passato prossimo",
+      "back": {
+        "es": "ho chiesto, hai chiesto, ha chiesto, abbiamo chiesto, avete chiesto, hanno chiesto  —  pedir / preguntar · pretérito perfecto (passato prossimo)",
+        "en": "ho chiesto, hai chiesto, ha chiesto, abbiamo chiesto, avete chiesto, hanno chiesto  —  to ask · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "rispondere · passato prossimo",
+      "back": {
+        "es": "ho risposto, hai risposto, ha risposto, abbiamo risposto, avete risposto, hanno risposto  —  responder · pretérito perfecto (passato prossimo)",
+        "en": "ho risposto, hai risposto, ha risposto, abbiamo risposto, avete risposto, hanno risposto  —  to answer · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "decidere · passato prossimo",
+      "back": {
+        "es": "ho deciso, hai deciso, ha deciso, abbiamo deciso, avete deciso, hanno deciso  —  decidir · pretérito perfecto (passato prossimo)",
+        "en": "ho deciso, hai deciso, ha deciso, abbiamo deciso, avete deciso, hanno deciso  —  to decide · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "spendere · passato prossimo",
+      "back": {
+        "es": "ho speso, hai speso, ha speso, abbiamo speso, avete speso, hanno speso  —  gastar · pretérito perfecto (passato prossimo)",
+        "en": "ho speso, hai speso, ha speso, abbiamo speso, avete speso, hanno speso  —  to spend · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "conoscere · passato prossimo",
+      "back": {
+        "es": "ho conosciuto, hai conosciuto, ha conosciuto, abbiamo conosciuto, avete conosciuto, hanno conosciuto  —  conocer · pretérito perfecto (passato prossimo)",
+        "en": "ho conosciuto, hai conosciuto, ha conosciuto, abbiamo conosciuto, avete conosciuto, hanno conosciuto  —  to know (a person) · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "nascere · passato prossimo",
+      "back": {
+        "es": "sono nato/a, sei nato/a, è nato/a, siamo nati/e, siete nati/e, sono nati/e  —  nacer · pretérito perfecto (passato prossimo)",
+        "en": "sono nato/a, sei nato/a, è nato/a, siamo nati/e, siete nati/e, sono nati/e  —  to be born · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "cadere · passato prossimo",
+      "back": {
+        "es": "sono caduto/a, sei caduto/a, è caduto/a, siamo caduti/e, siete caduti/e, sono caduti/e  —  caer · pretérito perfecto (passato prossimo)",
+        "en": "sono caduto/a, sei caduto/a, è caduto/a, siamo caduti/e, siete caduti/e, sono caduti/e  —  to fall · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "correre · passato prossimo",
+      "back": {
+        "es": "ho corso, hai corso, ha corso, abbiamo corso, avete corso, hanno corso  —  correr · pretérito perfecto (passato prossimo)",
+        "en": "ho corso, hai corso, ha corso, abbiamo corso, avete corso, hanno corso  —  to run · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "uscire · passato prossimo",
+      "back": {
+        "es": "sono uscito/a, sei uscito/a, è uscito/a, siamo usciti/e, siete usciti/e, sono usciti/e  —  salir · pretérito perfecto (passato prossimo)",
+        "en": "sono uscito/a, sei uscito/a, è uscito/a, siamo usciti/e, siete usciti/e, sono usciti/e  —  to go out · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "bere · passato prossimo",
+      "back": {
+        "es": "ho bevuto, hai bevuto, ha bevuto, abbiamo bevuto, avete bevuto, hanno bevuto  —  beber · pretérito perfecto (passato prossimo)",
+        "en": "ho bevuto, hai bevuto, ha bevuto, abbiamo bevuto, avete bevuto, hanno bevuto  —  to drink · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "rimanere · passato prossimo",
+      "back": {
+        "es": "sono rimasto/a, sei rimasto/a, è rimasto/a, siamo rimasti/e, siete rimasti/e, sono rimasti/e  —  quedarse · pretérito perfecto (passato prossimo)",
+        "en": "sono rimasto/a, sei rimasto/a, è rimasto/a, siamo rimasti/e, siete rimasti/e, sono rimasti/e  —  to remain · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "scegliere · passato prossimo",
+      "back": {
+        "es": "ho scelto, hai scelto, ha scelto, abbiamo scelto, avete scelto, hanno scelto  —  elegir · pretérito perfecto (passato prossimo)",
+        "en": "ho scelto, hai scelto, ha scelto, abbiamo scelto, avete scelto, hanno scelto  —  to choose · present perfect (passato prossimo)"
+      }
+    },
+    {
+      "front": "piacere · passato prossimo",
+      "back": {
+        "es": "sono piaciuto/a, sei piaciuto/a, è piaciuto/a, siamo piaciuti/e, siete piaciuti/e, sono piaciuti/e  —  gustar · pretérito perfecto (passato prossimo)",
+        "en": "sono piaciuto/a, sei piaciuto/a, è piaciuto/a, siamo piaciuti/e, siete piaciuti/e, sono piaciuti/e  —  to like (be pleasing) · present perfect (passato prossimo)"
+      }
+    }
+  ]
+}

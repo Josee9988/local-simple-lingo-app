@@ -1,0 +1,292 @@
+{
+  "id": "it-a2-citta",
+  "language": "it",
+  "level": "A2",
+  "title": {
+    "es": "Italiano A2: La ciudad y las compras",
+    "en": "Italian A2: The city and shopping"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "la città",
+      "back": {
+        "es": "la ciudad",
+        "en": "city"
+      }
+    },
+    {
+      "front": "il centro",
+      "back": {
+        "es": "el centro",
+        "en": "centre"
+      }
+    },
+    {
+      "front": "la piazza",
+      "back": {
+        "es": "la plaza",
+        "en": "square"
+      }
+    },
+    {
+      "front": "il negozio",
+      "back": {
+        "es": "la tienda",
+        "en": "shop"
+      }
+    },
+    {
+      "front": "il supermercato",
+      "back": {
+        "es": "el supermercado",
+        "en": "supermarket"
+      }
+    },
+    {
+      "front": "il mercato",
+      "back": {
+        "es": "el mercado",
+        "en": "market"
+      }
+    },
+    {
+      "front": "la farmacia",
+      "back": {
+        "es": "la farmacia",
+        "en": "pharmacy"
+      }
+    },
+    {
+      "front": "la banca",
+      "back": {
+        "es": "el banco",
+        "en": "bank"
+      }
+    },
+    {
+      "front": "l'ufficio postale",
+      "back": {
+        "es": "la oficina de correos",
+        "en": "post office"
+      }
+    },
+    {
+      "front": "il ristorante",
+      "back": {
+        "es": "el restaurante",
+        "en": "restaurant"
+      }
+    },
+    {
+      "front": "il bar",
+      "back": {
+        "es": "el bar / la cafetería",
+        "en": "café"
+      }
+    },
+    {
+      "front": "la chiesa",
+      "back": {
+        "es": "la iglesia",
+        "en": "church"
+      }
+    },
+    {
+      "front": "il museo",
+      "back": {
+        "es": "el museo",
+        "en": "museum"
+      }
+    },
+    {
+      "front": "il parco",
+      "back": {
+        "es": "el parque",
+        "en": "park"
+      }
+    },
+    {
+      "front": "il ponte",
+      "back": {
+        "es": "el puente",
+        "en": "bridge"
+      }
+    },
+    {
+      "front": "il prezzo",
+      "back": {
+        "es": "el precio",
+        "en": "price"
+      }
+    },
+    {
+      "front": "i soldi",
+      "back": {
+        "es": "el dinero",
+        "en": "money"
+      }
+    },
+    {
+      "front": "i contanti",
+      "back": {
+        "es": "el efectivo",
+        "en": "cash"
+      }
+    },
+    {
+      "front": "la carta di credito",
+      "back": {
+        "es": "la tarjeta de crédito",
+        "en": "credit card"
+      }
+    },
+    {
+      "front": "lo sconto",
+      "back": {
+        "es": "el descuento",
+        "en": "discount"
+      }
+    },
+    {
+      "front": "i saldi",
+      "back": {
+        "es": "las rebajas",
+        "en": "the sales"
+      }
+    },
+    {
+      "front": "lo scontrino",
+      "back": {
+        "es": "el ticket de compra",
+        "en": "receipt"
+      }
+    },
+    {
+      "front": "la taglia",
+      "back": {
+        "es": "la talla",
+        "en": "size"
+      }
+    },
+    {
+      "front": "il vestito",
+      "back": {
+        "es": "el vestido",
+        "en": "dress"
+      }
+    },
+    {
+      "front": "le scarpe",
+      "back": {
+        "es": "los zapatos",
+        "en": "shoes"
+      }
+    },
+    {
+      "front": "la maglietta",
+      "back": {
+        "es": "la camiseta",
+        "en": "T-shirt"
+      }
+    },
+    {
+      "front": "i pantaloni",
+      "back": {
+        "es": "los pantalones",
+        "en": "trousers"
+      }
+    },
+    {
+      "front": "il cappotto",
+      "back": {
+        "es": "el abrigo",
+        "en": "coat"
+      }
+    },
+    {
+      "front": "costare",
+      "back": {
+        "es": "costar",
+        "en": "to cost"
+      }
+    },
+    {
+      "front": "spendere",
+      "back": {
+        "es": "gastar",
+        "en": "to spend"
+      }
+    },
+    {
+      "front": "provare",
+      "back": {
+        "es": "probar",
+        "en": "to try (on)"
+      }
+    },
+    {
+      "front": "aperto",
+      "back": {
+        "es": "abierto",
+        "en": "open"
+      }
+    },
+    {
+      "front": "chiuso",
+      "back": {
+        "es": "cerrado",
+        "en": "closed"
+      }
+    },
+    {
+      "front": "caro",
+      "back": {
+        "es": "caro",
+        "en": "expensive"
+      }
+    },
+    {
+      "front": "economico",
+      "back": {
+        "es": "barato",
+        "en": "cheap"
+      }
+    },
+    {
+      "front": "gratis",
+      "back": {
+        "es": "gratis",
+        "en": "free"
+      }
+    },
+    {
+      "front": "il commesso",
+      "back": {
+        "es": "el dependiente",
+        "en": "shop assistant"
+      }
+    },
+    {
+      "front": "la cassa",
+      "back": {
+        "es": "la caja",
+        "en": "checkout"
+      }
+    },
+    {
+      "front": "il resto",
+      "back": {
+        "es": "el cambio",
+        "en": "change"
+      }
+    },
+    {
+      "front": "il sacchetto",
+      "back": {
+        "es": "la bolsa",
+        "en": "shopping bag"
+      }
+    }
+  ]
+}

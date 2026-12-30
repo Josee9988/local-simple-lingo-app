@@ -1,0 +1,390 @@
+{
+  "id": "it-b1-periodo-ipotetico",
+  "language": "it",
+  "level": "B1",
+  "title": {
+    "es": "Italiano B1: Condiciones, deseos y subordinadas",
+    "en": "Italian B1: Conditions, wishes and subordinate clauses"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Se piove, resto a casa.",
+      "back": {
+        "es": "Si llueve, me quedo en casa.",
+        "en": "If it rains, I stay at home."
+      }
+    },
+    {
+      "front": "Se avrò tempo, ti chiamerò.",
+      "back": {
+        "es": "Si tengo tiempo, te llamaré.",
+        "en": "If I have time, I'll call you."
+      }
+    },
+    {
+      "front": "Se studiassi di più, passeresti l'esame.",
+      "back": {
+        "es": "Si estudiaras más, aprobarías el examen.",
+        "en": "If you studied more, you would pass the exam."
+      }
+    },
+    {
+      "front": "Se fossi ricco, viaggerei per il mondo.",
+      "back": {
+        "es": "Si fuera rico, viajaría por el mundo.",
+        "en": "If I were rich, I would travel the world."
+      }
+    },
+    {
+      "front": "Se avessi un'auto, verrei da te.",
+      "back": {
+        "es": "Si tuviera coche, iría a tu casa.",
+        "en": "If I had a car, I would come to your place."
+      }
+    },
+    {
+      "front": "Se sapessi la risposta, te la direi.",
+      "back": {
+        "es": "Si supiera la respuesta, te la diría.",
+        "en": "If I knew the answer, I would tell you."
+      }
+    },
+    {
+      "front": "Se fossi in te, accetterei.",
+      "back": {
+        "es": "Si yo fuera tú, aceptaría.",
+        "en": "If I were you, I would accept."
+      }
+    },
+    {
+      "front": "Che cosa faresti se vincessi la lotteria?",
+      "back": {
+        "es": "¿Qué harías si ganaras la lotería?",
+        "en": "What would you do if you won the lottery?"
+      }
+    },
+    {
+      "front": "Se lo sapevo, non venivo.",
+      "back": {
+        "es": "Si lo hubiera sabido, no habría venido (coloquial).",
+        "en": "If I'd known, I wouldn't have come (colloquial)."
+      }
+    },
+    {
+      "front": "Se avessi studiato, avrei superato l'esame.",
+      "back": {
+        "es": "Si hubiera estudiado, habría aprobado el examen.",
+        "en": "If I had studied, I would have passed the exam."
+      }
+    },
+    {
+      "front": "Se fossi partito prima, non avresti perso il treno.",
+      "back": {
+        "es": "Si hubieras salido antes, no habrías perdido el tren.",
+        "en": "If you had left earlier, you wouldn't have missed the train."
+      }
+    },
+    {
+      "front": "Verrei volentieri, ma ho un impegno.",
+      "back": {
+        "es": "Vendría con gusto, pero tengo un compromiso.",
+        "en": "I would gladly come, but I have a commitment."
+      }
+    },
+    {
+      "front": "Potresti aprire la finestra, per favore?",
+      "back": {
+        "es": "¿Podrías abrir la ventana, por favor?",
+        "en": "Could you open the window, please?"
+      }
+    },
+    {
+      "front": "Vorrei un caffè, per favore.",
+      "back": {
+        "es": "Querría un café, por favor.",
+        "en": "I would like a coffee, please."
+      }
+    },
+    {
+      "front": "Dovresti riposare di più.",
+      "back": {
+        "es": "Deberías descansar más.",
+        "en": "You should rest more."
+      }
+    },
+    {
+      "front": "Avrei bisogno del tuo aiuto.",
+      "back": {
+        "es": "Necesitaría tu ayuda.",
+        "en": "I would need your help."
+      }
+    },
+    {
+      "front": "Mi piacerebbe imparare a suonare il piano.",
+      "back": {
+        "es": "Me gustaría aprender a tocar el piano.",
+        "en": "I would like to learn to play the piano."
+      }
+    },
+    {
+      "front": "Penso che sia una buona idea.",
+      "back": {
+        "es": "Creo que es una buena idea.",
+        "en": "I think it is a good idea."
+      }
+    },
+    {
+      "front": "Credo che Marco sia già partito.",
+      "back": {
+        "es": "Creo que Marco ya ha salido.",
+        "en": "I think Marco has already left."
+      }
+    },
+    {
+      "front": "Non penso che venga alla festa.",
+      "back": {
+        "es": "No creo que venga a la fiesta.",
+        "en": "I don't think he will come to the party."
+      }
+    },
+    {
+      "front": "Spero che tu stia meglio.",
+      "back": {
+        "es": "Espero que estés mejor.",
+        "en": "I hope you are feeling better."
+      }
+    },
+    {
+      "front": "Voglio che tu venga con me.",
+      "back": {
+        "es": "Quiero que vengas conmigo.",
+        "en": "I want you to come with me."
+      }
+    },
+    {
+      "front": "Preferisco che tu me lo dica subito.",
+      "back": {
+        "es": "Prefiero que me lo digas enseguida.",
+        "en": "I prefer that you tell me right away."
+      }
+    },
+    {
+      "front": "È importante che tutti partecipino.",
+      "back": {
+        "es": "Es importante que todos participen.",
+        "en": "It is important that everyone takes part."
+      }
+    },
+    {
+      "front": "È necessario che io finisca oggi.",
+      "back": {
+        "es": "Es necesario que termine hoy.",
+        "en": "I need to finish today."
+      }
+    },
+    {
+      "front": "Bisogna che tu faccia attenzione.",
+      "back": {
+        "es": "Hace falta que tengas cuidado.",
+        "en": "You need to be careful."
+      }
+    },
+    {
+      "front": "Sembra che abbia ragione lui.",
+      "back": {
+        "es": "Parece que él tiene razón.",
+        "en": "It seems he is right."
+      }
+    },
+    {
+      "front": "Può darsi che piova domani.",
+      "back": {
+        "es": "Puede que llueva mañana.",
+        "en": "It may rain tomorrow."
+      }
+    },
+    {
+      "front": "Mi dispiace che tu non possa venire.",
+      "back": {
+        "es": "Siento que no puedas venir.",
+        "en": "I'm sorry you can't come."
+      }
+    },
+    {
+      "front": "Sono contento che tu sia qui.",
+      "back": {
+        "es": "Me alegro de que estés aquí.",
+        "en": "I am glad you are here."
+      }
+    },
+    {
+      "front": "Ho paura che sia troppo tardi.",
+      "back": {
+        "es": "Temo que sea demasiado tarde.",
+        "en": "I am afraid it is too late."
+      }
+    },
+    {
+      "front": "Dubito che dica la verità.",
+      "back": {
+        "es": "Dudo que diga la verdad.",
+        "en": "I doubt he is telling the truth."
+      }
+    },
+    {
+      "front": "Aspetto che finisca la pioggia.",
+      "back": {
+        "es": "Espero a que pare la lluvia.",
+        "en": "I am waiting for the rain to stop."
+      }
+    },
+    {
+      "front": "Prima che tu parta, voglio salutarti.",
+      "back": {
+        "es": "Antes de que te vayas, quiero despedirme.",
+        "en": "Before you leave, I want to say goodbye."
+      }
+    },
+    {
+      "front": "Benché sia stanco, esco comunque.",
+      "back": {
+        "es": "Aunque estoy cansado, salgo igualmente.",
+        "en": "Although I am tired, I'm going out anyway."
+      }
+    },
+    {
+      "front": "Nonostante piova, andiamo al parco.",
+      "back": {
+        "es": "A pesar de que llueve, vamos al parque.",
+        "en": "Although it is raining, we are going to the park."
+      }
+    },
+    {
+      "front": "Ti presto il libro a condizione che tu lo restituisca.",
+      "back": {
+        "es": "Te presto el libro con la condición de que lo devuelvas.",
+        "en": "I'll lend you the book provided you return it."
+      }
+    },
+    {
+      "front": "A meno che non piova, facciamo il picnic.",
+      "back": {
+        "es": "A menos que llueva, hacemos el pícnic.",
+        "en": "Unless it rains, we'll have the picnic."
+      }
+    },
+    {
+      "front": "Ti chiamo appena arrivo.",
+      "back": {
+        "es": "Te llamo en cuanto llegue.",
+        "en": "I'll call you as soon as I arrive."
+      }
+    },
+    {
+      "front": "Quando avrò finito, ti avviserò.",
+      "back": {
+        "es": "Cuando haya terminado, te avisaré.",
+        "en": "When I've finished, I'll let you know."
+      }
+    },
+    {
+      "front": "Dopo che ebbe mangiato, uscì.",
+      "back": {
+        "es": "Después de que hubo comido, salió.",
+        "en": "After he had eaten, he went out."
+      }
+    },
+    {
+      "front": "Dopo aver mangiato, sono uscito.",
+      "back": {
+        "es": "Después de comer, salí.",
+        "en": "After eating, I went out."
+      }
+    },
+    {
+      "front": "Prima di uscire, spegni la luce.",
+      "back": {
+        "es": "Antes de salir, apaga la luz.",
+        "en": "Before going out, turn off the light."
+      }
+    },
+    {
+      "front": "Pur essendo stanco, ha continuato.",
+      "back": {
+        "es": "Aun estando cansado, siguió.",
+        "en": "Even though he was tired, he carried on."
+      }
+    },
+    {
+      "front": "Mangiando troppo, si ingrassa.",
+      "back": {
+        "es": "Comiendo demasiado se engorda.",
+        "en": "You put on weight by eating too much."
+      }
+    },
+    {
+      "front": "Camminando ho incontrato un vecino.",
+      "back": {
+        "es": "Caminando me encontré con un vecino.",
+        "en": "While walking, I met a neighbour."
+      }
+    },
+    {
+      "front": "Sto leggendo un romanzo molto interessante.",
+      "back": {
+        "es": "Estoy leyendo una novela muy interesante.",
+        "en": "I am reading a very interesting novel."
+      }
+    },
+    {
+      "front": "Ho deciso di cambiare città.",
+      "back": {
+        "es": "He decidido cambiar de ciudad.",
+        "en": "I have decided to change city."
+      }
+    },
+    {
+      "front": "Mi ha chiesto di aiutarlo.",
+      "back": {
+        "es": "Me pidió que le ayudara.",
+        "en": "He asked me to help him."
+      }
+    },
+    {
+      "front": "Mi ha detto che sarebbe venuto.",
+      "back": {
+        "es": "Me dijo que vendría.",
+        "en": "He told me he would come."
+      }
+    },
+    {
+      "front": "Ha detto che aveva già mangiato.",
+      "back": {
+        "es": "Dijo que ya había comido.",
+        "en": "He said he had already eaten."
+      }
+    },
+    {
+      "front": "Mi ha domandato dove abitassi.",
+      "back": {
+        "es": "Me preguntó dónde vivía.",
+        "en": "He asked me where I lived."
+      }
+    },
+    {
+      "front": "Non so se lui verrà.",
+      "back": {
+        "es": "No sé si él vendrá.",
+        "en": "I don't know whether he will come."
+      }
+    },
+    {
+      "front": "Dimmi quando sei libero.",
+      "back": {
+        "es": "Dime cuándo estás libre.",
+        "en": "Tell me when you are free."
+      }
+    }
+  ]
+}

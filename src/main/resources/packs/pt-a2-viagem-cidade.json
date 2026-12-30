@@ -1,0 +1,306 @@
+{
+  "id": "pt-a2-viagem-cidade",
+  "language": "pt",
+  "level": "A2",
+  "title": {
+    "es": "Portugués A2: viajes y ciudad",
+    "en": "Portuguese A2: travel and the city"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "a viagem",
+      "back": {
+        "es": "el viaje",
+        "en": "trip"
+      }
+    },
+    {
+      "front": "a mala",
+      "back": {
+        "es": "la maleta",
+        "en": "suitcase"
+      }
+    },
+    {
+      "front": "o bilhete",
+      "back": {
+        "es": "el billete",
+        "en": "ticket"
+      }
+    },
+    {
+      "front": "o comboio",
+      "back": {
+        "es": "el tren (Portugal)",
+        "en": "train (Portugal)"
+      }
+    },
+    {
+      "front": "a estação",
+      "back": {
+        "es": "la estación",
+        "en": "station"
+      }
+    },
+    {
+      "front": "o autocarro",
+      "back": {
+        "es": "el autobús (Portugal)",
+        "en": "bus (Portugal)"
+      }
+    },
+    {
+      "front": "a paragem",
+      "back": {
+        "es": "la parada",
+        "en": "stop"
+      }
+    },
+    {
+      "front": "o avião",
+      "back": {
+        "es": "el avión",
+        "en": "plane"
+      }
+    },
+    {
+      "front": "o aeroporto",
+      "back": {
+        "es": "el aeropuerto",
+        "en": "airport"
+      }
+    },
+    {
+      "front": "o voo",
+      "back": {
+        "es": "el vuelo",
+        "en": "flight"
+      }
+    },
+    {
+      "front": "o carro",
+      "back": {
+        "es": "el coche",
+        "en": "car"
+      }
+    },
+    {
+      "front": "a bicicleta",
+      "back": {
+        "es": "la bicicleta",
+        "en": "bicycle"
+      }
+    },
+    {
+      "front": "o metro",
+      "back": {
+        "es": "el metro",
+        "en": "underground"
+      }
+    },
+    {
+      "front": "a reserva",
+      "back": {
+        "es": "la reserva",
+        "en": "booking"
+      }
+    },
+    {
+      "front": "o hotel",
+      "back": {
+        "es": "el hotel",
+        "en": "hotel"
+      }
+    },
+    {
+      "front": "o passaporte",
+      "back": {
+        "es": "el pasaporte",
+        "en": "passport"
+      }
+    },
+    {
+      "front": "o atraso",
+      "back": {
+        "es": "el retraso",
+        "en": "delay"
+      }
+    },
+    {
+      "front": "a partida",
+      "back": {
+        "es": "la salida",
+        "en": "departure"
+      }
+    },
+    {
+      "front": "a chegada",
+      "back": {
+        "es": "la llegada",
+        "en": "arrival"
+      }
+    },
+    {
+      "front": "à direita",
+      "back": {
+        "es": "a la derecha",
+        "en": "to the right"
+      }
+    },
+    {
+      "front": "à esquerda",
+      "back": {
+        "es": "a la izquierda",
+        "en": "to the left"
+      }
+    },
+    {
+      "front": "sempre em frente",
+      "back": {
+        "es": "todo recto",
+        "en": "straight on"
+      }
+    },
+    {
+      "front": "a rua",
+      "back": {
+        "es": "la calle",
+        "en": "street"
+      }
+    },
+    {
+      "front": "o mapa",
+      "back": {
+        "es": "el mapa",
+        "en": "map"
+      }
+    },
+    {
+      "front": "a cidade",
+      "back": {
+        "es": "la ciudad",
+        "en": "city"
+      }
+    },
+    {
+      "front": "o centro",
+      "back": {
+        "es": "el centro",
+        "en": "centre"
+      }
+    },
+    {
+      "front": "a praça",
+      "back": {
+        "es": "la plaza",
+        "en": "square"
+      }
+    },
+    {
+      "front": "a loja",
+      "back": {
+        "es": "la tienda",
+        "en": "shop"
+      }
+    },
+    {
+      "front": "o supermercado",
+      "back": {
+        "es": "el supermercado",
+        "en": "supermarket"
+      }
+    },
+    {
+      "front": "o mercado",
+      "back": {
+        "es": "el mercado",
+        "en": "market"
+      }
+    },
+    {
+      "front": "a farmácia",
+      "back": {
+        "es": "la farmacia",
+        "en": "pharmacy"
+      }
+    },
+    {
+      "front": "o banco",
+      "back": {
+        "es": "el banco",
+        "en": "bank"
+      }
+    },
+    {
+      "front": "os correios",
+      "back": {
+        "es": "correos",
+        "en": "post office"
+      }
+    },
+    {
+      "front": "o museu",
+      "back": {
+        "es": "el museo",
+        "en": "museum"
+      }
+    },
+    {
+      "front": "a igreja",
+      "back": {
+        "es": "la iglesia",
+        "en": "church"
+      }
+    },
+    {
+      "front": "o parque",
+      "back": {
+        "es": "el parque",
+        "en": "park"
+      }
+    },
+    {
+      "front": "a ponte",
+      "back": {
+        "es": "el puente",
+        "en": "bridge"
+      }
+    },
+    {
+      "front": "o preço",
+      "back": {
+        "es": "el precio",
+        "en": "price"
+      }
+    },
+    {
+      "front": "barato",
+      "back": {
+        "es": "barato",
+        "en": "cheap"
+      }
+    },
+    {
+      "front": "caro",
+      "back": {
+        "es": "caro",
+        "en": "expensive"
+      }
+    },
+    {
+      "front": "aberto",
+      "back": {
+        "es": "abierto",
+        "en": "open"
+      }
+    },
+    {
+      "front": "fechado",
+      "back": {
+        "es": "cerrado",
+        "en": "closed"
+      }
+    }
+  ]
+}

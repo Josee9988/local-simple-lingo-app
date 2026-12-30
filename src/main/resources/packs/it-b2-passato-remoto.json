@@ -1,0 +1,376 @@
+{
+  "id": "it-b2-passato-remoto",
+  "language": "it",
+  "level": "B2",
+  "title": {
+    "es": "Italiano B2: Passato remoto: verbos regulares e irregulares",
+    "en": "Italian B2: Passato remoto: regular and irregular verbs"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "essere · passato remoto",
+      "back": {
+        "es": "fui, fosti, fu, fummo, foste, furono  —  ser / estar · pretérito indefinido (passato remoto)",
+        "en": "fui, fosti, fu, fummo, foste, furono  —  to be · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "avere · passato remoto",
+      "back": {
+        "es": "ebbi, avesti, ebbe, avemmo, aveste, ebbero  —  tener / haber · pretérito indefinido (passato remoto)",
+        "en": "ebbi, avesti, ebbe, avemmo, aveste, ebbero  —  to have · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "fare · passato remoto",
+      "back": {
+        "es": "feci, facesti, fece, facemmo, faceste, fecero  —  hacer · pretérito indefinido (passato remoto)",
+        "en": "feci, facesti, fece, facemmo, faceste, fecero  —  to do / to make · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "andare · passato remoto",
+      "back": {
+        "es": "andai, andasti, andò, andammo, andaste, andarono  —  ir · pretérito indefinido (passato remoto)",
+        "en": "andai, andasti, andò, andammo, andaste, andarono  —  to go · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "venire · passato remoto",
+      "back": {
+        "es": "venni, venisti, venne, venimmo, veniste, vennero  —  venir · pretérito indefinido (passato remoto)",
+        "en": "venni, venisti, venne, venimmo, veniste, vennero  —  to come · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "dire · passato remoto",
+      "back": {
+        "es": "dissi, dicesti, disse, dicemmo, diceste, dissero  —  decir · pretérito indefinido (passato remoto)",
+        "en": "dissi, dicesti, disse, dicemmo, diceste, dissero  —  to say · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "vedere · passato remoto",
+      "back": {
+        "es": "vidi, vedesti, vide, vedemmo, vedeste, videro  —  ver · pretérito indefinido (passato remoto)",
+        "en": "vidi, vedesti, vide, vedemmo, vedeste, videro  —  to see · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "volere · passato remoto",
+      "back": {
+        "es": "volli, volesti, volle, volemmo, voleste, vollero  —  querer · pretérito indefinido (passato remoto)",
+        "en": "volli, volesti, volle, volemmo, voleste, vollero  —  to want · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "sapere · passato remoto",
+      "back": {
+        "es": "seppi, sapesti, seppe, sapemmo, sapeste, seppero  —  saber · pretérito indefinido (passato remoto)",
+        "en": "seppi, sapesti, seppe, sapemmo, sapeste, seppero  —  to know (a fact) · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "stare · passato remoto",
+      "back": {
+        "es": "stetti, stesti, stette, stemmo, steste, stettero  —  estar / quedarse · pretérito indefinido (passato remoto)",
+        "en": "stetti, stesti, stette, stemmo, steste, stettero  —  to stay / to be · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "dare · passato remoto",
+      "back": {
+        "es": "diedi, desti, diede, demmo, deste, diedero  —  dar · pretérito indefinido (passato remoto)",
+        "en": "diedi, desti, diede, demmo, deste, diedero  —  to give · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "bere · passato remoto",
+      "back": {
+        "es": "bevvi, bevesti, bevve, bevemmo, beveste, bevvero  —  beber · pretérito indefinido (passato remoto)",
+        "en": "bevvi, bevesti, bevve, bevemmo, beveste, bevvero  —  to drink · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "prendere · passato remoto",
+      "back": {
+        "es": "presi, prendesti, prese, prendemmo, prendeste, presero  —  coger / tomar · pretérito indefinido (passato remoto)",
+        "en": "presi, prendesti, prese, prendemmo, prendeste, presero  —  to take · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "mettere · passato remoto",
+      "back": {
+        "es": "misi, mettesti, mise, mettemmo, metteste, misero  —  poner / meter · pretérito indefinido (passato remoto)",
+        "en": "misi, mettesti, mise, mettemmo, metteste, misero  —  to put · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "scrivere · passato remoto",
+      "back": {
+        "es": "scrissi, scrivesti, scrisse, scrivemmo, scriveste, scrissero  —  escribir · pretérito indefinido (passato remoto)",
+        "en": "scrissi, scrivesti, scrisse, scrivemmo, scriveste, scrissero  —  to write · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "leggere · passato remoto",
+      "back": {
+        "es": "lessi, leggesti, lesse, leggemmo, leggeste, lessero  —  leer · pretérito indefinido (passato remoto)",
+        "en": "lessi, leggesti, lesse, leggemmo, leggeste, lessero  —  to read · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "chiudere · passato remoto",
+      "back": {
+        "es": "chiusi, chiudesti, chiuse, chiudemmo, chiudeste, chiusero  —  cerrar · pretérito indefinido (passato remoto)",
+        "en": "chiusi, chiudesti, chiuse, chiudemmo, chiudeste, chiusero  —  to close · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "aprire · passato remoto",
+      "back": {
+        "es": "aprii/apersi, apristi, aprì/aperse, aprimmo, apriste, aprirono/apersero  —  abrir · pretérito indefinido (passato remoto)",
+        "en": "aprii/apersi, apristi, aprì/aperse, aprimmo, apriste, aprirono/apersero  —  to open · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "vivere · passato remoto",
+      "back": {
+        "es": "vissi, vivesti, visse, vivemmo, viveste, vissero  —  vivir · pretérito indefinido (passato remoto)",
+        "en": "vissi, vivesti, visse, vivemmo, viveste, vissero  —  to live · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "perdere · passato remoto",
+      "back": {
+        "es": "persi, perdesti, perse, perdemmo, perdeste, persero  —  perder · pretérito indefinido (passato remoto)",
+        "en": "persi, perdesti, perse, perdemmo, perdeste, persero  —  to lose · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "chiedere · passato remoto",
+      "back": {
+        "es": "chiesi, chiedesti, chiese, chiedemmo, chiedeste, chiesero  —  pedir / preguntar · pretérito indefinido (passato remoto)",
+        "en": "chiesi, chiedesti, chiese, chiedemmo, chiedeste, chiesero  —  to ask · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "rispondere · passato remoto",
+      "back": {
+        "es": "risposi, rispondesti, rispose, rispondemmo, rispondeste, risposero  —  responder · pretérito indefinido (passato remoto)",
+        "en": "risposi, rispondesti, rispose, rispondemmo, rispondeste, risposero  —  to answer · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "decidere · passato remoto",
+      "back": {
+        "es": "decisi, decidesti, decise, decidemmo, decideste, decisero  —  decidir · pretérito indefinido (passato remoto)",
+        "en": "decisi, decidesti, decise, decidemmo, decideste, decisero  —  to decide · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "spendere · passato remoto",
+      "back": {
+        "es": "spesi, spendesti, spese, spendemmo, spendeste, spesero  —  gastar · pretérito indefinido (passato remoto)",
+        "en": "spesi, spendesti, spese, spendemmo, spendeste, spesero  —  to spend · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "conoscere · passato remoto",
+      "back": {
+        "es": "conobbi, conoscesti, conobbe, conoscemmo, conosceste, conobbero  —  conocer · pretérito indefinido (passato remoto)",
+        "en": "conobbi, conoscesti, conobbe, conoscemmo, conosceste, conobbero  —  to know (a person) · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "nascere · passato remoto",
+      "back": {
+        "es": "nacqui, nascesti, nacque, nascemmo, nasceste, nacquero  —  nacer · pretérito indefinido (passato remoto)",
+        "en": "nacqui, nascesti, nacque, nascemmo, nasceste, nacquero  —  to be born · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "cadere · passato remoto",
+      "back": {
+        "es": "caddi, cadesti, cadde, cademmo, cadeste, caddero  —  caer · pretérito indefinido (passato remoto)",
+        "en": "caddi, cadesti, cadde, cademmo, cadeste, caddero  —  to fall · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "correre · passato remoto",
+      "back": {
+        "es": "corsi, corresti, corse, corremmo, correste, corsero  —  correr · pretérito indefinido (passato remoto)",
+        "en": "corsi, corresti, corse, corremmo, correste, corsero  —  to run · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "vincere · passato remoto",
+      "back": {
+        "es": "vinsi, vincesti, vinse, vincemmo, vinceste, vinsero  —  ganar · pretérito indefinido (passato remoto)",
+        "en": "vinsi, vincesti, vinse, vincemmo, vinceste, vinsero  —  to win · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "piangere · passato remoto",
+      "back": {
+        "es": "piansi, piangesti, pianse, piangemmo, piangeste, piansero  —  llorar · pretérito indefinido (passato remoto)",
+        "en": "piansi, piangesti, pianse, piangemmo, piangeste, piansero  —  to cry · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "dipingere · passato remoto",
+      "back": {
+        "es": "dipinsi, dipingesti, dipinse, dipingemmo, dipingeste, dipinsero  —  pintar · pretérito indefinido (passato remoto)",
+        "en": "dipinsi, dipingesti, dipinse, dipingemmo, dipingeste, dipinsero  —  to paint · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "rompere · passato remoto",
+      "back": {
+        "es": "ruppi, rompesti, ruppe, rompemmo, rompeste, ruppero  —  romper · pretérito indefinido (passato remoto)",
+        "en": "ruppi, rompesti, ruppe, rompemmo, rompeste, ruppero  —  to break · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "succedere · passato remoto",
+      "back": {
+        "es": "successi, succedesti, successe, succedemmo, succedeste, successero  —  suceder · pretérito indefinido (passato remoto)",
+        "en": "successi, succedesti, successe, succedemmo, succedeste, successero  —  to happen · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "morire · passato remoto",
+      "back": {
+        "es": "morii, moristi, morì, morimmo, moriste, morirono  —  morir · pretérito indefinido (passato remoto)",
+        "en": "morii, moristi, morì, morimmo, moriste, morirono  —  to die · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "piacere · passato remoto",
+      "back": {
+        "es": "piacqui, piacesti, piacque, piacemmo, piaceste, piacquero  —  gustar · pretérito indefinido (passato remoto)",
+        "en": "piacqui, piacesti, piacque, piacemmo, piaceste, piacquero  —  to like (be pleasing) · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "apparire · passato remoto",
+      "back": {
+        "es": "apparvi, apparisti, apparve, apparimmo, appariste, apparvero  —  aparecer · pretérito indefinido (passato remoto)",
+        "en": "apparvi, apparisti, apparve, apparimmo, appariste, apparvero  —  to appear · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "scegliere · passato remoto",
+      "back": {
+        "es": "scelsi, scegliesti, scelse, scegliemmo, sceglieste, scelsero  —  elegir · pretérito indefinido (passato remoto)",
+        "en": "scelsi, scegliesti, scelse, scegliemmo, sceglieste, scelsero  —  to choose · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "rimanere · passato remoto",
+      "back": {
+        "es": "rimasi, rimanesti, rimase, rimanemmo, rimaneste, rimasero  —  quedarse · pretérito indefinido (passato remoto)",
+        "en": "rimasi, rimanesti, rimase, rimanemmo, rimaneste, rimasero  —  to remain · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "tenere · passato remoto",
+      "back": {
+        "es": "tenni, tenesti, tenne, tenemmo, teneste, tennero  —  tener / sujetar · pretérito indefinido (passato remoto)",
+        "en": "tenni, tenesti, tenne, tenemmo, teneste, tennero  —  to hold / to keep · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "porre · passato remoto",
+      "back": {
+        "es": "posi, ponesti, pose, ponemmo, poneste, posero  —  poner / plantear · pretérito indefinido (passato remoto)",
+        "en": "posi, ponesti, pose, ponemmo, poneste, posero  —  to put / to pose · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "tradurre · passato remoto",
+      "back": {
+        "es": "tradussi, traducesti, tradusse, traducemmo, traduceste, tradussero  —  traducir · pretérito indefinido (passato remoto)",
+        "en": "tradussi, traducesti, tradusse, traducemmo, traduceste, tradussero  —  to translate · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "parlare · passato remoto",
+      "back": {
+        "es": "parlai, parlasti, parlò, parlammo, parlaste, parlarono  —  hablar · pretérito indefinido (passato remoto)",
+        "en": "parlai, parlasti, parlò, parlammo, parlaste, parlarono  —  to speak · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "mangiare · passato remoto",
+      "back": {
+        "es": "mangiai, mangiasti, mangiò, mangiammo, mangiaste, mangiarono  —  comer · pretérito indefinido (passato remoto)",
+        "en": "mangiai, mangiasti, mangiò, mangiammo, mangiaste, mangiarono  —  to eat · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "cantare · passato remoto",
+      "back": {
+        "es": "cantai, cantasti, cantò, cantammo, cantaste, cantarono  —  cantar · pretérito indefinido (passato remoto)",
+        "en": "cantai, cantasti, cantò, cantammo, cantaste, cantarono  —  to sing · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "credere · passato remoto",
+      "back": {
+        "es": "credei, credesti, credé, credemmo, credeste, crederono  —  creer · pretérito indefinido (passato remoto)",
+        "en": "credei, credesti, credé, credemmo, credeste, crederono  —  to believe · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "partire · passato remoto",
+      "back": {
+        "es": "partii, partisti, partì, partimmo, partiste, partirono  —  salir / partir · pretérito indefinido (passato remoto)",
+        "en": "partii, partisti, partì, partimmo, partiste, partirono  —  to leave · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "finire · passato remoto",
+      "back": {
+        "es": "finii, finisti, finì, finimmo, finiste, finirono  —  terminar · pretérito indefinido (passato remoto)",
+        "en": "finii, finisti, finì, finimmo, finiste, finirono  —  to finish · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "capire · passato remoto",
+      "back": {
+        "es": "capii, capisti, capì, capimmo, capiste, capirono  —  entender · pretérito indefinido (passato remoto)",
+        "en": "capii, capisti, capì, capimmo, capiste, capirono  —  to understand · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "arrivare · passato remoto",
+      "back": {
+        "es": "arrivai, arrivasti, arrivò, arrivammo, arrivaste, arrivarono  —  llegar · pretérito indefinido (passato remoto)",
+        "en": "arrivai, arrivasti, arrivò, arrivammo, arrivaste, arrivarono  —  to arrive · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "tornare · passato remoto",
+      "back": {
+        "es": "tornai, tornasti, tornò, tornammo, tornaste, tornarono  —  volver · pretérito indefinido (passato remoto)",
+        "en": "tornai, tornasti, tornò, tornammo, tornaste, tornarono  —  to return · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "uscire · passato remoto",
+      "back": {
+        "es": "uscii, uscisti, uscì, uscimmo, usciste, uscirono  —  salir · pretérito indefinido (passato remoto)",
+        "en": "uscii, uscisti, uscì, uscimmo, usciste, uscirono  —  to go out · simple past (passato remoto)"
+      }
+    },
+    {
+      "front": "offrire · passato remoto",
+      "back": {
+        "es": "offrii/offersi, offristi, offrì/offerse, offrimmo, offriste, offrirono/offersero  —  ofrecer · pretérito indefinido (passato remoto)",
+        "en": "offrii/offersi, offristi, offrì/offerse, offrimmo, offriste, offrirono/offersero  —  to offer · simple past (passato remoto)"
+      }
+    }
+  ]
+}

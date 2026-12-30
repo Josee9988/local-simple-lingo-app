@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:lang="${lang}" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title th:text="#{${'page.' + page + '.title'}} + ' · ' + #{app.name}">SimpleLingo</title>
+    <meta name="description" th:content="#{${'page.' + page + '.description'}}">
+    <!-- Private study tool: not for search engines unless simplelingo.seo.index=true -->
+    <meta name="robots" th:content="${robots}">
+    <meta name="theme-color" content="#2a78d6">
+    <meta name="color-scheme" content="light dark">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="SimpleLingo">
+    <meta property="og:title" th:content="#{${'page.' + page + '.title'}} + ' · ' + #{app.name}">
+    <meta property="og:description" th:content="#{${'page.' + page + '.description'}}">
+    <meta property="og:image" th:content="@{/icons/icon-512.png}">
+    <link rel="icon" type="image/svg+xml" th:href="@{/icons/icon.svg}">
+    <link rel="apple-touch-icon" th:href="@{/icons/icon-maskable-192.png}">
+    <link rel="manifest" th:href="@{/manifest.webmanifest}">
+    <!-- Apply the saved theme before first paint to avoid a flash -->
+    <script>try { const d = document.documentElement.dataset, s = localStorage; if (s.getItem('simplelingo.theme')) d.theme = s.getItem('simplelingo.theme'); const a = s.getItem('simplelingo.accent'); if (a && a !== 'blue') d.accent = a; if (s.getItem('simplelingo.font') === 'readable') d.font = 'readable'; } catch (e) { /* storage blocked */ }</script>
+    <link rel="stylesheet" th:href="@{/app/app.css}">
+    <script type="module" th:src="@{/app/app.js}"></script>
+</head>
+<body>
+<!-- Everything the app needs to start in the learner's language, rendered by the server: no request, no flash of untranslated text -->
+<script id="app-context" type="application/json" th:utext="${appContext}">{}</script>
+<script id="i18n-bundle" type="application/json" th:utext="${i18nBundle}">{}</script>
+<!-- The first batch of cards travels inside the page: the first card is on screen with the app itself. -->
+<script id="initial-batch" type="application/json" th:utext="${initialBatch}">null</script>
+<div id="root"></div>
+<noscript>SimpleLingo needs JavaScript.</noscript>
+</body>
+</html>

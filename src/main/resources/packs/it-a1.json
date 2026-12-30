@@ -1,0 +1,42 @@
+{
+  "id": "it-a1",
+  "language": "it",
+  "level": "A1",
+  "title": {
+    "es": "Italiano A1: primeras frases",
+    "en": "Italian A1: first phrases"
+  },
+  "about": "Thirty everyday words and phrases, written for this project (no third-party list was copied). Optional: your own notes are the main way to fill SimpleLingo.",
+  "entries": [
+    {"front": "ciao", "back": {"es": "hola", "en": "hello"}},
+    {"front": "buongiorno", "back": {"es": "buenos días", "en": "good morning"}},
+    {"front": "buonasera", "back": {"es": "buenas tardes", "en": "good evening"}},
+    {"front": "arrivederci", "back": {"es": "adiós", "en": "goodbye"}},
+    {"front": "per favore", "back": {"es": "por favor", "en": "please"}},
+    {"front": "grazie", "back": {"es": "gracias", "en": "thank you"}},
+    {"front": "prego", "back": {"es": "de nada", "en": "you're welcome"}},
+    {"front": "scusi", "back": {"es": "disculpe", "en": "excuse me"}},
+    {"front": "sì", "back": {"es": "sí", "en": "yes"}},
+    {"front": "no", "back": {"es": "no", "en": "no"}},
+    {"front": "mi chiamo…", "back": {"es": "me llamo…", "en": "my name is…"}},
+    {"front": "come stai?", "back": {"es": "¿cómo estás?", "en": "how are you?"}},
+    {"front": "sto bene", "back": {"es": "estoy bien", "en": "I'm fine"}},
+    {"front": "non capisco", "back": {"es": "no entiendo", "en": "I don't understand"}},
+    {"front": "più lentamente, per favore", "back": {"es": "más despacio, por favor", "en": "more slowly, please"}},
+    {"front": "dov'è…?", "back": {"es": "¿dónde está…?", "en": "where is…?"}},
+    {"front": "quanto costa?", "back": {"es": "¿cuánto cuesta?", "en": "how much is it?"}},
+    {"front": "l'acqua", "back": {"es": "el agua", "en": "water"}},
+    {"front": "il pane", "back": {"es": "el pan", "en": "bread"}},
+    {"front": "il caffè", "back": {"es": "el café", "en": "coffee"}},
+    {"front": "la casa", "back": {"es": "la casa", "en": "house"}},
+    {"front": "l'amico", "back": {"es": "el amigo", "en": "friend"}},
+    {"front": "oggi", "back": {"es": "hoy", "en": "today"}},
+    {"front": "domani", "back": {"es": "mañana", "en": "tomorrow"}},
+    {"front": "ieri", "back": {"es": "ayer", "en": "yesterday"}},
+    {"front": "grande", "back": {"es": "grande", "en": "big"}},
+    {"front": "piccolo", "back": {"es": "pequeño", "en": "small"}},
+    {"front": "buono", "back": {"es": "bueno", "en": "good"}},
+    {"front": "voglio…", "back": {"es": "quiero…", "en": "I want…"}},
+    {"front": "ho fame", "back": {"es": "tengo hambre", "en": "I'm hungry"}}
+  ]
+}

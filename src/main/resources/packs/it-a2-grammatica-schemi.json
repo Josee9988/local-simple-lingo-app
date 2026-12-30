@@ -1,0 +1,100 @@
+{
+  "id": "it-a2-grammatica-schemi",
+  "language": "it",
+  "level": "A2",
+  "title": {
+    "es": "Italiano A2: Esquemas de gramática",
+    "en": "Italian A2: Grammar charts"
+  },
+  "about": "Original pictures drawn for this project and released under CC0 (emoji are drawn with the Noto Color Emoji font, SIL OFL).",
+  "entries": [
+    {
+      "front": "Schema: comparativi e superlativi",
+      "back": {
+        "es": "Más…que/de, tan…como, el más…, -ísimo y los comparativos irregulares (migliore, peggiore, meglio, peggio).",
+        "en": "More…than, as…as, the most…, -issimo and the irregular comparatives (migliore, peggiore, meglio, peggio)."
+      },
+      "image": "img/it-a2-comparativi.png"
+    },
+    {
+      "front": "Schema: i participi irregolari",
+      "back": {
+        "es": "Los 24 participios irregulares más usados (aperto, detto, fatto, letto, visto…) en tres columnas.",
+        "en": "The 24 most used irregular participles (aperto, detto, fatto, letto, visto…) in three columns."
+      },
+      "image": "img/it-a2-participi-irregolari.png"
+    },
+    {
+      "front": "Schema: passato prossimo con riflessivi e modali",
+      "back": {
+        "es": "Reflexivos con «essere» (mi sono alzato) y modales (ho dovuto / sono dovuto andare).",
+        "en": "Reflexives with \"essere\" (mi sono alzato) and modals (ho dovuto / sono dovuto andare)."
+      },
+      "image": "img/it-a2-riflessivi-modali.png"
+    },
+    {
+      "front": "Schema: stare + gerundio e stare per",
+      "back": {
+        "es": "Acción en curso («sto mangiando») y acción inminente («sto per uscire»), con las formas del gerundio.",
+        "en": "Action in progress (\"sto mangiando\") and imminent action (\"sto per uscire\"), with the gerund forms."
+      },
+      "image": "img/it-a2-stare-gerundio.png"
+    },
+    {
+      "front": "Schema: i verbi modali",
+      "back": {
+        "es": "Potere, volere y dovere en presente con su significado y la posición de los pronombres.",
+        "en": "Potere, volere and dovere in the present with their meaning and pronoun position."
+      },
+      "image": "img/it-a2-modali.png"
+    },
+    {
+      "front": "Schema: ordinali e date",
+      "back": {
+        "es": "Los números ordinales del 1º al 10º y cómo se dice la fecha («il 3 maggio», «il primo gennaio»).",
+        "en": "Ordinal numbers from 1st to 10th and how to say the date (\"il 3 maggio\", \"il primo gennaio\")."
+      },
+      "image": "img/it-a2-ordinali-date.png"
+    },
+    {
+      "front": "Schema: molto, poco, troppo, abbastanza",
+      "back": {
+        "es": "Cuantificadores (molto, poco, troppo, abbastanza, un po’ di, tutto, ogni, qualche…) con ejemplos.",
+        "en": "Quantifiers (molto, poco, troppo, abbastanza, un po’ di, tutto, ogni, qualche…) with examples."
+      },
+      "image": "img/it-a2-quantita.png"
+    },
+    {
+      "front": "Schema: espressioni di tempo",
+      "back": {
+        "es": "Pasado, presente y futuro con sus expresiones (ieri, fa, scorso, prossimo, tra, da, per, durante).",
+        "en": "Past, present and future with their expressions (ieri, fa, scorso, prossimo, tra, da, per, durante)."
+      },
+      "image": "img/it-a2-espressioni-di-tempo.png"
+    },
+    {
+      "front": "Schema: già, ancora, appena, mai",
+      "back": {
+        "es": "Adverbios que van entre el auxiliar y el participio: già, non… ancora, appena, mai, sempre.",
+        "en": "Adverbs that go between the auxiliary and the participle: già, non… ancora, appena, mai, sempre."
+      },
+      "image": "img/it-a2-gia-ancora.png"
+    },
+    {
+      "front": "Schema: il partitivo (del, dello, della…)",
+      "back": {
+        "es": "El partitivo «di + artículo» para una cantidad no precisa: del pane, delle mele, dei biscotti.",
+        "en": "The partitive \"di + article\" for an unspecified quantity: del pane, delle mele, dei biscotti."
+      },
+      "image": "img/it-a2-partitivo.png"
+    },
+    {
+      "front": "Schema: l’imperativo informale",
+      "back": {
+        "es": "Imperativo de tú, nosotros y vosotros, negativo, irregulares y pronombres (dammi, dimmi, aspettami).",
+        "en": "The imperative for tu, noi and voi, negative, irregular forms and pronouns (dammi, dimmi, aspettami)."
+      },
+      "image": "img/it-a2-imperativo-informale.png"
+    }
+  ]
+}

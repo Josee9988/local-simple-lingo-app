@@ -1,0 +1,390 @@
+{
+  "id": "it-c1-congiuntivo-sfumature",
+  "language": "it",
+  "level": "C1",
+  "title": {
+    "es": "Italiano C1: Congiuntivo y matices de modo",
+    "en": "Italian C1: Subjunctive and shades of mood"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Che io sappia, il negozio è già chiuso.",
+      "back": {
+        "es": "Que yo sepa, la tienda ya está cerrada.",
+        "en": "As far as I know, the shop is already closed."
+      }
+    },
+    {
+      "front": "Che tu ci creda o no, è la verità.",
+      "back": {
+        "es": "Lo creas o no, es la verdad.",
+        "en": "Whether you believe it or not, it's the truth."
+      }
+    },
+    {
+      "front": "Non che io voglia insistere, ma ci tengo.",
+      "back": {
+        "es": "No es que quiera insistir, pero me importa.",
+        "en": "Not that I want to insist, but it matters to me."
+      }
+    },
+    {
+      "front": "Sia che tu venga, sia che tu resti, avvisami.",
+      "back": {
+        "es": "Vengas o te quedes, avísame.",
+        "en": "Whether you come or you stay, let me know."
+      }
+    },
+    {
+      "front": "Per quanto sia difficile, bisogna provarci.",
+      "back": {
+        "es": "Por difícil que sea, hay que intentarlo.",
+        "en": "However difficult it is, we have to try."
+      }
+    },
+    {
+      "front": "Per quanto io ne sappia, non è ancora arrivato.",
+      "back": {
+        "es": "Por lo que yo sé, aún no ha llegado.",
+        "en": "As far as I know, he hasn't arrived yet."
+      }
+    },
+    {
+      "front": "Qualunque cosa tu dica, non cambierò idea.",
+      "back": {
+        "es": "Digas lo que digas, no cambiaré de idea.",
+        "en": "Whatever you say, I won't change my mind."
+      }
+    },
+    {
+      "front": "Dovunque tu sia, mi ritroverai.",
+      "back": {
+        "es": "Estés donde estés, me encontrarás.",
+        "en": "Wherever you are, you'll find me."
+      }
+    },
+    {
+      "front": "Sebbene non lo conosca, mi fido di lui.",
+      "back": {
+        "es": "Aunque no lo conozco, me fío de él.",
+        "en": "Although I don't know him, I trust him."
+      }
+    },
+    {
+      "front": "Ancorché poco probabile, l'ipotesi resta valida.",
+      "back": {
+        "es": "Aunque poco probable, la hipótesis sigue siendo válida.",
+        "en": "Although unlikely, the hypothesis remains valid."
+      }
+    },
+    {
+      "front": "A meno che non sia troppo tardi, proviamo ancora.",
+      "back": {
+        "es": "A menos que sea demasiado tarde, intentémoslo otra vez.",
+        "en": "Unless it is too late, let's try again."
+      }
+    },
+    {
+      "front": "Senza che nessuno se ne accorgesse, uscì dalla stanza.",
+      "back": {
+        "es": "Sin que nadie se diera cuenta, salió de la habitación.",
+        "en": "Without anyone noticing, he left the room."
+      }
+    },
+    {
+      "front": "Il fatto che tu sia qui mi rende felice.",
+      "back": {
+        "es": "El hecho de que estés aquí me hace feliz.",
+        "en": "The fact that you are here makes me happy."
+      }
+    },
+    {
+      "front": "Mi stupisce che nessuno abbia protestato.",
+      "back": {
+        "es": "Me sorprende que nadie haya protestado.",
+        "en": "It surprises me that nobody protested."
+      }
+    },
+    {
+      "front": "È probabile che arrivino in ritardo.",
+      "back": {
+        "es": "Es probable que lleguen tarde.",
+        "en": "They are likely to arrive late."
+      }
+    },
+    {
+      "front": "È improbabile che accetti la proposta.",
+      "back": {
+        "es": "Es improbable que acepte la propuesta.",
+        "en": "It is unlikely that he will accept the proposal."
+      }
+    },
+    {
+      "front": "Non è detto che abbia ragione lui.",
+      "back": {
+        "es": "No está dicho que él tenga razón.",
+        "en": "It is not certain that he is right."
+      }
+    },
+    {
+      "front": "Ammettiamo che le cose stiano così: che cosa facciamo?",
+      "back": {
+        "es": "Admitamos que las cosas sean así: ¿qué hacemos?",
+        "en": "Let's suppose things are like that: what do we do?"
+      }
+    },
+    {
+      "front": "Supponiamo che il progetto fallisca.",
+      "back": {
+        "es": "Supongamos que el proyecto fracase.",
+        "en": "Let's suppose the project fails."
+      }
+    },
+    {
+      "front": "Immagina che nessuno sappia la verità.",
+      "back": {
+        "es": "Imagina que nadie supiera la verdad.",
+        "en": "Imagine that nobody knew the truth."
+      }
+    },
+    {
+      "front": "Nel caso in cui qualcuno chiamasse, dica che sono fuori.",
+      "back": {
+        "es": "En caso de que alguien llamara, diga que estoy fuera.",
+        "en": "Should anyone call, say that I am out."
+      }
+    },
+    {
+      "front": "Quand'anche fosse vero, non cambierebbe nulla.",
+      "back": {
+        "es": "Aunque fuera verdad, no cambiaría nada.",
+        "en": "Even if it were true, nothing would change."
+      }
+    },
+    {
+      "front": "Pur di vincere, farebbe qualsiasi cosa.",
+      "back": {
+        "es": "Con tal de ganar, haría cualquier cosa.",
+        "en": "To win, he would do anything."
+      }
+    },
+    {
+      "front": "Mi pare che abbiano deciso di non partire.",
+      "back": {
+        "es": "Me parece que han decidido no marcharse.",
+        "en": "It seems they have decided not to leave."
+      }
+    },
+    {
+      "front": "Pensavo che avessero già deciso.",
+      "back": {
+        "es": "Pensaba que ya habían decidido.",
+        "en": "I thought they had already decided."
+      }
+    },
+    {
+      "front": "Vorrei che tu mi capissi.",
+      "back": {
+        "es": "Quisiera que me entendieras.",
+        "en": "I would like you to understand me."
+      }
+    },
+    {
+      "front": "Avrei preferito che mi avessi avvertito.",
+      "back": {
+        "es": "Habría preferido que me hubieras avisado.",
+        "en": "I would have preferred you to warn me."
+      }
+    },
+    {
+      "front": "Sarebbe meglio che tu non andassi da solo.",
+      "back": {
+        "es": "Sería mejor que no fueras solo.",
+        "en": "It would be better if you didn't go alone."
+      }
+    },
+    {
+      "front": "Occorre che qualcuno prenda l'iniziativa.",
+      "back": {
+        "es": "Hace falta que alguien tome la iniciativa.",
+        "en": "Someone needs to take the initiative."
+      }
+    },
+    {
+      "front": "Basta che tu me lo dica e lo faccio.",
+      "back": {
+        "es": "Basta con que me lo digas y lo hago.",
+        "en": "Just say the word and I'll do it."
+      }
+    },
+    {
+      "front": "Peccato che non siate potuti venire.",
+      "back": {
+        "es": "Qué pena que no hayáis podido venir.",
+        "en": "What a pity you couldn't come."
+      }
+    },
+    {
+      "front": "Meno male che abbiamo portato l'ombrello.",
+      "back": {
+        "es": "Menos mal que hemos traído el paraguas.",
+        "en": "Thank goodness we brought the umbrella."
+      }
+    },
+    {
+      "front": "Non vedo nessuno che possa aiutarmi.",
+      "back": {
+        "es": "No veo a nadie que pueda ayudarme.",
+        "en": "I don't see anyone who can help me."
+      }
+    },
+    {
+      "front": "Cerco un appartamento che abbia un balcone.",
+      "back": {
+        "es": "Busco un piso que tenga balcón.",
+        "en": "I'm looking for a flat that has a balcony."
+      }
+    },
+    {
+      "front": "Ho un amico che parla cinque lingue.",
+      "back": {
+        "es": "Tengo un amigo que habla cinco idiomas.",
+        "en": "I have a friend who speaks five languages."
+      }
+    },
+    {
+      "front": "È il libro più bello che io abbia letto.",
+      "back": {
+        "es": "Es el libro más bonito que he leído.",
+        "en": "It is the most beautiful book I have read."
+      }
+    },
+    {
+      "front": "È l'unico che mi abbia capito.",
+      "back": {
+        "es": "Es el único que me ha entendido.",
+        "en": "He is the only one who has understood me."
+      }
+    },
+    {
+      "front": "Il primo che arrivi apra la porta.",
+      "back": {
+        "es": "El primero que llegue que abra la puerta.",
+        "en": "Whoever arrives first should open the door."
+      }
+    },
+    {
+      "front": "Chiunque l'abbia visto, lo dica.",
+      "back": {
+        "es": "Quienquiera que lo haya visto, que lo diga.",
+        "en": "Whoever has seen it, let them say so."
+      }
+    },
+    {
+      "front": "Che Dio ti benedica!",
+      "back": {
+        "es": "¡Que Dios te bendiga!",
+        "en": "May God bless you!"
+      }
+    },
+    {
+      "front": "Viva l'Italia!",
+      "back": {
+        "es": "¡Viva Italia!",
+        "en": "Long live Italy!"
+      }
+    },
+    {
+      "front": "Si accomodi, prego.",
+      "back": {
+        "es": "Pase, por favor.",
+        "en": "Please, come in / sit down."
+      }
+    },
+    {
+      "front": "Mi dica pure.",
+      "back": {
+        "es": "Dígame.",
+        "en": "Go ahead, tell me."
+      }
+    },
+    {
+      "front": "Che sia chiaro: non lo ripeterò.",
+      "back": {
+        "es": "Que quede claro: no lo repetiré.",
+        "en": "Let it be clear: I won't repeat it."
+      }
+    },
+    {
+      "front": "Che ci piaccia o no, dobbiamo farlo.",
+      "back": {
+        "es": "Nos guste o no, tenemos que hacerlo.",
+        "en": "Whether we like it or not, we have to do it."
+      }
+    },
+    {
+      "front": "Fosse stato per me, avrei accettato.",
+      "back": {
+        "es": "De haber dependido de mí, habría aceptado.",
+        "en": "Had it been up to me, I would have accepted."
+      }
+    },
+    {
+      "front": "Avessi saputo, sarei rimasto a casa.",
+      "back": {
+        "es": "De haberlo sabido, me habría quedado en casa.",
+        "en": "Had I known, I would have stayed at home."
+      }
+    },
+    {
+      "front": "Potessi tornare indietro!",
+      "back": {
+        "es": "¡Si pudiera volver atrás!",
+        "en": "If only I could go back!"
+      }
+    },
+    {
+      "front": "Non credo che ce l'abbia fatta.",
+      "back": {
+        "es": "No creo que lo haya conseguido.",
+        "en": "I don't think he managed it."
+      }
+    },
+    {
+      "front": "Dubito che sia stato lui.",
+      "back": {
+        "es": "Dudo que haya sido él.",
+        "en": "I doubt it was him."
+      }
+    },
+    {
+      "front": "Temo che non ci siano più posti.",
+      "back": {
+        "es": "Temo que no queden plazas.",
+        "en": "I'm afraid there are no places left."
+      }
+    },
+    {
+      "front": "Mi auguro che tutto vada per il meglio.",
+      "back": {
+        "es": "Deseo que todo salga lo mejor posible.",
+        "en": "I hope everything turns out for the best."
+      }
+    },
+    {
+      "front": "Ritengo che la decisione sia stata prematura.",
+      "back": {
+        "es": "Considero que la decisión fue prematura.",
+        "en": "I consider the decision to have been premature."
+      }
+    },
+    {
+      "front": "Si dice che sia il miglior ristorante della zona.",
+      "back": {
+        "es": "Se dice que es el mejor restaurante de la zona.",
+        "en": "They say it is the best restaurant in the area."
+      }
+    }
+  ]
+}

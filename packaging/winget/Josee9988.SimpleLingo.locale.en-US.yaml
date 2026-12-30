@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.9.0.schema.json
+PackageIdentifier: Josee9988.SimpleLingo
+PackageVersion: 1.0.0
+PackageLocale: en-US
+Publisher: Josee9988
+PackageName: SimpleLingo
+PackageUrl: https://github.com/josee9988/local-simple-lingo-app
+# The repository has no LICENSE file yet: name the licence here before submitting
+License: Unknown
+ShortDescription: Learn vocabulary with spaced repetition, on your own computer
+ManifestType: defaultLocale
+ManifestVersion: 1.9.0

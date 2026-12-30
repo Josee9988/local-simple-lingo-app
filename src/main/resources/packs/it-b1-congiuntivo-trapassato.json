@@ -1,0 +1,376 @@
+{
+  "id": "it-b1-congiuntivo-trapassato",
+  "language": "it",
+  "level": "B1",
+  "title": {
+    "es": "Italiano B1: Congiuntivo presente y trapassato prossimo",
+    "en": "Italian B1: Present subjunctive and past perfect"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "essere · congiuntivo presente",
+      "back": {
+        "es": "sia, sia, sia, siamo, siate, siano  —  ser / estar · subjuntivo presente",
+        "en": "sia, sia, sia, siamo, siate, siano  —  to be · present subjunctive"
+      }
+    },
+    {
+      "front": "avere · congiuntivo presente",
+      "back": {
+        "es": "abbia, abbia, abbia, abbiamo, abbiate, abbiano  —  tener / haber · subjuntivo presente",
+        "en": "abbia, abbia, abbia, abbiamo, abbiate, abbiano  —  to have · present subjunctive"
+      }
+    },
+    {
+      "front": "fare · congiuntivo presente",
+      "back": {
+        "es": "faccia, faccia, faccia, facciamo, facciate, facciano  —  hacer · subjuntivo presente",
+        "en": "faccia, faccia, faccia, facciamo, facciate, facciano  —  to do / to make · present subjunctive"
+      }
+    },
+    {
+      "front": "andare · congiuntivo presente",
+      "back": {
+        "es": "vada, vada, vada, andiamo, andiate, vadano  —  ir · subjuntivo presente",
+        "en": "vada, vada, vada, andiamo, andiate, vadano  —  to go · present subjunctive"
+      }
+    },
+    {
+      "front": "venire · congiuntivo presente",
+      "back": {
+        "es": "venga, venga, venga, veniamo, veniate, vengano  —  venir · subjuntivo presente",
+        "en": "venga, venga, venga, veniamo, veniate, vengano  —  to come · present subjunctive"
+      }
+    },
+    {
+      "front": "dire · congiuntivo presente",
+      "back": {
+        "es": "dica, dica, dica, diciamo, diciate, dicano  —  decir · subjuntivo presente",
+        "en": "dica, dica, dica, diciamo, diciate, dicano  —  to say · present subjunctive"
+      }
+    },
+    {
+      "front": "potere · congiuntivo presente",
+      "back": {
+        "es": "possa, possa, possa, possiamo, possiate, possano  —  poder · subjuntivo presente",
+        "en": "possa, possa, possa, possiamo, possiate, possano  —  can / to be able · present subjunctive"
+      }
+    },
+    {
+      "front": "volere · congiuntivo presente",
+      "back": {
+        "es": "voglia, voglia, voglia, vogliamo, vogliate, vogliano  —  querer · subjuntivo presente",
+        "en": "voglia, voglia, voglia, vogliamo, vogliate, vogliano  —  to want · present subjunctive"
+      }
+    },
+    {
+      "front": "dovere · congiuntivo presente",
+      "back": {
+        "es": "debba, debba, debba, dobbiamo, dobbiate, debbano  —  deber / tener que · subjuntivo presente",
+        "en": "debba, debba, debba, dobbiamo, dobbiate, debbano  —  must / to have to · present subjunctive"
+      }
+    },
+    {
+      "front": "sapere · congiuntivo presente",
+      "back": {
+        "es": "sappia, sappia, sappia, sappiamo, sappiate, sappiano  —  saber · subjuntivo presente",
+        "en": "sappia, sappia, sappia, sappiamo, sappiate, sappiano  —  to know (a fact) · present subjunctive"
+      }
+    },
+    {
+      "front": "stare · congiuntivo presente",
+      "back": {
+        "es": "stia, stia, stia, stiamo, stiate, stiano  —  estar / quedarse · subjuntivo presente",
+        "en": "stia, stia, stia, stiamo, stiate, stiano  —  to stay / to be · present subjunctive"
+      }
+    },
+    {
+      "front": "dare · congiuntivo presente",
+      "back": {
+        "es": "dia, dia, dia, diamo, diate, diano  —  dar · subjuntivo presente",
+        "en": "dia, dia, dia, diamo, diate, diano  —  to give · present subjunctive"
+      }
+    },
+    {
+      "front": "uscire · congiuntivo presente",
+      "back": {
+        "es": "esca, esca, esca, usciamo, usciate, escano  —  salir · subjuntivo presente",
+        "en": "esca, esca, esca, usciamo, usciate, escano  —  to go out · present subjunctive"
+      }
+    },
+    {
+      "front": "bere · congiuntivo presente",
+      "back": {
+        "es": "beva, beva, beva, beviamo, beviate, bevano  —  beber · subjuntivo presente",
+        "en": "beva, beva, beva, beviamo, beviate, bevano  —  to drink · present subjunctive"
+      }
+    },
+    {
+      "front": "rimanere · congiuntivo presente",
+      "back": {
+        "es": "rimanga, rimanga, rimanga, rimaniamo, rimaniate, rimangano  —  quedarse · subjuntivo presente",
+        "en": "rimanga, rimanga, rimanga, rimaniamo, rimaniate, rimangano  —  to remain · present subjunctive"
+      }
+    },
+    {
+      "front": "scegliere · congiuntivo presente",
+      "back": {
+        "es": "scelga, scelga, scelga, scegliamo, scegliate, scelgano  —  elegir · subjuntivo presente",
+        "en": "scelga, scelga, scelga, scegliamo, scegliate, scelgano  —  to choose · present subjunctive"
+      }
+    },
+    {
+      "front": "tenere · congiuntivo presente",
+      "back": {
+        "es": "tenga, tenga, tenga, teniamo, teniate, tengano  —  tener / sujetar · subjuntivo presente",
+        "en": "tenga, tenga, tenga, teniamo, teniate, tengano  —  to hold / to keep · present subjunctive"
+      }
+    },
+    {
+      "front": "parlare · congiuntivo presente",
+      "back": {
+        "es": "parli, parli, parli, parliamo, parliate, parlino  —  hablar · subjuntivo presente",
+        "en": "parli, parli, parli, parliamo, parliate, parlino  —  to speak · present subjunctive"
+      }
+    },
+    {
+      "front": "mangiare · congiuntivo presente",
+      "back": {
+        "es": "mangi, mangi, mangi, mangiamo, mangiate, mangino  —  comer · subjuntivo presente",
+        "en": "mangi, mangi, mangi, mangiamo, mangiate, mangino  —  to eat · present subjunctive"
+      }
+    },
+    {
+      "front": "studiare · congiuntivo presente",
+      "back": {
+        "es": "studi, studi, studi, studiamo, studiate, studino  —  estudiar · subjuntivo presente",
+        "en": "studi, studi, studi, studiamo, studiate, studino  —  to study · present subjunctive"
+      }
+    },
+    {
+      "front": "cercare · congiuntivo presente",
+      "back": {
+        "es": "cerchi, cerchi, cerchi, cerchiamo, cerchiate, cerchino  —  buscar · subjuntivo presente",
+        "en": "cerchi, cerchi, cerchi, cerchiamo, cerchiate, cerchino  —  to look for · present subjunctive"
+      }
+    },
+    {
+      "front": "pagare · congiuntivo presente",
+      "back": {
+        "es": "paghi, paghi, paghi, paghiamo, paghiate, paghino  —  pagar · subjuntivo presente",
+        "en": "paghi, paghi, paghi, paghiamo, paghiate, paghino  —  to pay · present subjunctive"
+      }
+    },
+    {
+      "front": "cominciare · congiuntivo presente",
+      "back": {
+        "es": "cominci, cominci, cominci, cominciamo, cominciate, comincino  —  empezar · subjuntivo presente",
+        "en": "cominci, cominci, cominci, cominciamo, cominciate, comincino  —  to begin · present subjunctive"
+      }
+    },
+    {
+      "front": "lavorare · congiuntivo presente",
+      "back": {
+        "es": "lavori, lavori, lavori, lavoriamo, lavoriate, lavorino  —  trabajar · subjuntivo presente",
+        "en": "lavori, lavori, lavori, lavoriamo, lavoriate, lavorino  —  to work · present subjunctive"
+      }
+    },
+    {
+      "front": "capire · congiuntivo presente",
+      "back": {
+        "es": "capisca, capisca, capisca, capiamo, capiate, capiscano  —  entender · subjuntivo presente",
+        "en": "capisca, capisca, capisca, capiamo, capiate, capiscano  —  to understand · present subjunctive"
+      }
+    },
+    {
+      "front": "finire · congiuntivo presente",
+      "back": {
+        "es": "finisca, finisca, finisca, finiamo, finiate, finiscano  —  terminar · subjuntivo presente",
+        "en": "finisca, finisca, finisca, finiamo, finiate, finiscano  —  to finish · present subjunctive"
+      }
+    },
+    {
+      "front": "preferire · congiuntivo presente",
+      "back": {
+        "es": "preferisca, preferisca, preferisca, preferiamo, preferiate, preferiscano  —  preferir · subjuntivo presente",
+        "en": "preferisca, preferisca, preferisca, preferiamo, preferiate, preferiscano  —  to prefer · present subjunctive"
+      }
+    },
+    {
+      "front": "dormire · congiuntivo presente",
+      "back": {
+        "es": "dorma, dorma, dorma, dormiamo, dormiate, dormano  —  dormir · subjuntivo presente",
+        "en": "dorma, dorma, dorma, dormiamo, dormiate, dormano  —  to sleep · present subjunctive"
+      }
+    },
+    {
+      "front": "partire · congiuntivo presente",
+      "back": {
+        "es": "parta, parta, parta, partiamo, partiate, partano  —  salir / partir · subjuntivo presente",
+        "en": "parta, parta, parta, partiamo, partiate, partano  —  to leave · present subjunctive"
+      }
+    },
+    {
+      "front": "credere · congiuntivo presente",
+      "back": {
+        "es": "creda, creda, creda, crediamo, crediate, credano  —  creer · subjuntivo presente",
+        "en": "creda, creda, creda, crediamo, crediate, credano  —  to believe · present subjunctive"
+      }
+    },
+    {
+      "front": "vedere · congiuntivo presente",
+      "back": {
+        "es": "veda, veda, veda, vediamo, vediate, vedano  —  ver · subjuntivo presente",
+        "en": "veda, veda, veda, vediamo, vediate, vedano  —  to see · present subjunctive"
+      }
+    },
+    {
+      "front": "prendere · congiuntivo presente",
+      "back": {
+        "es": "prenda, prenda, prenda, prendiamo, prendiate, prendano  —  coger / tomar · subjuntivo presente",
+        "en": "prenda, prenda, prenda, prendiamo, prendiate, prendano  —  to take · present subjunctive"
+      }
+    },
+    {
+      "front": "scrivere · congiuntivo presente",
+      "back": {
+        "es": "scriva, scriva, scriva, scriviamo, scriviate, scrivano  —  escribir · subjuntivo presente",
+        "en": "scriva, scriva, scriva, scriviamo, scriviate, scrivano  —  to write · present subjunctive"
+      }
+    },
+    {
+      "front": "leggere · congiuntivo presente",
+      "back": {
+        "es": "legga, legga, legga, leggiamo, leggiate, leggano  —  leer · subjuntivo presente",
+        "en": "legga, legga, legga, leggiamo, leggiate, leggano  —  to read · present subjunctive"
+      }
+    },
+    {
+      "front": "chiudere · congiuntivo presente",
+      "back": {
+        "es": "chiuda, chiuda, chiuda, chiudiamo, chiudiate, chiudano  —  cerrar · subjuntivo presente",
+        "en": "chiuda, chiuda, chiuda, chiudiamo, chiudiate, chiudano  —  to close · present subjunctive"
+      }
+    },
+    {
+      "front": "vivere · congiuntivo presente",
+      "back": {
+        "es": "viva, viva, viva, viviamo, viviate, vivano  —  vivir · subjuntivo presente",
+        "en": "viva, viva, viva, viviamo, viviate, vivano  —  to live · present subjunctive"
+      }
+    },
+    {
+      "front": "salire · congiuntivo presente",
+      "back": {
+        "es": "salga, salga, salga, saliamo, saliate, salgano  —  subir · subjuntivo presente",
+        "en": "salga, salga, salga, saliamo, saliate, salgano  —  to go up · present subjunctive"
+      }
+    },
+    {
+      "front": "tradurre · congiuntivo presente",
+      "back": {
+        "es": "traduca, traduca, traduca, traduciamo, traduciate, traducano  —  traducir · subjuntivo presente",
+        "en": "traduca, traduca, traduca, traduciamo, traduciate, traducano  —  to translate · present subjunctive"
+      }
+    },
+    {
+      "front": "porre · congiuntivo presente",
+      "back": {
+        "es": "ponga, ponga, ponga, poniamo, poniate, pongano  —  poner / plantear · subjuntivo presente",
+        "en": "ponga, ponga, ponga, poniamo, poniate, pongano  —  to put / to pose · present subjunctive"
+      }
+    },
+    {
+      "front": "giocare · congiuntivo presente",
+      "back": {
+        "es": "giochi, giochi, giochi, giochiamo, giochiate, giochino  —  jugar · subjuntivo presente",
+        "en": "giochi, giochi, giochi, giochiamo, giochiate, giochino  —  to play · present subjunctive"
+      }
+    },
+    {
+      "front": "essere · trapassato prossimo",
+      "back": {
+        "es": "ero stato/a, eri stato/a, era stato/a, eravamo stati/e, eravate stati/e, erano stati/e  —  ser / estar · pluscuamperfecto (trapassato prossimo)",
+        "en": "ero stato/a, eri stato/a, era stato/a, eravamo stati/e, eravate stati/e, erano stati/e  —  to be · past perfect (trapassato prossimo)"
+      }
+    },
+    {
+      "front": "avere · trapassato prossimo",
+      "back": {
+        "es": "avevo avuto, avevi avuto, aveva avuto, avevamo avuto, avevate avuto, avevano avuto  —  tener / haber · pluscuamperfecto (trapassato prossimo)",
+        "en": "avevo avuto, avevi avuto, aveva avuto, avevamo avuto, avevate avuto, avevano avuto  —  to have · past perfect (trapassato prossimo)"
+      }
+    },
+    {
+      "front": "fare · trapassato prossimo",
+      "back": {
+        "es": "avevo fatto, avevi fatto, aveva fatto, avevamo fatto, avevate fatto, avevano fatto  —  hacer · pluscuamperfecto (trapassato prossimo)",
+        "en": "avevo fatto, avevi fatto, aveva fatto, avevamo fatto, avevate fatto, avevano fatto  —  to do / to make · past perfect (trapassato prossimo)"
+      }
+    },
+    {
+      "front": "andare · trapassato prossimo",
+      "back": {
+        "es": "ero andato/a, eri andato/a, era andato/a, eravamo andati/e, eravate andati/e, erano andati/e  —  ir · pluscuamperfecto (trapassato prossimo)",
+        "en": "ero andato/a, eri andato/a, era andato/a, eravamo andati/e, eravate andati/e, erano andati/e  —  to go · past perfect (trapassato prossimo)"
+      }
+    },
+    {
+      "front": "venire · trapassato prossimo",
+      "back": {
+        "es": "ero venuto/a, eri venuto/a, era venuto/a, eravamo venuti/e, eravate venuti/e, erano venuti/e  —  venir · pluscuamperfecto (trapassato prossimo)",
+        "en": "ero venuto/a, eri venuto/a, era venuto/a, eravamo venuti/e, eravate venuti/e, erano venuti/e  —  to come · past perfect (trapassato prossimo)"
+      }
+    },
+    {
+      "front": "partire · trapassato prossimo",
+      "back": {
+        "es": "ero partito/a, eri partito/a, era partito/a, eravamo partiti/e, eravate partiti/e, erano partiti/e  —  salir / partir · pluscuamperfecto (trapassato prossimo)",
+        "en": "ero partito/a, eri partito/a, era partito/a, eravamo partiti/e, eravate partiti/e, erano partiti/e  —  to leave · past perfect (trapassato prossimo)"
+      }
+    },
+    {
+      "front": "vedere · trapassato prossimo",
+      "back": {
+        "es": "avevo visto, avevi visto, aveva visto, avevamo visto, avevate visto, avevano visto  —  ver · pluscuamperfecto (trapassato prossimo)",
+        "en": "avevo visto, avevi visto, aveva visto, avevamo visto, avevate visto, avevano visto  —  to see · past perfect (trapassato prossimo)"
+      }
+    },
+    {
+      "front": "mangiare · trapassato prossimo",
+      "back": {
+        "es": "avevo mangiato, avevi mangiato, aveva mangiato, avevamo mangiato, avevate mangiato, avevano mangiato  —  comer · pluscuamperfecto (trapassato prossimo)",
+        "en": "avevo mangiato, avevi mangiato, aveva mangiato, avevamo mangiato, avevate mangiato, avevano mangiato  —  to eat · past perfect (trapassato prossimo)"
+      }
+    },
+    {
+      "front": "finire · trapassato prossimo",
+      "back": {
+        "es": "avevo finito, avevi finito, aveva finito, avevamo finito, avevate finito, avevano finito  —  terminar · pluscuamperfecto (trapassato prossimo)",
+        "en": "avevo finito, avevi finito, aveva finito, avevamo finito, avevate finito, avevano finito  —  to finish · past perfect (trapassato prossimo)"
+      }
+    },
+    {
+      "front": "scrivere · trapassato prossimo",
+      "back": {
+        "es": "avevo scritto, avevi scritto, aveva scritto, avevamo scritto, avevate scritto, avevano scritto  —  escribir · pluscuamperfecto (trapassato prossimo)",
+        "en": "avevo scritto, avevi scritto, aveva scritto, avevamo scritto, avevate scritto, avevano scritto  —  to write · past perfect (trapassato prossimo)"
+      }
+    },
+    {
+      "front": "uscire · trapassato prossimo",
+      "back": {
+        "es": "ero uscito/a, eri uscito/a, era uscito/a, eravamo usciti/e, eravate usciti/e, erano usciti/e  —  salir · pluscuamperfecto (trapassato prossimo)",
+        "en": "ero uscito/a, eri uscito/a, era uscito/a, eravamo usciti/e, eravate usciti/e, erano usciti/e  —  to go out · past perfect (trapassato prossimo)"
+      }
+    },
+    {
+      "front": "nascere · trapassato prossimo",
+      "back": {
+        "es": "ero nato/a, eri nato/a, era nato/a, eravamo nati/e, eravate nati/e, erano nati/e  —  nacer · pluscuamperfecto (trapassato prossimo)",
+        "en": "ero nato/a, eri nato/a, era nato/a, eravamo nati/e, eravate nati/e, erano nati/e  —  to be born · past perfect (trapassato prossimo)"
+      }
+    }
+  ]
+}

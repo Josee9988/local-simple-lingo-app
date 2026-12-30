@@ -1,0 +1,299 @@
+{
+  "id": "fr-a2-voyage-ville",
+  "language": "fr",
+  "level": "A2",
+  "title": {
+    "es": "Francés A2: viajes y ciudad",
+    "en": "French A2: travel and the city"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "le voyage",
+      "back": {
+        "es": "el viaje",
+        "en": "trip"
+      }
+    },
+    {
+      "front": "la valise",
+      "back": {
+        "es": "la maleta",
+        "en": "suitcase"
+      }
+    },
+    {
+      "front": "le billet",
+      "back": {
+        "es": "el billete",
+        "en": "ticket"
+      }
+    },
+    {
+      "front": "le train",
+      "back": {
+        "es": "el tren",
+        "en": "train"
+      }
+    },
+    {
+      "front": "la gare",
+      "back": {
+        "es": "la estación",
+        "en": "station"
+      }
+    },
+    {
+      "front": "l'autobus",
+      "back": {
+        "es": "el autobús",
+        "en": "bus"
+      }
+    },
+    {
+      "front": "l'arrêt",
+      "back": {
+        "es": "la parada",
+        "en": "stop"
+      }
+    },
+    {
+      "front": "l'avion",
+      "back": {
+        "es": "el avión",
+        "en": "plane"
+      }
+    },
+    {
+      "front": "l'aéroport",
+      "back": {
+        "es": "el aeropuerto",
+        "en": "airport"
+      }
+    },
+    {
+      "front": "le vol",
+      "back": {
+        "es": "el vuelo",
+        "en": "flight"
+      }
+    },
+    {
+      "front": "la voiture",
+      "back": {
+        "es": "el coche",
+        "en": "car"
+      }
+    },
+    {
+      "front": "le vélo",
+      "back": {
+        "es": "la bicicleta",
+        "en": "bicycle"
+      }
+    },
+    {
+      "front": "le métro",
+      "back": {
+        "es": "el metro",
+        "en": "underground"
+      }
+    },
+    {
+      "front": "la réservation",
+      "back": {
+        "es": "la reserva",
+        "en": "booking"
+      }
+    },
+    {
+      "front": "l'hôtel",
+      "back": {
+        "es": "el hotel",
+        "en": "hotel"
+      }
+    },
+    {
+      "front": "le passeport",
+      "back": {
+        "es": "el pasaporte",
+        "en": "passport"
+      }
+    },
+    {
+      "front": "le retard",
+      "back": {
+        "es": "el retraso",
+        "en": "delay"
+      }
+    },
+    {
+      "front": "le départ",
+      "back": {
+        "es": "la salida",
+        "en": "departure"
+      }
+    },
+    {
+      "front": "l'arrivée",
+      "back": {
+        "es": "la llegada",
+        "en": "arrival"
+      }
+    },
+    {
+      "front": "à droite",
+      "back": {
+        "es": "a la derecha",
+        "en": "to the right"
+      }
+    },
+    {
+      "front": "à gauche",
+      "back": {
+        "es": "a la izquierda",
+        "en": "to the left"
+      }
+    },
+    {
+      "front": "tout droit",
+      "back": {
+        "es": "todo recto",
+        "en": "straight on"
+      }
+    },
+    {
+      "front": "la rue",
+      "back": {
+        "es": "la calle",
+        "en": "street"
+      }
+    },
+    {
+      "front": "la carte",
+      "back": {
+        "es": "el mapa / la tarjeta",
+        "en": "map / card"
+      }
+    },
+    {
+      "front": "la ville",
+      "back": {
+        "es": "la ciudad",
+        "en": "city"
+      }
+    },
+    {
+      "front": "le centre-ville",
+      "back": {
+        "es": "el centro",
+        "en": "city centre"
+      }
+    },
+    {
+      "front": "la place",
+      "back": {
+        "es": "la plaza",
+        "en": "square"
+      }
+    },
+    {
+      "front": "le magasin",
+      "back": {
+        "es": "la tienda",
+        "en": "shop"
+      }
+    },
+    {
+      "front": "le supermarché",
+      "back": {
+        "es": "el supermercado",
+        "en": "supermarket"
+      }
+    },
+    {
+      "front": "le marché",
+      "back": {
+        "es": "el mercado",
+        "en": "market"
+      }
+    },
+    {
+      "front": "la pharmacie",
+      "back": {
+        "es": "la farmacia",
+        "en": "pharmacy"
+      }
+    },
+    {
+      "front": "la banque",
+      "back": {
+        "es": "el banco",
+        "en": "bank"
+      }
+    },
+    {
+      "front": "la poste",
+      "back": {
+        "es": "correos",
+        "en": "post office"
+      }
+    },
+    {
+      "front": "le musée",
+      "back": {
+        "es": "el museo",
+        "en": "museum"
+      }
+    },
+    {
+      "front": "l'église",
+      "back": {
+        "es": "la iglesia",
+        "en": "church"
+      }
+    },
+    {
+      "front": "le parc",
+      "back": {
+        "es": "el parque",
+        "en": "park"
+      }
+    },
+    {
+      "front": "le pont",
+      "back": {
+        "es": "el puente",
+        "en": "bridge"
+      }
+    },
+    {
+      "front": "le prix",
+      "back": {
+        "es": "el precio",
+        "en": "price"
+      }
+    },
+    {
+      "front": "moins cher",
+      "back": {
+        "es": "más barato",
+        "en": "cheaper"
+      }
+    },
+    {
+      "front": "ouvert",
+      "back": {
+        "es": "abierto",
+        "en": "open"
+      }
+    },
+    {
+      "front": "fermé",
+      "back": {
+        "es": "cerrado",
+        "en": "closed"
+      }
+    }
+  ]
+}

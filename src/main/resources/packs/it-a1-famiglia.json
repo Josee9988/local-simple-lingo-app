@@ -1,0 +1,257 @@
+{
+  "id": "it-a1-famiglia",
+  "language": "it",
+  "level": "A1",
+  "title": {
+    "es": "Italiano A1: Familia y personas",
+    "en": "Italian A1: Family and people"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "la famiglia",
+      "back": {
+        "es": "la familia",
+        "en": "family"
+      }
+    },
+    {
+      "front": "la madre",
+      "back": {
+        "es": "la madre",
+        "en": "mother"
+      }
+    },
+    {
+      "front": "il padre",
+      "back": {
+        "es": "el padre",
+        "en": "father"
+      }
+    },
+    {
+      "front": "la mamma",
+      "back": {
+        "es": "la mamá",
+        "en": "mum"
+      }
+    },
+    {
+      "front": "il papà",
+      "back": {
+        "es": "el papá",
+        "en": "dad"
+      }
+    },
+    {
+      "front": "il fratello",
+      "back": {
+        "es": "el hermano",
+        "en": "brother"
+      }
+    },
+    {
+      "front": "la sorella",
+      "back": {
+        "es": "la hermana",
+        "en": "sister"
+      }
+    },
+    {
+      "front": "il figlio",
+      "back": {
+        "es": "el hijo",
+        "en": "son"
+      }
+    },
+    {
+      "front": "la figlia",
+      "back": {
+        "es": "la hija",
+        "en": "daughter"
+      }
+    },
+    {
+      "front": "il nonno",
+      "back": {
+        "es": "el abuelo",
+        "en": "grandfather"
+      }
+    },
+    {
+      "front": "la nonna",
+      "back": {
+        "es": "la abuela",
+        "en": "grandmother"
+      }
+    },
+    {
+      "front": "lo zio",
+      "back": {
+        "es": "el tío",
+        "en": "uncle"
+      }
+    },
+    {
+      "front": "la zia",
+      "back": {
+        "es": "la tía",
+        "en": "aunt"
+      }
+    },
+    {
+      "front": "il cugino",
+      "back": {
+        "es": "el primo",
+        "en": "cousin"
+      }
+    },
+    {
+      "front": "il marito",
+      "back": {
+        "es": "el marido",
+        "en": "husband"
+      }
+    },
+    {
+      "front": "la moglie",
+      "back": {
+        "es": "la esposa",
+        "en": "wife"
+      }
+    },
+    {
+      "front": "il bambino",
+      "back": {
+        "es": "el niño",
+        "en": "child (boy)"
+      }
+    },
+    {
+      "front": "la bambina",
+      "back": {
+        "es": "la niña",
+        "en": "child (girl)"
+      }
+    },
+    {
+      "front": "il ragazzo",
+      "back": {
+        "es": "el chico",
+        "en": "boy / boyfriend"
+      }
+    },
+    {
+      "front": "la ragazza",
+      "back": {
+        "es": "la chica",
+        "en": "girl / girlfriend"
+      }
+    },
+    {
+      "front": "l'uomo",
+      "back": {
+        "es": "el hombre",
+        "en": "man"
+      }
+    },
+    {
+      "front": "la donna",
+      "back": {
+        "es": "la mujer",
+        "en": "woman"
+      }
+    },
+    {
+      "front": "l'amica",
+      "back": {
+        "es": "la amiga",
+        "en": "friend (female)"
+      }
+    },
+    {
+      "front": "il vicino",
+      "back": {
+        "es": "el vecino",
+        "en": "neighbour"
+      }
+    },
+    {
+      "front": "il collega",
+      "back": {
+        "es": "el compañero de trabajo",
+        "en": "colleague"
+      }
+    },
+    {
+      "front": "il signore",
+      "back": {
+        "es": "el señor",
+        "en": "gentleman / Mr"
+      }
+    },
+    {
+      "front": "la signora",
+      "back": {
+        "es": "la señora",
+        "en": "lady / Mrs"
+      }
+    },
+    {
+      "front": "giovane",
+      "back": {
+        "es": "joven",
+        "en": "young"
+      }
+    },
+    {
+      "front": "vecchio",
+      "back": {
+        "es": "viejo",
+        "en": "old"
+      }
+    },
+    {
+      "front": "alto",
+      "back": {
+        "es": "alto",
+        "en": "tall"
+      }
+    },
+    {
+      "front": "basso",
+      "back": {
+        "es": "bajo",
+        "en": "short"
+      }
+    },
+    {
+      "front": "simpatico",
+      "back": {
+        "es": "simpático",
+        "en": "nice"
+      }
+    },
+    {
+      "front": "gentile",
+      "back": {
+        "es": "amable",
+        "en": "kind"
+      }
+    },
+    {
+      "front": "felice",
+      "back": {
+        "es": "feliz",
+        "en": "happy"
+      }
+    },
+    {
+      "front": "triste",
+      "back": {
+        "es": "triste",
+        "en": "sad"
+      }
+    }
+  ]
+}

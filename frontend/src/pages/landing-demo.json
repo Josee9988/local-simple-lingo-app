@@ -1,0 +1,96 @@
+{
+  "en": {
+    "cards": [
+      {
+        "kind": "word",
+        "front": "the cat",
+        "back": "landing.card1"
+      },
+      {
+        "kind": "phrase",
+        "front": "How are you?",
+        "back": "landing.card2"
+      },
+      {
+        "kind": "picture",
+        "front": "/pics/landing-en-past.webp",
+        "back": "landing.card3",
+        "width": 800,
+        "height": 375
+      }
+    ],
+    "shots": [
+      {
+        "src": "/pics/landing-en-fruit.webp",
+        "caption": "Fruit",
+        "width": 800,
+        "height": 429
+      },
+      {
+        "src": "/pics/landing-en-verb.webp",
+        "caption": "to go",
+        "width": 800,
+        "height": 593
+      },
+      {
+        "src": "/pics/landing-en-idioms.webp",
+        "caption": "Idioms with animals",
+        "width": 800,
+        "height": 532
+      },
+      {
+        "src": "/pics/landing-en-past.webp",
+        "caption": "Past simple or present perfect?",
+        "width": 800,
+        "height": 375
+      }
+    ]
+  },
+  "es": {
+    "cards": [
+      {
+        "kind": "word",
+        "front": "el gato",
+        "back": "landing.card1"
+      },
+      {
+        "kind": "phrase",
+        "front": "¿Cómo estás?",
+        "back": "landing.card2"
+      },
+      {
+        "kind": "picture",
+        "front": "/pics/landing-es-past.webp",
+        "back": "landing.card3b",
+        "width": 800,
+        "height": 369
+      }
+    ],
+    "shots": [
+      {
+        "src": "/pics/landing-es-fruit.webp",
+        "caption": "La fruta",
+        "width": 800,
+        "height": 429
+      },
+      {
+        "src": "/pics/landing-es-verb.webp",
+        "caption": "ir",
+        "width": 800,
+        "height": 567
+      },
+      {
+        "src": "/pics/landing-es-idioms.webp",
+        "caption": "Modismos con animales",
+        "width": 800,
+        "height": 558
+      },
+      {
+        "src": "/pics/landing-es-past.webp",
+        "caption": "¿Indefinido o imperfecto?",
+        "width": 800,
+        "height": 369
+      }
+    ]
+  }
+}

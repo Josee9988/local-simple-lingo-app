@@ -1,0 +1,108 @@
+{
+  "id": "it-a1-lessico-schemi",
+  "language": "it",
+  "level": "A1",
+  "title": {
+    "es": "Italiano A1: Vocabulario con imágenes",
+    "en": "Italian A1: Picture vocabulary"
+  },
+  "about": "Original pictures drawn for this project and released under CC0 (emoji are drawn with the Noto Color Emoji font, SIL OFL).",
+  "entries": [
+    {
+      "front": "Immagini: la frutta",
+      "back": {
+        "es": "La frutta: les nombres de las frutas más comunes, con su artículo.",
+        "en": "Fruit: the most common fruits, with their article."
+      },
+      "image": "img/it-a1-la-frutta.png"
+    },
+    {
+      "front": "Immagini: la verdura",
+      "back": {
+        "es": "La verdura: verduras y hortalizas con su artículo.",
+        "en": "Vegetables: common vegetables with their article."
+      },
+      "image": "img/it-a1-la-verdura.png"
+    },
+    {
+      "front": "Immagini: la colazione e le bevande",
+      "back": {
+        "es": "Desayuno y bebidas: café, leche, pan, cruasán… con su artículo.",
+        "en": "Breakfast and drinks: coffee, milk, bread, croissant… with their article."
+      },
+      "image": "img/it-a1-colazione-e-bevande.png"
+    },
+    {
+      "front": "Immagini: a tavola",
+      "back": {
+        "es": "A la mesa: platos y alimentos habituales (pizza, pasta, carne, pescado, queso…).",
+        "en": "At the table: common dishes and foods (pizza, pasta, meat, fish, cheese…)."
+      },
+      "image": "img/it-a1-a-tavola.png"
+    },
+    {
+      "front": "Immagini: gli animali di casa e della fattoria",
+      "back": {
+        "es": "Animales domésticos y de granja con su artículo.",
+        "en": "Pets and farm animals with their article."
+      },
+      "image": "img/it-a1-animali-domestici.png"
+    },
+    {
+      "front": "Immagini: gli animali selvatici",
+      "back": {
+        "es": "Animales salvajes con su artículo.",
+        "en": "Wild animals with their article."
+      },
+      "image": "img/it-a1-animali-selvatici.png"
+    },
+    {
+      "front": "Immagini: i vestiti",
+      "back": {
+        "es": "La ropa y los complementos con su artículo.",
+        "en": "Clothes and accessories with their article."
+      },
+      "image": "img/it-a1-i-vestiti.png"
+    },
+    {
+      "front": "Immagini: in casa",
+      "back": {
+        "es": "Objetos y muebles de la casa con su artículo.",
+        "en": "Household objects and furniture with their article."
+      },
+      "image": "img/it-a1-in-casa.png"
+    },
+    {
+      "front": "Immagini: in classe",
+      "back": {
+        "es": "Material de clase con su artículo.",
+        "en": "Classroom items with their article."
+      },
+      "image": "img/it-a1-in-classe.png"
+    },
+    {
+      "front": "Immagini: i mezzi di trasporto",
+      "back": {
+        "es": "Medios de transporte con su artículo.",
+        "en": "Means of transport with their article."
+      },
+      "image": "img/it-a1-i-mezzi.png"
+    },
+    {
+      "front": "Immagini: il tempo",
+      "back": {
+        "es": "El tiempo atmosférico: sol, lluvia, nieve, viento…",
+        "en": "The weather: sun, rain, snow, wind…"
+      },
+      "image": "img/it-a1-il-tempo.png"
+    },
+    {
+      "front": "Immagini: i mestieri",
+      "back": {
+        "es": "Profesiones comunes con su artículo.",
+        "en": "Common jobs with their article."
+      },
+      "image": "img/it-a1-i-mestieri.png"
+    }
+  ]
+}

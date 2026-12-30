@@ -1,0 +1,257 @@
+{
+  "id": "pt-a1-frases",
+  "language": "pt",
+  "level": "A1",
+  "title": {
+    "es": "Portugués A1: primeras frases",
+    "en": "Portuguese A1: first phrases"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "olá",
+      "back": {
+        "es": "hola",
+        "en": "hello"
+      }
+    },
+    {
+      "front": "bom dia",
+      "back": {
+        "es": "buenos días",
+        "en": "good morning"
+      }
+    },
+    {
+      "front": "boa tarde",
+      "back": {
+        "es": "buenas tardes",
+        "en": "good afternoon"
+      }
+    },
+    {
+      "front": "boa noite",
+      "back": {
+        "es": "buenas noches",
+        "en": "good evening / good night"
+      }
+    },
+    {
+      "front": "adeus",
+      "back": {
+        "es": "adiós",
+        "en": "goodbye"
+      }
+    },
+    {
+      "front": "tchau",
+      "back": {
+        "es": "chao",
+        "en": "bye"
+      }
+    },
+    {
+      "front": "até logo",
+      "back": {
+        "es": "hasta luego",
+        "en": "see you later"
+      }
+    },
+    {
+      "front": "até amanhã",
+      "back": {
+        "es": "hasta mañana",
+        "en": "see you tomorrow"
+      }
+    },
+    {
+      "front": "obrigado",
+      "back": {
+        "es": "gracias (dicho por un hombre)",
+        "en": "thank you (said by a man)"
+      }
+    },
+    {
+      "front": "obrigada",
+      "back": {
+        "es": "gracias (dicho por una mujer)",
+        "en": "thank you (said by a woman)"
+      }
+    },
+    {
+      "front": "de nada",
+      "back": {
+        "es": "de nada",
+        "en": "you're welcome"
+      }
+    },
+    {
+      "front": "por favor",
+      "back": {
+        "es": "por favor",
+        "en": "please"
+      }
+    },
+    {
+      "front": "desculpe",
+      "back": {
+        "es": "perdone",
+        "en": "excuse me / sorry"
+      }
+    },
+    {
+      "front": "sim",
+      "back": {
+        "es": "sí",
+        "en": "yes"
+      }
+    },
+    {
+      "front": "não",
+      "back": {
+        "es": "no",
+        "en": "no"
+      }
+    },
+    {
+      "front": "como está?",
+      "back": {
+        "es": "¿cómo está?",
+        "en": "how are you? (formal)"
+      }
+    },
+    {
+      "front": "tudo bem?",
+      "back": {
+        "es": "¿todo bien?",
+        "en": "all good?"
+      }
+    },
+    {
+      "front": "estou bem",
+      "back": {
+        "es": "estoy bien",
+        "en": "I'm fine"
+      }
+    },
+    {
+      "front": "chamo-me…",
+      "back": {
+        "es": "me llamo…",
+        "en": "my name is…"
+      }
+    },
+    {
+      "front": "como se chama?",
+      "back": {
+        "es": "¿cómo se llama?",
+        "en": "what's your name?"
+      }
+    },
+    {
+      "front": "muito prazer",
+      "back": {
+        "es": "mucho gusto",
+        "en": "nice to meet you"
+      }
+    },
+    {
+      "front": "sou espanhol",
+      "back": {
+        "es": "soy español",
+        "en": "I am Spanish"
+      }
+    },
+    {
+      "front": "moro em…",
+      "back": {
+        "es": "vivo en…",
+        "en": "I live in…"
+      }
+    },
+    {
+      "front": "não percebo",
+      "back": {
+        "es": "no entiendo",
+        "en": "I don't understand"
+      }
+    },
+    {
+      "front": "não sei",
+      "back": {
+        "es": "no sé",
+        "en": "I don't know"
+      }
+    },
+    {
+      "front": "fala inglês?",
+      "back": {
+        "es": "¿habla inglés?",
+        "en": "do you speak English?"
+      }
+    },
+    {
+      "front": "mais devagar, por favor",
+      "back": {
+        "es": "más despacio, por favor",
+        "en": "more slowly, please"
+      }
+    },
+    {
+      "front": "pode repetir?",
+      "back": {
+        "es": "¿puede repetir?",
+        "en": "can you repeat?"
+      }
+    },
+    {
+      "front": "onde fica a casa de banho?",
+      "back": {
+        "es": "¿dónde está el baño?",
+        "en": "where is the toilet?"
+      }
+    },
+    {
+      "front": "quanto custa?",
+      "back": {
+        "es": "¿cuánto cuesta?",
+        "en": "how much is it?"
+      }
+    },
+    {
+      "front": "a conta, por favor",
+      "back": {
+        "es": "la cuenta, por favor",
+        "en": "the bill, please"
+      }
+    },
+    {
+      "front": "saúde!",
+      "back": {
+        "es": "¡salud!",
+        "en": "cheers!"
+      }
+    },
+    {
+      "front": "bom apetite!",
+      "back": {
+        "es": "¡buen provecho!",
+        "en": "enjoy your meal!"
+      }
+    },
+    {
+      "front": "boa sorte!",
+      "back": {
+        "es": "¡buena suerte!",
+        "en": "good luck!"
+      }
+    },
+    {
+      "front": "boa viagem!",
+      "back": {
+        "es": "¡buen viaje!",
+        "en": "have a good trip!"
+      }
+    }
+  ]
+}

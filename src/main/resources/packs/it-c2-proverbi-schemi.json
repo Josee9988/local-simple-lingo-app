@@ -1,0 +1,92 @@
+{
+  "id": "it-c2-proverbi-schemi",
+  "language": "it",
+  "level": "C2",
+  "title": {
+    "es": "Italiano C2: Proverbios por temas",
+    "en": "Italian C2: Proverbs by theme"
+  },
+  "about": "Original pictures drawn for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Proverbi: il tempo e la pazienza",
+      "back": {
+        "es": "Proverbios sobre el tiempo y la paciencia: chi la dura la vince, Roma non fu fatta in un giorno, la fretta è cattiva consigliera…",
+        "en": "Proverbs about time and patience: chi la dura la vince, Roma non fu fatta in un giorno, la fretta è cattiva consigliera…"
+      },
+      "image": "img/it-c2-proverbi-tempo.png"
+    },
+    {
+      "front": "Proverbi: gli amici e la famiglia",
+      "back": {
+        "es": "Proverbios sobre amigos y familia: dimmi con chi vai…, tale padre tale figlio, l’unione fa la forza…",
+        "en": "Proverbs about friends and family: dimmi con chi vai…, tale padre tale figlio, l’unione fa la forza…"
+      },
+      "image": "img/it-c2-proverbi-amici.png"
+    },
+    {
+      "front": "Proverbi: il lavoro e i soldi",
+      "back": {
+        "es": "Proverbios sobre trabajo y dinero: chi fa da sé fa per tre, chi non risica non rosica, il troppo stroppia…",
+        "en": "Proverbs about work and money: chi fa da sé fa per tre, chi non risica non rosica, il troppo stroppia…"
+      },
+      "image": "img/it-c2-proverbi-lavoro.png"
+    },
+    {
+      "front": "Proverbi: l’apparenza e la verità",
+      "back": {
+        "es": "Proverbios sobre apariencia y verdad: l’apparenza inganna, le bugie hanno le gambe corte, la verità viene sempre a galla…",
+        "en": "Proverbs about appearances and truth: l’apparenza inganna, le bugie hanno le gambe corte, la verità viene sempre a galla…"
+      },
+      "image": "img/it-c2-proverbi-apparenza.png"
+    },
+    {
+      "front": "Proverbi: gli animali",
+      "back": {
+        "es": "Proverbios con animales: quando il gatto non c’è i topi ballano, gallina vecchia fa buon brodo, una rondine non fa primavera…",
+        "en": "Proverbs with animals: quando il gatto non c’è i topi ballano, gallina vecchia fa buon brodo, una rondine non fa primavera…"
+      },
+      "image": "img/it-c2-proverbi-animali.png"
+    },
+    {
+      "front": "Proverbi: il cibo e il vino",
+      "back": {
+        "es": "Proverbios sobre comida y vino: a tavola non s’invecchia, l’appetito vien mangiando, in vino veritas, troppi cuochi…",
+        "en": "Proverbs about food and wine: a tavola non s’invecchia, l’appetito vien mangiando, in vino veritas, troppi cuochi…"
+      },
+      "image": "img/it-c2-proverbi-cibo.png"
+    },
+    {
+      "front": "Proverbi: la fortuna e le difficoltà",
+      "back": {
+        "es": "Proverbios sobre fortuna y dificultades: la fortuna aiuta gli audaci, sbagliando s’impara, dopo la tempesta viene il sereno…",
+        "en": "Proverbs about luck and hardship: la fortuna aiuta gli audaci, sbagliando s’impara, dopo la tempesta viene il sereno…"
+      },
+      "image": "img/it-c2-proverbi-fortuna.png"
+    },
+    {
+      "front": "Proverbi: le parole e i fatti",
+      "back": {
+        "es": "Proverbios sobre palabras y hechos: le parole volano gli scritti restano, il silenzio è d’oro, a buon intenditor poche parole…",
+        "en": "Proverbs about words and deeds: le parole volano gli scritti restano, il silenzio è d’oro, a buon intenditor poche parole…"
+      },
+      "image": "img/it-c2-proverbi-parole.png"
+    },
+    {
+      "front": "Proverbi: la casa e i luoghi",
+      "back": {
+        "es": "Proverbios sobre la casa y los lugares: casa mia, l’erba del vicino, paese che vai usanza che trovi, tutte le strade portano a Roma…",
+        "en": "Proverbs about home and places: casa mia, l’erba del vicino, paese che vai usanza che trovi, tutte le strade portano a Roma…"
+      },
+      "image": "img/it-c2-proverbi-casa.png"
+    },
+    {
+      "front": "Proverbi: l’esperienza e la saggezza",
+      "back": {
+        "es": "Proverbios sobre experiencia y sabiduría: la pratica val più della grammatica, impara l’arte e mettila da parte, fidarsi è bene…",
+        "en": "Proverbs about experience and wisdom: la pratica val più della grammatica, impara l’arte e mettila da parte, fidarsi è bene…"
+      },
+      "image": "img/it-c2-proverbi-saggezza.png"
+    }
+  ]
+}

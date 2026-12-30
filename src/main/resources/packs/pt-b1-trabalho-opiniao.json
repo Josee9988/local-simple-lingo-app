@@ -1,0 +1,306 @@
+{
+  "id": "pt-b1-trabalho-opiniao",
+  "language": "pt",
+  "level": "B1",
+  "title": {
+    "es": "Portugués B1: trabajo y opiniones",
+    "en": "Portuguese B1: work and opinions"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "o trabalho",
+      "back": {
+        "es": "el trabajo",
+        "en": "work"
+      }
+    },
+    {
+      "front": "a empresa",
+      "back": {
+        "es": "la empresa",
+        "en": "company"
+      }
+    },
+    {
+      "front": "a entrevista",
+      "back": {
+        "es": "la entrevista",
+        "en": "interview"
+      }
+    },
+    {
+      "front": "o ordenado",
+      "back": {
+        "es": "el sueldo (Portugal)",
+        "en": "salary (Portugal)"
+      }
+    },
+    {
+      "front": "o contrato",
+      "back": {
+        "es": "el contrato",
+        "en": "contract"
+      }
+    },
+    {
+      "front": "o chefe",
+      "back": {
+        "es": "el jefe",
+        "en": "boss"
+      }
+    },
+    {
+      "front": "a reunião",
+      "back": {
+        "es": "la reunión",
+        "en": "meeting"
+      }
+    },
+    {
+      "front": "o prazo",
+      "back": {
+        "es": "el plazo",
+        "en": "deadline"
+      }
+    },
+    {
+      "front": "a experiência",
+      "back": {
+        "es": "la experiencia",
+        "en": "experience"
+      }
+    },
+    {
+      "front": "contratar",
+      "back": {
+        "es": "contratar",
+        "en": "to hire"
+      }
+    },
+    {
+      "front": "demitir-se",
+      "back": {
+        "es": "dimitir",
+        "en": "to resign"
+      }
+    },
+    {
+      "front": "ganhar",
+      "back": {
+        "es": "ganar",
+        "en": "to earn / to win"
+      }
+    },
+    {
+      "front": "o projeto",
+      "back": {
+        "es": "el proyecto",
+        "en": "project"
+      }
+    },
+    {
+      "front": "o cliente",
+      "back": {
+        "es": "el cliente",
+        "en": "client"
+      }
+    },
+    {
+      "front": "as férias",
+      "back": {
+        "es": "las vacaciones",
+        "en": "holiday"
+      }
+    },
+    {
+      "front": "o desemprego",
+      "back": {
+        "es": "el paro",
+        "en": "unemployment"
+      }
+    },
+    {
+      "front": "a universidade",
+      "back": {
+        "es": "la universidad",
+        "en": "university"
+      }
+    },
+    {
+      "front": "o exame",
+      "back": {
+        "es": "el examen",
+        "en": "exam"
+      }
+    },
+    {
+      "front": "ensinar",
+      "back": {
+        "es": "enseñar",
+        "en": "to teach"
+      }
+    },
+    {
+      "front": "mas",
+      "back": {
+        "es": "pero",
+        "en": "but"
+      }
+    },
+    {
+      "front": "no entanto",
+      "back": {
+        "es": "sin embargo",
+        "en": "however"
+      }
+    },
+    {
+      "front": "portanto",
+      "back": {
+        "es": "por lo tanto",
+        "en": "therefore"
+      }
+    },
+    {
+      "front": "além disso",
+      "back": {
+        "es": "además",
+        "en": "moreover"
+      }
+    },
+    {
+      "front": "de facto",
+      "back": {
+        "es": "de hecho",
+        "en": "in fact"
+      }
+    },
+    {
+      "front": "infelizmente",
+      "back": {
+        "es": "por desgracia",
+        "en": "unfortunately"
+      }
+    },
+    {
+      "front": "felizmente",
+      "back": {
+        "es": "por suerte",
+        "en": "fortunately"
+      }
+    },
+    {
+      "front": "talvez",
+      "back": {
+        "es": "quizás",
+        "en": "maybe"
+      }
+    },
+    {
+      "front": "provavelmente",
+      "back": {
+        "es": "probablemente",
+        "en": "probably"
+      }
+    },
+    {
+      "front": "normalmente",
+      "back": {
+        "es": "normalmente",
+        "en": "usually"
+      }
+    },
+    {
+      "front": "sobretudo",
+      "back": {
+        "es": "sobre todo",
+        "en": "above all"
+      }
+    },
+    {
+      "front": "ou seja",
+      "back": {
+        "es": "es decir",
+        "en": "that is"
+      }
+    },
+    {
+      "front": "por exemplo",
+      "back": {
+        "es": "por ejemplo",
+        "en": "for example"
+      }
+    },
+    {
+      "front": "na minha opinião",
+      "back": {
+        "es": "en mi opinión",
+        "en": "in my opinion"
+      }
+    },
+    {
+      "front": "acho que",
+      "back": {
+        "es": "creo que",
+        "en": "I think that"
+      }
+    },
+    {
+      "front": "depende",
+      "back": {
+        "es": "depende",
+        "en": "it depends"
+      }
+    },
+    {
+      "front": "na verdade",
+      "back": {
+        "es": "en realidad",
+        "en": "actually"
+      }
+    },
+    {
+      "front": "primeiro",
+      "back": {
+        "es": "primero",
+        "en": "first"
+      }
+    },
+    {
+      "front": "finalmente",
+      "back": {
+        "es": "por fin",
+        "en": "finally"
+      }
+    },
+    {
+      "front": "embora",
+      "back": {
+        "es": "aunque",
+        "en": "although"
+      }
+    },
+    {
+      "front": "enquanto",
+      "back": {
+        "es": "mientras",
+        "en": "while"
+      }
+    },
+    {
+      "front": "porque",
+      "back": {
+        "es": "porque",
+        "en": "because"
+      }
+    },
+    {
+      "front": "para que",
+      "back": {
+        "es": "para que",
+        "en": "so that"
+      }
+    }
+  ]
+}

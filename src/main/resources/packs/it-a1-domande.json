@@ -1,0 +1,264 @@
+{
+  "id": "it-a1-domande",
+  "language": "it",
+  "level": "A1",
+  "title": {
+    "es": "Italiano A1: Preguntas, pronombres y palabras de enlace",
+    "en": "Italian A1: Questions, pronouns and little words"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "chi",
+      "back": {
+        "es": "quién",
+        "en": "who"
+      }
+    },
+    {
+      "front": "che cosa",
+      "back": {
+        "es": "qué",
+        "en": "what"
+      }
+    },
+    {
+      "front": "dove",
+      "back": {
+        "es": "dónde",
+        "en": "where"
+      }
+    },
+    {
+      "front": "quando",
+      "back": {
+        "es": "cuándo",
+        "en": "when"
+      }
+    },
+    {
+      "front": "perché",
+      "back": {
+        "es": "por qué / porque",
+        "en": "why / because"
+      }
+    },
+    {
+      "front": "come",
+      "back": {
+        "es": "cómo",
+        "en": "how"
+      }
+    },
+    {
+      "front": "quanto",
+      "back": {
+        "es": "cuánto",
+        "en": "how much"
+      }
+    },
+    {
+      "front": "quale",
+      "back": {
+        "es": "cuál",
+        "en": "which"
+      }
+    },
+    {
+      "front": "io",
+      "back": {
+        "es": "yo",
+        "en": "I"
+      }
+    },
+    {
+      "front": "tu",
+      "back": {
+        "es": "tú",
+        "en": "you"
+      }
+    },
+    {
+      "front": "lui",
+      "back": {
+        "es": "él",
+        "en": "he"
+      }
+    },
+    {
+      "front": "lei",
+      "back": {
+        "es": "ella",
+        "en": "she"
+      }
+    },
+    {
+      "front": "noi",
+      "back": {
+        "es": "nosotros",
+        "en": "we"
+      }
+    },
+    {
+      "front": "voi",
+      "back": {
+        "es": "vosotros",
+        "en": "you (plural)"
+      }
+    },
+    {
+      "front": "loro",
+      "back": {
+        "es": "ellos",
+        "en": "they"
+      }
+    },
+    {
+      "front": "mio",
+      "back": {
+        "es": "mi / mío",
+        "en": "my / mine"
+      }
+    },
+    {
+      "front": "tuo",
+      "back": {
+        "es": "tu / tuyo",
+        "en": "your / yours"
+      }
+    },
+    {
+      "front": "questo",
+      "back": {
+        "es": "este",
+        "en": "this"
+      }
+    },
+    {
+      "front": "quello",
+      "back": {
+        "es": "aquel",
+        "en": "that"
+      }
+    },
+    {
+      "front": "qui",
+      "back": {
+        "es": "aquí",
+        "en": "here"
+      }
+    },
+    {
+      "front": "là",
+      "back": {
+        "es": "allí",
+        "en": "there"
+      }
+    },
+    {
+      "front": "con",
+      "back": {
+        "es": "con",
+        "en": "with"
+      }
+    },
+    {
+      "front": "senza",
+      "back": {
+        "es": "sin",
+        "en": "without"
+      }
+    },
+    {
+      "front": "per",
+      "back": {
+        "es": "para / por",
+        "en": "for"
+      }
+    },
+    {
+      "front": "di",
+      "back": {
+        "es": "de",
+        "en": "of"
+      }
+    },
+    {
+      "front": "in",
+      "back": {
+        "es": "en",
+        "en": "in"
+      }
+    },
+    {
+      "front": "su",
+      "back": {
+        "es": "sobre",
+        "en": "on"
+      }
+    },
+    {
+      "front": "sotto",
+      "back": {
+        "es": "debajo",
+        "en": "under"
+      }
+    },
+    {
+      "front": "vicino",
+      "back": {
+        "es": "cerca",
+        "en": "near"
+      }
+    },
+    {
+      "front": "lontano",
+      "back": {
+        "es": "lejos",
+        "en": "far"
+      }
+    },
+    {
+      "front": "ma",
+      "back": {
+        "es": "pero",
+        "en": "but"
+      }
+    },
+    {
+      "front": "anche",
+      "back": {
+        "es": "también",
+        "en": "also"
+      }
+    },
+    {
+      "front": "molto",
+      "back": {
+        "es": "mucho",
+        "en": "very / a lot"
+      }
+    },
+    {
+      "front": "poco",
+      "back": {
+        "es": "poco",
+        "en": "little"
+      }
+    },
+    {
+      "front": "tutto",
+      "back": {
+        "es": "todo",
+        "en": "everything"
+      }
+    },
+    {
+      "front": "niente",
+      "back": {
+        "es": "nada",
+        "en": "nothing"
+      }
+    }
+  ]
+}

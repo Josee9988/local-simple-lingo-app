@@ -1,0 +1,246 @@
+{
+  "id": "en-a1-phrases",
+  "language": "en",
+  "level": "A1",
+  "title": {
+    "es": "Inglés A1: primeras frases",
+    "en": "English A1: first phrases"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "hello",
+      "back": {
+        "es": "hola"
+      }
+    },
+    {
+      "front": "good morning",
+      "back": {
+        "es": "buenos días"
+      }
+    },
+    {
+      "front": "good afternoon",
+      "back": {
+        "es": "buenas tardes"
+      }
+    },
+    {
+      "front": "good evening",
+      "back": {
+        "es": "buenas tardes / noches (al llegar)"
+      }
+    },
+    {
+      "front": "good night",
+      "back": {
+        "es": "buenas noches (al despedirse)"
+      }
+    },
+    {
+      "front": "goodbye",
+      "back": {
+        "es": "adiós"
+      }
+    },
+    {
+      "front": "see you later",
+      "back": {
+        "es": "hasta luego"
+      }
+    },
+    {
+      "front": "see you tomorrow",
+      "back": {
+        "es": "hasta mañana"
+      }
+    },
+    {
+      "front": "thank you",
+      "back": {
+        "es": "gracias"
+      }
+    },
+    {
+      "front": "thanks a lot",
+      "back": {
+        "es": "muchas gracias"
+      }
+    },
+    {
+      "front": "you're welcome",
+      "back": {
+        "es": "de nada"
+      }
+    },
+    {
+      "front": "please",
+      "back": {
+        "es": "por favor"
+      }
+    },
+    {
+      "front": "excuse me",
+      "back": {
+        "es": "disculpe / perdone"
+      }
+    },
+    {
+      "front": "sorry",
+      "back": {
+        "es": "lo siento / perdón"
+      }
+    },
+    {
+      "front": "yes",
+      "back": {
+        "es": "sí"
+      }
+    },
+    {
+      "front": "no",
+      "back": {
+        "es": "no"
+      }
+    },
+    {
+      "front": "how are you?",
+      "back": {
+        "es": "¿cómo estás?"
+      }
+    },
+    {
+      "front": "I'm fine, thanks",
+      "back": {
+        "es": "estoy bien, gracias"
+      }
+    },
+    {
+      "front": "my name is…",
+      "back": {
+        "es": "me llamo…"
+      }
+    },
+    {
+      "front": "what's your name?",
+      "back": {
+        "es": "¿cómo te llamas?"
+      }
+    },
+    {
+      "front": "nice to meet you",
+      "back": {
+        "es": "encantado de conocerte"
+      }
+    },
+    {
+      "front": "I'm from Spain",
+      "back": {
+        "es": "soy de España"
+      }
+    },
+    {
+      "front": "I live in…",
+      "back": {
+        "es": "vivo en…"
+      }
+    },
+    {
+      "front": "I don't understand",
+      "back": {
+        "es": "no entiendo"
+      }
+    },
+    {
+      "front": "I don't know",
+      "back": {
+        "es": "no lo sé"
+      }
+    },
+    {
+      "front": "do you speak Spanish?",
+      "back": {
+        "es": "¿hablas español?"
+      }
+    },
+    {
+      "front": "could you speak more slowly?",
+      "back": {
+        "es": "¿podrías hablar más despacio?"
+      }
+    },
+    {
+      "front": "could you repeat that?",
+      "back": {
+        "es": "¿podrías repetirlo?"
+      }
+    },
+    {
+      "front": "where is the toilet?",
+      "back": {
+        "es": "¿dónde está el baño?"
+      }
+    },
+    {
+      "front": "how much is it?",
+      "back": {
+        "es": "¿cuánto cuesta?"
+      }
+    },
+    {
+      "front": "the bill, please",
+      "back": {
+        "es": "la cuenta, por favor"
+      }
+    },
+    {
+      "front": "cheers!",
+      "back": {
+        "es": "¡salud!"
+      }
+    },
+    {
+      "front": "enjoy your meal",
+      "back": {
+        "es": "buen provecho"
+      }
+    },
+    {
+      "front": "good luck!",
+      "back": {
+        "es": "¡buena suerte!"
+      }
+    },
+    {
+      "front": "have a nice trip",
+      "back": {
+        "es": "buen viaje"
+      }
+    },
+    {
+      "front": "I'm sorry, I'm late",
+      "back": {
+        "es": "perdón, llego tarde"
+      }
+    },
+    {
+      "front": "can you help me?",
+      "back": {
+        "es": "¿puedes ayudarme?"
+      }
+    },
+    {
+      "front": "I'd like…",
+      "back": {
+        "es": "quisiera…"
+      }
+    },
+    {
+      "front": "what time is it?",
+      "back": {
+        "es": "¿qué hora es?"
+      }
+    }
+  ]
+}

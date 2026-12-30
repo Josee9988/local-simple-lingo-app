@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="SimpleLingo">
+  <rect width="512" height="512" rx="116" fill="#1c2452"/>
+  <g transform="translate(183.6 256) scale(0.7)"><path d="M66 -66A66 66 0 1 0 0 0" fill="none" stroke="#ff5a4d" stroke-width="58"/><path d="M0 0A66 66 0 1 1 -66 66" fill="none" stroke="#fff1d6" stroke-width="58"/></g>
+  <g transform="translate(328.4 256) scale(0.7)"><path d="M-40 -161V66" fill="none" stroke="#ff5a4d" stroke-width="58"/><path d="M-40 66A66 66 0 0 0 26 132H95" fill="none" stroke="#fff1d6" stroke-width="58"/></g>
+</svg>

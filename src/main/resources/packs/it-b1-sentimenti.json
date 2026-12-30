@@ -1,0 +1,299 @@
+{
+  "id": "it-b1-sentimenti",
+  "language": "it",
+  "level": "B1",
+  "title": {
+    "es": "Italiano B1: Sentimientos y carácter",
+    "en": "Italian B1: Feelings and personality"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "la gioia",
+      "back": {
+        "es": "la alegría",
+        "en": "joy"
+      }
+    },
+    {
+      "front": "la paura",
+      "back": {
+        "es": "el miedo",
+        "en": "fear"
+      }
+    },
+    {
+      "front": "la rabbia",
+      "back": {
+        "es": "la rabia",
+        "en": "anger"
+      }
+    },
+    {
+      "front": "la speranza",
+      "back": {
+        "es": "la esperanza",
+        "en": "hope"
+      }
+    },
+    {
+      "front": "la delusione",
+      "back": {
+        "es": "la decepción",
+        "en": "disappointment"
+      }
+    },
+    {
+      "front": "la sorpresa",
+      "back": {
+        "es": "la sorpresa",
+        "en": "surprise"
+      }
+    },
+    {
+      "front": "la vergogna",
+      "back": {
+        "es": "la vergüenza",
+        "en": "shame / embarrassment"
+      }
+    },
+    {
+      "front": "l'ansia",
+      "back": {
+        "es": "la ansiedad",
+        "en": "anxiety"
+      }
+    },
+    {
+      "front": "la noia",
+      "back": {
+        "es": "el aburrimiento",
+        "en": "boredom"
+      }
+    },
+    {
+      "front": "la fiducia",
+      "back": {
+        "es": "la confianza",
+        "en": "trust"
+      }
+    },
+    {
+      "front": "l'orgoglio",
+      "back": {
+        "es": "el orgullo",
+        "en": "pride"
+      }
+    },
+    {
+      "front": "la gelosia",
+      "back": {
+        "es": "los celos",
+        "en": "jealousy"
+      }
+    },
+    {
+      "front": "la nostalgia",
+      "back": {
+        "es": "la nostalgia",
+        "en": "nostalgia"
+      }
+    },
+    {
+      "front": "arrabbiato",
+      "back": {
+        "es": "enfadado",
+        "en": "angry"
+      }
+    },
+    {
+      "front": "preoccupato",
+      "back": {
+        "es": "preocupado",
+        "en": "worried"
+      }
+    },
+    {
+      "front": "contento",
+      "back": {
+        "es": "contento",
+        "en": "pleased"
+      }
+    },
+    {
+      "front": "deluso",
+      "back": {
+        "es": "decepcionado",
+        "en": "disappointed"
+      }
+    },
+    {
+      "front": "sorpreso",
+      "back": {
+        "es": "sorprendido",
+        "en": "surprised"
+      }
+    },
+    {
+      "front": "annoiato",
+      "back": {
+        "es": "aburrido",
+        "en": "bored"
+      }
+    },
+    {
+      "front": "stufo",
+      "back": {
+        "es": "harto",
+        "en": "fed up"
+      }
+    },
+    {
+      "front": "nervoso",
+      "back": {
+        "es": "nervioso",
+        "en": "nervous"
+      }
+    },
+    {
+      "front": "tranquillo",
+      "back": {
+        "es": "tranquilo",
+        "en": "calm"
+      }
+    },
+    {
+      "front": "timido",
+      "back": {
+        "es": "tímido",
+        "en": "shy"
+      }
+    },
+    {
+      "front": "socievole",
+      "back": {
+        "es": "sociable",
+        "en": "sociable"
+      }
+    },
+    {
+      "front": "onesto",
+      "back": {
+        "es": "honesto",
+        "en": "honest"
+      }
+    },
+    {
+      "front": "paziente",
+      "back": {
+        "es": "paciente",
+        "en": "patient"
+      }
+    },
+    {
+      "front": "testardo",
+      "back": {
+        "es": "testarudo",
+        "en": "stubborn"
+      }
+    },
+    {
+      "front": "generoso",
+      "back": {
+        "es": "generoso",
+        "en": "generous"
+      }
+    },
+    {
+      "front": "pigro",
+      "back": {
+        "es": "perezoso",
+        "en": "lazy"
+      }
+    },
+    {
+      "front": "ottimista",
+      "back": {
+        "es": "optimista",
+        "en": "optimistic"
+      }
+    },
+    {
+      "front": "pessimista",
+      "back": {
+        "es": "pesimista",
+        "en": "pessimistic"
+      }
+    },
+    {
+      "front": "sincero",
+      "back": {
+        "es": "sincero",
+        "en": "sincere"
+      }
+    },
+    {
+      "front": "affidabile",
+      "back": {
+        "es": "fiable",
+        "en": "reliable"
+      }
+    },
+    {
+      "front": "divertente",
+      "back": {
+        "es": "divertido",
+        "en": "funny"
+      }
+    },
+    {
+      "front": "preoccuparsi",
+      "back": {
+        "es": "preocuparse",
+        "en": "to worry"
+      }
+    },
+    {
+      "front": "arrabbiarsi",
+      "back": {
+        "es": "enfadarse",
+        "en": "to get angry"
+      }
+    },
+    {
+      "front": "sorridere",
+      "back": {
+        "es": "sonreír",
+        "en": "to smile"
+      }
+    },
+    {
+      "front": "piangere",
+      "back": {
+        "es": "llorar",
+        "en": "to cry"
+      }
+    },
+    {
+      "front": "ridere",
+      "back": {
+        "es": "reír",
+        "en": "to laugh"
+      }
+    },
+    {
+      "front": "fidarsi",
+      "back": {
+        "es": "fiarse",
+        "en": "to trust"
+      }
+    },
+    {
+      "front": "mancare",
+      "back": {
+        "es": "echar de menos / faltar",
+        "en": "to miss / to lack"
+      }
+    }
+  ]
+}

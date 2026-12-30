@@ -1,0 +1,292 @@
+{
+  "id": "it-b2-sfumature",
+  "language": "it",
+  "level": "B2",
+  "title": {
+    "es": "Italiano B2: Matices y vocabulario avanzado",
+    "en": "Italian B2: Nuances and advanced vocabulary"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "affrontare",
+      "back": {
+        "es": "afrontar",
+        "en": "to face / to tackle"
+      }
+    },
+    {
+      "front": "raggiungere",
+      "back": {
+        "es": "alcanzar",
+        "en": "to reach"
+      }
+    },
+    {
+      "front": "sviluppare",
+      "back": {
+        "es": "desarrollar",
+        "en": "to develop"
+      }
+    },
+    {
+      "front": "ottenere",
+      "back": {
+        "es": "conseguir",
+        "en": "to obtain"
+      }
+    },
+    {
+      "front": "rendersi conto",
+      "back": {
+        "es": "darse cuenta",
+        "en": "to realise"
+      }
+    },
+    {
+      "front": "accorgersi",
+      "back": {
+        "es": "darse cuenta / percatarse",
+        "en": "to notice"
+      }
+    },
+    {
+      "front": "trattarsi di",
+      "back": {
+        "es": "tratarse de",
+        "en": "to be about"
+      }
+    },
+    {
+      "front": "tenere conto di",
+      "back": {
+        "es": "tener en cuenta",
+        "en": "to take into account"
+      }
+    },
+    {
+      "front": "mettere in discussione",
+      "back": {
+        "es": "cuestionar",
+        "en": "to call into question"
+      }
+    },
+    {
+      "front": "tirare fuori",
+      "back": {
+        "es": "sacar",
+        "en": "to take out"
+      }
+    },
+    {
+      "front": "cavarsela",
+      "back": {
+        "es": "arreglárselas",
+        "en": "to manage / to get by"
+      }
+    },
+    {
+      "front": "farcela",
+      "back": {
+        "es": "lograrlo",
+        "en": "to make it"
+      }
+    },
+    {
+      "front": "lasciar perdere",
+      "back": {
+        "es": "dejarlo estar",
+        "en": "to let it go"
+      }
+    },
+    {
+      "front": "darsi da fare",
+      "back": {
+        "es": "esforzarse / ponerse manos a la obra",
+        "en": "to get busy"
+      }
+    },
+    {
+      "front": "rimandare",
+      "back": {
+        "es": "aplazar",
+        "en": "to postpone"
+      }
+    },
+    {
+      "front": "rinunciare",
+      "back": {
+        "es": "renunciar",
+        "en": "to give up"
+      }
+    },
+    {
+      "front": "approfittare",
+      "back": {
+        "es": "aprovecharse",
+        "en": "to take advantage"
+      }
+    },
+    {
+      "front": "sfruttare",
+      "back": {
+        "es": "aprovechar / explotar",
+        "en": "to exploit / to make the most of"
+      }
+    },
+    {
+      "front": "dimostrare",
+      "back": {
+        "es": "demostrar",
+        "en": "to prove / to show"
+      }
+    },
+    {
+      "front": "sottolineare",
+      "back": {
+        "es": "subrayar",
+        "en": "to underline"
+      }
+    },
+    {
+      "front": "suggerire",
+      "back": {
+        "es": "sugerir",
+        "en": "to suggest"
+      }
+    },
+    {
+      "front": "sostenere",
+      "back": {
+        "es": "sostener / afirmar",
+        "en": "to support / to claim"
+      }
+    },
+    {
+      "front": "ammettere",
+      "back": {
+        "es": "admitir",
+        "en": "to admit"
+      }
+    },
+    {
+      "front": "negare",
+      "back": {
+        "es": "negar",
+        "en": "to deny"
+      }
+    },
+    {
+      "front": "l'atteggiamento",
+      "back": {
+        "es": "la actitud",
+        "en": "attitude"
+      }
+    },
+    {
+      "front": "il comportamento",
+      "back": {
+        "es": "el comportamiento",
+        "en": "behaviour"
+      }
+    },
+    {
+      "front": "l'impegno",
+      "back": {
+        "es": "el compromiso / el esfuerzo",
+        "en": "commitment"
+      }
+    },
+    {
+      "front": "la fatica",
+      "back": {
+        "es": "el esfuerzo / el cansancio",
+        "en": "effort / toil"
+      }
+    },
+    {
+      "front": "la sfida",
+      "back": {
+        "es": "el desafío",
+        "en": "challenge"
+      }
+    },
+    {
+      "front": "il traguardo",
+      "back": {
+        "es": "la meta",
+        "en": "milestone"
+      }
+    },
+    {
+      "front": "l'ostacolo",
+      "back": {
+        "es": "el obstáculo",
+        "en": "obstacle"
+      }
+    },
+    {
+      "front": "la fiducia in sé stessi",
+      "back": {
+        "es": "la confianza en uno mismo",
+        "en": "self-confidence"
+      }
+    },
+    {
+      "front": "sebbene",
+      "back": {
+        "es": "aunque / si bien",
+        "en": "although"
+      }
+    },
+    {
+      "front": "a meno che",
+      "back": {
+        "es": "a menos que",
+        "en": "unless"
+      }
+    },
+    {
+      "front": "purché",
+      "back": {
+        "es": "siempre que",
+        "en": "provided that"
+      }
+    },
+    {
+      "front": "benché",
+      "back": {
+        "es": "aunque",
+        "en": "although"
+      }
+    },
+    {
+      "front": "nel frattempo",
+      "back": {
+        "es": "mientras tanto",
+        "en": "meanwhile"
+      }
+    },
+    {
+      "front": "a lungo andare",
+      "back": {
+        "es": "a la larga",
+        "en": "in the long run"
+      }
+    },
+    {
+      "front": "di fatto",
+      "back": {
+        "es": "de hecho",
+        "en": "in fact"
+      }
+    },
+    {
+      "front": "in compenso",
+      "back": {
+        "es": "en compensación",
+        "en": "on the other hand / in return"
+      }
+    }
+  ]
+}

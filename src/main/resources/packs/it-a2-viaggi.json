@@ -1,0 +1,299 @@
+{
+  "id": "it-a2-viaggi",
+  "language": "it",
+  "level": "A2",
+  "title": {
+    "es": "Italiano A2: Viajes y transporte",
+    "en": "Italian A2: Travel and transport"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "il viaggio",
+      "back": {
+        "es": "el viaje",
+        "en": "trip"
+      }
+    },
+    {
+      "front": "la valigia",
+      "back": {
+        "es": "la maleta",
+        "en": "suitcase"
+      }
+    },
+    {
+      "front": "il biglietto",
+      "back": {
+        "es": "el billete",
+        "en": "ticket"
+      }
+    },
+    {
+      "front": "il treno",
+      "back": {
+        "es": "el tren",
+        "en": "train"
+      }
+    },
+    {
+      "front": "la stazione",
+      "back": {
+        "es": "la estación",
+        "en": "station"
+      }
+    },
+    {
+      "front": "l'autobus",
+      "back": {
+        "es": "el autobús",
+        "en": "bus"
+      }
+    },
+    {
+      "front": "la fermata",
+      "back": {
+        "es": "la parada",
+        "en": "stop"
+      }
+    },
+    {
+      "front": "l'aereo",
+      "back": {
+        "es": "el avión",
+        "en": "plane"
+      }
+    },
+    {
+      "front": "l'aeroporto",
+      "back": {
+        "es": "el aeropuerto",
+        "en": "airport"
+      }
+    },
+    {
+      "front": "il volo",
+      "back": {
+        "es": "el vuelo",
+        "en": "flight"
+      }
+    },
+    {
+      "front": "il binario",
+      "back": {
+        "es": "la vía / el andén",
+        "en": "platform"
+      }
+    },
+    {
+      "front": "la macchina",
+      "back": {
+        "es": "el coche",
+        "en": "car"
+      }
+    },
+    {
+      "front": "la bicicletta",
+      "back": {
+        "es": "la bicicleta",
+        "en": "bicycle"
+      }
+    },
+    {
+      "front": "il taxi",
+      "back": {
+        "es": "el taxi",
+        "en": "taxi"
+      }
+    },
+    {
+      "front": "la metropolitana",
+      "back": {
+        "es": "el metro",
+        "en": "underground"
+      }
+    },
+    {
+      "front": "la prenotazione",
+      "back": {
+        "es": "la reserva",
+        "en": "booking"
+      }
+    },
+    {
+      "front": "l'albergo",
+      "back": {
+        "es": "el hotel",
+        "en": "hotel"
+      }
+    },
+    {
+      "front": "la camera",
+      "back": {
+        "es": "la habitación (de hotel)",
+        "en": "room (hotel)"
+      }
+    },
+    {
+      "front": "il passaporto",
+      "back": {
+        "es": "el pasaporte",
+        "en": "passport"
+      }
+    },
+    {
+      "front": "la dogana",
+      "back": {
+        "es": "la aduana",
+        "en": "customs"
+      }
+    },
+    {
+      "front": "il ritardo",
+      "back": {
+        "es": "el retraso",
+        "en": "delay"
+      }
+    },
+    {
+      "front": "l'orario",
+      "back": {
+        "es": "el horario",
+        "en": "timetable"
+      }
+    },
+    {
+      "front": "la partenza",
+      "back": {
+        "es": "la salida",
+        "en": "departure"
+      }
+    },
+    {
+      "front": "l'arrivo",
+      "back": {
+        "es": "la llegada",
+        "en": "arrival"
+      }
+    },
+    {
+      "front": "partire",
+      "back": {
+        "es": "salir / partir",
+        "en": "to leave"
+      }
+    },
+    {
+      "front": "arrivare",
+      "back": {
+        "es": "llegar",
+        "en": "to arrive"
+      }
+    },
+    {
+      "front": "viaggiare",
+      "back": {
+        "es": "viajar",
+        "en": "to travel"
+      }
+    },
+    {
+      "front": "prenotare",
+      "back": {
+        "es": "reservar",
+        "en": "to book"
+      }
+    },
+    {
+      "front": "perdere",
+      "back": {
+        "es": "perder",
+        "en": "to lose / to miss"
+      }
+    },
+    {
+      "front": "scendere",
+      "back": {
+        "es": "bajar",
+        "en": "to get off"
+      }
+    },
+    {
+      "front": "salire",
+      "back": {
+        "es": "subir",
+        "en": "to get on / to go up"
+      }
+    },
+    {
+      "front": "l'uscita",
+      "back": {
+        "es": "la salida (puerta)",
+        "en": "exit"
+      }
+    },
+    {
+      "front": "l'ingresso",
+      "back": {
+        "es": "la entrada",
+        "en": "entrance"
+      }
+    },
+    {
+      "front": "la mappa",
+      "back": {
+        "es": "el mapa",
+        "en": "map"
+      }
+    },
+    {
+      "front": "la strada",
+      "back": {
+        "es": "la calle / la carretera",
+        "en": "road"
+      }
+    },
+    {
+      "front": "a destra",
+      "back": {
+        "es": "a la derecha",
+        "en": "to the right"
+      }
+    },
+    {
+      "front": "a sinistra",
+      "back": {
+        "es": "a la izquierda",
+        "en": "to the left"
+      }
+    },
+    {
+      "front": "sempre dritto",
+      "back": {
+        "es": "todo recto",
+        "en": "straight on"
+      }
+    },
+    {
+      "front": "la vacanza",
+      "back": {
+        "es": "las vacaciones",
+        "en": "holiday"
+      }
+    },
+    {
+      "front": "il mare",
+      "back": {
+        "es": "el mar",
+        "en": "sea"
+      }
+    },
+    {
+      "front": "la montagna",
+      "back": {
+        "es": "la montaña",
+        "en": "mountain"
+      }
+    }
+  ]
+}

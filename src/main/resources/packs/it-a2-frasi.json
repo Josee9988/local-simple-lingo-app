@@ -1,0 +1,285 @@
+{
+  "id": "it-a2-frasi",
+  "language": "it",
+  "level": "A2",
+  "title": {
+    "es": "Italiano A2: Frases para el día a día",
+    "en": "Italian A2: Everyday phrases"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "mi piace",
+      "back": {
+        "es": "me gusta",
+        "en": "I like it"
+      }
+    },
+    {
+      "front": "non mi piace",
+      "back": {
+        "es": "no me gusta",
+        "en": "I don't like it"
+      }
+    },
+    {
+      "front": "mi piacerebbe…",
+      "back": {
+        "es": "me gustaría…",
+        "en": "I would like…"
+      }
+    },
+    {
+      "front": "vorrei…",
+      "back": {
+        "es": "querría…",
+        "en": "I would like…"
+      }
+    },
+    {
+      "front": "posso?",
+      "back": {
+        "es": "¿puedo?",
+        "en": "may I?"
+      }
+    },
+    {
+      "front": "può ripetere?",
+      "back": {
+        "es": "¿puede repetir?",
+        "en": "can you repeat?"
+      }
+    },
+    {
+      "front": "come si dice…?",
+      "back": {
+        "es": "¿cómo se dice…?",
+        "en": "how do you say…?"
+      }
+    },
+    {
+      "front": "che cosa significa?",
+      "back": {
+        "es": "¿qué significa?",
+        "en": "what does it mean?"
+      }
+    },
+    {
+      "front": "come si scrive?",
+      "back": {
+        "es": "¿cómo se escribe?",
+        "en": "how do you spell it?"
+      }
+    },
+    {
+      "front": "parla inglese?",
+      "back": {
+        "es": "¿habla inglés?",
+        "en": "do you speak English?"
+      }
+    },
+    {
+      "front": "parlo un po' di italiano",
+      "back": {
+        "es": "hablo un poco de italiano",
+        "en": "I speak a little Italian"
+      }
+    },
+    {
+      "front": "non lo so",
+      "back": {
+        "es": "no lo sé",
+        "en": "I don't know"
+      }
+    },
+    {
+      "front": "non importa",
+      "back": {
+        "es": "no importa",
+        "en": "never mind"
+      }
+    },
+    {
+      "front": "va bene",
+      "back": {
+        "es": "vale / de acuerdo",
+        "en": "OK"
+      }
+    },
+    {
+      "front": "certo",
+      "back": {
+        "es": "claro",
+        "en": "of course"
+      }
+    },
+    {
+      "front": "magari",
+      "back": {
+        "es": "ojalá",
+        "en": "if only / maybe"
+      }
+    },
+    {
+      "front": "che peccato!",
+      "back": {
+        "es": "¡qué pena!",
+        "en": "what a pity!"
+      }
+    },
+    {
+      "front": "che bello!",
+      "back": {
+        "es": "¡qué bien!",
+        "en": "how nice!"
+      }
+    },
+    {
+      "front": "salute!",
+      "back": {
+        "es": "¡salud!",
+        "en": "cheers!"
+      }
+    },
+    {
+      "front": "buon appetito!",
+      "back": {
+        "es": "¡buen provecho!",
+        "en": "enjoy your meal!"
+      }
+    },
+    {
+      "front": "buon viaggio!",
+      "back": {
+        "es": "¡buen viaje!",
+        "en": "have a good trip!"
+      }
+    },
+    {
+      "front": "buona fortuna!",
+      "back": {
+        "es": "¡buena suerte!",
+        "en": "good luck!"
+      }
+    },
+    {
+      "front": "auguri!",
+      "back": {
+        "es": "¡felicidades!",
+        "en": "congratulations / best wishes"
+      }
+    },
+    {
+      "front": "a presto",
+      "back": {
+        "es": "hasta pronto",
+        "en": "see you soon"
+      }
+    },
+    {
+      "front": "ci vediamo",
+      "back": {
+        "es": "nos vemos",
+        "en": "see you"
+      }
+    },
+    {
+      "front": "a domani",
+      "back": {
+        "es": "hasta mañana",
+        "en": "see you tomorrow"
+      }
+    },
+    {
+      "front": "a dopo",
+      "back": {
+        "es": "hasta luego",
+        "en": "see you later"
+      }
+    },
+    {
+      "front": "scusa",
+      "back": {
+        "es": "perdona",
+        "en": "sorry (informal)"
+      }
+    },
+    {
+      "front": "non c'è problema",
+      "back": {
+        "es": "no hay problema",
+        "en": "no problem"
+      }
+    },
+    {
+      "front": "che ne pensi?",
+      "back": {
+        "es": "¿qué te parece?",
+        "en": "what do you think?"
+      }
+    },
+    {
+      "front": "sono d'accordo",
+      "back": {
+        "es": "estoy de acuerdo",
+        "en": "I agree"
+      }
+    },
+    {
+      "front": "non sono d'accordo",
+      "back": {
+        "es": "no estoy de acuerdo",
+        "en": "I disagree"
+      }
+    },
+    {
+      "front": "ho bisogno di…",
+      "back": {
+        "es": "necesito…",
+        "en": "I need…"
+      }
+    },
+    {
+      "front": "ho voglia di…",
+      "back": {
+        "es": "tengo ganas de…",
+        "en": "I feel like…"
+      }
+    },
+    {
+      "front": "non vedo l'ora",
+      "back": {
+        "es": "tengo muchas ganas / no veo la hora",
+        "en": "I can't wait"
+      }
+    },
+    {
+      "front": "mi manchi",
+      "back": {
+        "es": "te echo de menos",
+        "en": "I miss you"
+      }
+    },
+    {
+      "front": "fammi sapere",
+      "back": {
+        "es": "avísame",
+        "en": "let me know"
+      }
+    },
+    {
+      "front": "piacere!",
+      "back": {
+        "es": "¡mucho gusto!",
+        "en": "nice to meet you!"
+      }
+    },
+    {
+      "front": "di niente",
+      "back": {
+        "es": "de nada (informal)",
+        "en": "no problem / don't mention it"
+      }
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "id": "it-c2-registro-letterario",
+  "language": "it",
+  "level": "C2",
+  "title": {
+    "es": "Italiano C2: Registro literario y formas cultas",
+    "en": "Italian C2: Literary register and learned forms"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Nel mezzo del cammin di nostra vita mi ritrovai per una selva oscura.",
+      "back": {
+        "es": "A mitad del camino de nuestra vida me encontré en una selva oscura (Dante).",
+        "en": "Midway along the journey of our life I found myself in a dark wood (Dante)."
+      }
+    },
+    {
+      "front": "Quel ramo del lago di Como, che volge a mezzogiorno.",
+      "back": {
+        "es": "Aquella rama del lago de Como que se vuelve hacia el mediodía (Manzoni).",
+        "en": "That branch of Lake Como that turns toward the south (Manzoni)."
+      }
+    },
+    {
+      "front": "Egli disse che sarebbe tornato.",
+      "back": {
+        "es": "Él dijo que volvería (registro culto).",
+        "en": "He said he would return (literary register)."
+      }
+    },
+    {
+      "front": "Ella, assorta nei suoi pensieri, non rispose.",
+      "back": {
+        "es": "Ella, absorta en sus pensamientos, no respondió.",
+        "en": "She, lost in her thoughts, did not reply."
+      }
+    },
+    {
+      "front": "Costui non è chi pensate.",
+      "back": {
+        "es": "Este no es quien pensáis.",
+        "en": "This man is not who you think."
+      }
+    },
+    {
+      "front": "Colui che parlò era un vecchio.",
+      "back": {
+        "es": "Aquel que habló era un anciano.",
+        "en": "The man who spoke was old."
+      }
+    },
+    {
+      "front": "Ove possibile, si eviti il ritardo.",
+      "back": {
+        "es": "Donde sea posible, evítese el retraso.",
+        "en": "Where possible, avoid delay."
+      }
+    },
+    {
+      "front": "Laddove ciò non accadesse, si proceda altrimenti.",
+      "back": {
+        "es": "En caso de que ello no ocurriera, procédase de otro modo.",
+        "en": "Should that not happen, proceed otherwise."
+      }
+    },
+    {
+      "front": "Dacché è partito, la casa è silenziosa.",
+      "back": {
+        "es": "Desde que se fue, la casa está silenciosa.",
+        "en": "Since he left, the house has been silent."
+      }
+    },
+    {
+      "front": "Allorché giunse la notte, tutto tacque.",
+      "back": {
+        "es": "Cuando llegó la noche, todo calló.",
+        "en": "When night came, everything fell silent."
+      }
+    },
+    {
+      "front": "Alquanto stanco, si sedette.",
+      "back": {
+        "es": "Bastante cansado, se sentó.",
+        "en": "Rather tired, he sat down."
+      }
+    },
+    {
+      "front": "Taluni pensano che sia inutile.",
+      "back": {
+        "es": "Algunos piensan que es inútil.",
+        "en": "Some think it is pointless."
+      }
+    },
+    {
+      "front": "Siffatte proposte non sono accettabili.",
+      "back": {
+        "es": "Tales propuestas no son aceptables.",
+        "en": "Such proposals are not acceptable."
+      }
+    },
+    {
+      "front": "Testé è giunta la notizia.",
+      "back": {
+        "es": "Acaba de llegar la noticia (culto).",
+        "en": "The news has just arrived (literary)."
+      }
+    },
+    {
+      "front": "Dianzi parlavamo proprio di te.",
+      "back": {
+        "es": "Hace un momento hablábamos justo de ti (culto).",
+        "en": "A moment ago we were just talking about you (literary)."
+      }
+    },
+    {
+      "front": "Oltremodo gentile da parte sua.",
+      "back": {
+        "es": "Sumamente amable de su parte.",
+        "en": "Exceedingly kind of you."
+      }
+    },
+    {
+      "front": "Invero, la questione è più complessa.",
+      "back": {
+        "es": "En verdad, la cuestión es más compleja.",
+        "en": "Indeed, the matter is more complex."
+      }
+    },
+    {
+      "front": "Peraltro, nessuno se ne lamentò.",
+      "back": {
+        "es": "Por otra parte, nadie se quejó.",
+        "en": "Moreover, nobody complained."
+      }
+    },
+    {
+      "front": "Nondimeno, perseverò.",
+      "back": {
+        "es": "No obstante, perseveró.",
+        "en": "Nonetheless, he persevered."
+      }
+    },
+    {
+      "front": "Sicché non ci rimase che attendere.",
+      "back": {
+        "es": "De modo que no nos quedó sino esperar.",
+        "en": "So all we could do was wait."
+      }
+    },
+    {
+      "front": "Pioveva da giorni, nonché faceva freddo.",
+      "back": {
+        "es": "Llovía desde hacía días, y además hacía frío.",
+        "en": "It had been raining for days, and it was also cold."
+      }
+    },
+    {
+      "front": "Vieppiù la città si illuminava.",
+      "back": {
+        "es": "Cada vez más se iluminaba la ciudad.",
+        "en": "More and more the city lit up."
+      }
+    },
+    {
+      "front": "Anziché rispondere, tacque.",
+      "back": {
+        "es": "En lugar de responder, calló.",
+        "en": "Instead of answering, he fell silent."
+      }
+    },
+    {
+      "front": "Ancorché stanchi, proseguirono il cammino.",
+      "back": {
+        "es": "Aunque cansados, prosiguieron el camino.",
+        "en": "Though weary, they continued on their way."
+      }
+    },
+    {
+      "front": "Ei fu. Siccome immobile, dato il mortal sospiro, stette la spoglia immemore.",
+      "back": {
+        "es": "Fue. Como inmóvil, dado el suspiro mortal, quedó el cuerpo ajeno (Manzoni, «5 de mayo»).",
+        "en": "He was. As motionless, having given his mortal sigh, the unmindful body lay (Manzoni, \"Il cinque maggio\")."
+      }
+    },
+    {
+      "front": "Lasciate ogni speranza, voi ch'entrate.",
+      "back": {
+        "es": "Abandonad toda esperanza, los que entráis (Dante).",
+        "en": "Abandon all hope, you who enter (Dante)."
+      }
+    },
+    {
+      "front": "Fatti non foste a viver come bruti, ma per seguir virtute e canoscenza.",
+      "back": {
+        "es": "No fuisteis hechos para vivir como brutos, sino para seguir virtud y conocimiento (Dante).",
+        "en": "You were not made to live like brutes, but to pursue virtue and knowledge (Dante)."
+      }
+    },
+    {
+      "front": "Così parlò, e si allontanò senza voltarsi.",
+      "back": {
+        "es": "Así habló, y se alejó sin volverse.",
+        "en": "So he spoke, and walked away without turning back."
+      }
+    },
+    {
+      "front": "Gli parve che il tempo si fosse fermato.",
+      "back": {
+        "es": "Le pareció que el tiempo se había detenido.",
+        "en": "It seemed to him that time had stopped."
+      }
+    },
+    {
+      "front": "Ebbe appena varcato la soglia, che un grido lo fermò.",
+      "back": {
+        "es": "Apenas hubo cruzado el umbral, un grito lo detuvo.",
+        "en": "He had scarcely crossed the threshold when a cry stopped him."
+      }
+    },
+    {
+      "front": "Poiché ebbero cenato, si ritirarono.",
+      "back": {
+        "es": "Después de haber cenado, se retiraron.",
+        "en": "When they had dined, they withdrew."
+      }
+    },
+    {
+      "front": "Giunse al paese che già annottava.",
+      "back": {
+        "es": "Llegó al pueblo cuando ya anochecía.",
+        "en": "He reached the village as night was falling."
+      }
+    },
+    {
+      "front": "Si udì un rumore lontano, come di passi.",
+      "back": {
+        "es": "Se oyó un ruido lejano, como de pasos.",
+        "en": "A distant noise was heard, as of footsteps."
+      }
+    },
+    {
+      "front": "Né l'uno né l'altro seppe che dire.",
+      "back": {
+        "es": "Ni uno ni otro supo qué decir.",
+        "en": "Neither of them knew what to say."
+      }
+    },
+    {
+      "front": "Non fu senza rimpianto che lasciò la città.",
+      "back": {
+        "es": "No fue sin pesar que dejó la ciudad.",
+        "en": "It was not without regret that he left the city."
+      }
+    },
+    {
+      "front": "Tant'è vero che nessuno se ne accorse.",
+      "back": {
+        "es": "Tan es así que nadie se dio cuenta.",
+        "en": "So much so that nobody noticed."
+      }
+    },
+    {
+      "front": "Vuoi che te lo dica? Non ne vale la pena.",
+      "back": {
+        "es": "¿Quieres que te lo diga? No merece la pena.",
+        "en": "Shall I tell you? It isn't worth it."
+      }
+    },
+    {
+      "front": "Dimmi, o Musa, l'uomo dal multiforme ingegno.",
+      "back": {
+        "es": "Dime, oh Musa, del hombre de ingenio multiforme (eco de Homero).",
+        "en": "Tell me, O Muse, of the man of many wiles (after Homer)."
+      }
+    },
+    {
+      "front": "Il sole tramontava, e l'aria si faceva dolce.",
+      "back": {
+        "es": "El sol se ponía y el aire se hacía dulce.",
+        "en": "The sun was setting and the air was growing mild."
+      }
+    },
+    {
+      "front": "La sera scendeva lenta sui tetti della città.",
+      "back": {
+        "es": "La tarde caía lenta sobre los tejados de la ciudad.",
+        "en": "The evening came down slowly over the rooftops."
+      }
+    },
+    {
+      "front": "Parve a tutti che la vita ricominciasse.",
+      "back": {
+        "es": "A todos les pareció que la vida volvía a empezar.",
+        "en": "It seemed to everyone that life was beginning again."
+      }
+    },
+    {
+      "front": "Se ne andò come era venuto, senza far rumore.",
+      "back": {
+        "es": "Se fue como había venido, sin hacer ruido.",
+        "en": "He left as he had come, without a sound."
+      }
+    },
+    {
+      "front": "Che ne sarà di noi, domani?",
+      "back": {
+        "es": "¿Qué será de nosotros mañana?",
+        "en": "What will become of us tomorrow?"
+      }
+    },
+    {
+      "front": "Chi mai l'avrebbe detto!",
+      "back": {
+        "es": "¡Quién lo habría dicho!",
+        "en": "Who would ever have said so!"
+      }
+    },
+    {
+      "front": "Misero lui, che non seppe attendere!",
+      "back": {
+        "es": "¡Pobre de él, que no supo esperar!",
+        "en": "Poor man, who did not know how to wait!"
+      }
+    },
+    {
+      "front": "Beato chi può dormire sonni tranquilli.",
+      "back": {
+        "es": "Dichoso el que puede dormir tranquilo.",
+        "en": "Blessed is he who can sleep soundly."
+      }
+    },
+    {
+      "front": "Ahimè, troppo tardi!",
+      "back": {
+        "es": "¡Ay de mí, demasiado tarde!",
+        "en": "Alas, too late!"
+      }
+    },
+    {
+      "front": "Oh, quanto vorrei tornare ai giorni di allora!",
+      "back": {
+        "es": "¡Ay, cuánto querría volver a los días de entonces!",
+        "en": "Oh, how I wish I could return to those days!"
+      }
+    },
+    {
+      "front": "Con ogni probabilità non ne sapremo mai nulla.",
+      "back": {
+        "es": "Con toda probabilidad nunca sabremos nada de ello.",
+        "en": "In all likelihood we shall never know anything about it."
+      }
+    },
+    {
+      "front": "Fino a quel giorno, nulla lo aveva turbato.",
+      "back": {
+        "es": "Hasta aquel día, nada lo había turbado.",
+        "en": "Until that day, nothing had troubled him."
+      }
+    },
+    {
+      "front": "Per quanto lo cercassero, non lo trovarono più.",
+      "back": {
+        "es": "Por más que lo buscaron, no volvieron a encontrarlo.",
+        "en": "However hard they looked, they never found him again."
+      }
+    },
+    {
+      "front": "Né mai più lo rividero.",
+      "back": {
+        "es": "Y nunca más lo volvieron a ver.",
+        "en": "And never again did they see him."
+      }
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "id": "it-b1-lavoro",
+  "language": "it",
+  "level": "B1",
+  "title": {
+    "es": "Italiano B1: Trabajo y estudios",
+    "en": "Italian B1: Work and study"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "il lavoro",
+      "back": {
+        "es": "el trabajo",
+        "en": "work / job"
+      }
+    },
+    {
+      "front": "l'azienda",
+      "back": {
+        "es": "la empresa",
+        "en": "company"
+      }
+    },
+    {
+      "front": "il colloquio",
+      "back": {
+        "es": "la entrevista",
+        "en": "interview"
+      }
+    },
+    {
+      "front": "il curriculum",
+      "back": {
+        "es": "el currículum",
+        "en": "CV"
+      }
+    },
+    {
+      "front": "lo stipendio",
+      "back": {
+        "es": "el sueldo",
+        "en": "salary"
+      }
+    },
+    {
+      "front": "il contratto",
+      "back": {
+        "es": "el contrato",
+        "en": "contract"
+      }
+    },
+    {
+      "front": "il capo",
+      "back": {
+        "es": "el jefe",
+        "en": "boss"
+      }
+    },
+    {
+      "front": "la riunione",
+      "back": {
+        "es": "la reunión",
+        "en": "meeting"
+      }
+    },
+    {
+      "front": "la scadenza",
+      "back": {
+        "es": "la fecha límite",
+        "en": "deadline"
+      }
+    },
+    {
+      "front": "l'esperienza",
+      "back": {
+        "es": "la experiencia",
+        "en": "experience"
+      }
+    },
+    {
+      "front": "assumere",
+      "back": {
+        "es": "contratar",
+        "en": "to hire"
+      }
+    },
+    {
+      "front": "licenziare",
+      "back": {
+        "es": "despedir",
+        "en": "to fire"
+      }
+    },
+    {
+      "front": "dimettersi",
+      "back": {
+        "es": "dimitir",
+        "en": "to resign"
+      }
+    },
+    {
+      "front": "guadagnare",
+      "back": {
+        "es": "ganar (dinero)",
+        "en": "to earn"
+      }
+    },
+    {
+      "front": "il progetto",
+      "back": {
+        "es": "el proyecto",
+        "en": "project"
+      }
+    },
+    {
+      "front": "il risultato",
+      "back": {
+        "es": "el resultado",
+        "en": "result"
+      }
+    },
+    {
+      "front": "l'obiettivo",
+      "back": {
+        "es": "el objetivo",
+        "en": "goal"
+      }
+    },
+    {
+      "front": "la competenza",
+      "back": {
+        "es": "la competencia / la habilidad",
+        "en": "skill"
+      }
+    },
+    {
+      "front": "il cliente",
+      "back": {
+        "es": "el cliente",
+        "en": "client"
+      }
+    },
+    {
+      "front": "il fornitore",
+      "back": {
+        "es": "el proveedor",
+        "en": "supplier"
+      }
+    },
+    {
+      "front": "il turno",
+      "back": {
+        "es": "el turno",
+        "en": "shift"
+      }
+    },
+    {
+      "front": "le ferie",
+      "back": {
+        "es": "las vacaciones (laborales)",
+        "en": "paid leave"
+      }
+    },
+    {
+      "front": "la laurea",
+      "back": {
+        "es": "el título universitario",
+        "en": "degree"
+      }
+    },
+    {
+      "front": "l'università",
+      "back": {
+        "es": "la universidad",
+        "en": "university"
+      }
+    },
+    {
+      "front": "l'esame",
+      "back": {
+        "es": "el examen",
+        "en": "exam"
+      }
+    },
+    {
+      "front": "superare un esame",
+      "back": {
+        "es": "aprobar un examen",
+        "en": "to pass an exam"
+      }
+    },
+    {
+      "front": "bocciare",
+      "back": {
+        "es": "suspender",
+        "en": "to fail"
+      }
+    },
+    {
+      "front": "la borsa di studio",
+      "back": {
+        "es": "la beca",
+        "en": "scholarship"
+      }
+    },
+    {
+      "front": "la ricerca",
+      "back": {
+        "es": "la investigación",
+        "en": "research"
+      }
+    },
+    {
+      "front": "la tesi",
+      "back": {
+        "es": "la tesis",
+        "en": "thesis"
+      }
+    },
+    {
+      "front": "imparare",
+      "back": {
+        "es": "aprender",
+        "en": "to learn"
+      }
+    },
+    {
+      "front": "insegnare",
+      "back": {
+        "es": "enseñar",
+        "en": "to teach"
+      }
+    },
+    {
+      "front": "il tirocinio",
+      "back": {
+        "es": "las prácticas",
+        "en": "internship"
+      }
+    },
+    {
+      "front": "il sindacato",
+      "back": {
+        "es": "el sindicato",
+        "en": "trade union"
+      }
+    },
+    {
+      "front": "la pensione",
+      "back": {
+        "es": "la jubilación",
+        "en": "retirement"
+      }
+    },
+    {
+      "front": "disoccupato",
+      "back": {
+        "es": "desempleado",
+        "en": "unemployed"
+      }
+    },
+    {
+      "front": "il colloquio di lavoro",
+      "back": {
+        "es": "la entrevista de trabajo",
+        "en": "job interview"
+      }
+    },
+    {
+      "front": "mettersi in proprio",
+      "back": {
+        "es": "establecerse por cuenta propia",
+        "en": "to start one's own business"
+      }
+    },
+    {
+      "front": "la domanda di lavoro",
+      "back": {
+        "es": "la solicitud de empleo",
+        "en": "job application"
+      }
+    },
+    {
+      "front": "lavorare da casa",
+      "back": {
+        "es": "trabajar desde casa",
+        "en": "to work from home"
+      }
+    }
+  ]
+}

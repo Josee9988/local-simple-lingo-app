@@ -1,0 +1,8 @@
+# The database for local development (`make dev-db`): a project of its own, with its own data, on localhost:5433.
+# Code that is being changed (and its migrations) must never run on the vocabulary of the installed app.
+#   docker compose -p simplelingo-dev -f compose.yaml -f compose.dev.yaml up -d db
+services:
+  db:
+    restart: "no"
+    ports:
+      - "127.0.0.1:5433:5432"

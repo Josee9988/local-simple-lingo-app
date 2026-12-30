@@ -1,0 +1,383 @@
+{
+  "id": "it-c1-sfumature-lessicali",
+  "language": "it",
+  "level": "C1",
+  "title": {
+    "es": "Italiano C1: Matices léxicos y falsos amigos",
+    "en": "Italian C1: Lexical nuances and false friends"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "So il tuo nome, ma non ti conosco.",
+      "back": {
+        "es": "Sé tu nombre, pero no te conozco.",
+        "en": "I know your name, but I don't know you."
+      }
+    },
+    {
+      "front": "Conosco bene Milano, ma non so dove sia questa via.",
+      "back": {
+        "es": "Conozco bien Milán, pero no sé dónde está esta calle.",
+        "en": "I know Milan well, but I don't know where this street is."
+      }
+    },
+    {
+      "front": "Ascolto la radio ma non sento niente.",
+      "back": {
+        "es": "Escucho la radio pero no oigo nada.",
+        "en": "I'm listening to the radio but I can't hear anything."
+      }
+    },
+    {
+      "front": "Guardo la TV ma non vedo bene lo schermo.",
+      "back": {
+        "es": "Miro la tele pero no veo bien la pantalla.",
+        "en": "I'm watching TV but I can't see the screen well."
+      }
+    },
+    {
+      "front": "Ha osservato il cielo con il telescopio.",
+      "back": {
+        "es": "Observó el cielo con el telescopio.",
+        "en": "He observed the sky with the telescope."
+      }
+    },
+    {
+      "front": "Dimmi che cosa è successo. — Ti racconto tutto.",
+      "back": {
+        "es": "Dime qué ha pasado. — Te lo cuento todo.",
+        "en": "Tell me what happened. — I'll tell you everything."
+      }
+    },
+    {
+      "front": "Ho chiesto un favore e ho domandato l'ora.",
+      "back": {
+        "es": "He pedido un favor y he preguntado la hora.",
+        "en": "I asked a favour and asked the time."
+      }
+    },
+    {
+      "front": "Mi hanno chiesto di restare.",
+      "back": {
+        "es": "Me han pedido que me quede.",
+        "en": "They asked me to stay."
+      }
+    },
+    {
+      "front": "Ho portato il cane dal veterinario.",
+      "back": {
+        "es": "He llevado el perro al veterinario.",
+        "en": "I took the dog to the vet."
+      }
+    },
+    {
+      "front": "Porta via la spazzatura, per favore.",
+      "back": {
+        "es": "Saca la basura, por favor.",
+        "en": "Take the rubbish away, please."
+      }
+    },
+    {
+      "front": "Mi porti un bicchiere d'acqua?",
+      "back": {
+        "es": "¿Me trae un vaso de agua?",
+        "en": "Will you bring me a glass of water?"
+      }
+    },
+    {
+      "front": "Ho preso il treno delle otto e ho preso un caffè.",
+      "back": {
+        "es": "Cogí el tren de las ocho y tomé un café.",
+        "en": "I caught the eight o'clock train and had a coffee."
+      }
+    },
+    {
+      "front": "Ho perso il treno e ho perso la pazienza.",
+      "back": {
+        "es": "Perdí el tren y perdí la paciencia.",
+        "en": "I missed the train and lost my patience."
+      }
+    },
+    {
+      "front": "Mi mancano le mie amiche.",
+      "back": {
+        "es": "Echo de menos a mis amigas.",
+        "en": "I miss my friends."
+      }
+    },
+    {
+      "front": "Ci manca il tempo per finire.",
+      "back": {
+        "es": "Nos falta tiempo para terminar.",
+        "en": "We lack the time to finish."
+      }
+    },
+    {
+      "front": "Ho fatto una torta e ho fatto una pausa.",
+      "back": {
+        "es": "Hice una tarta y hice una pausa.",
+        "en": "I made a cake and took a break."
+      }
+    },
+    {
+      "front": "Ho messo il libro sul tavolo.",
+      "back": {
+        "es": "He puesto el libro sobre la mesa.",
+        "en": "I put the book on the table."
+      }
+    },
+    {
+      "front": "Mi sono messo il cappotto e sono uscito.",
+      "back": {
+        "es": "Me puse el abrigo y salí.",
+        "en": "I put my coat on and went out."
+      }
+    },
+    {
+      "front": "Ci vuole molta pazienza per imparare.",
+      "back": {
+        "es": "Hace falta mucha paciencia para aprender.",
+        "en": "It takes a lot of patience to learn."
+      }
+    },
+    {
+      "front": "Voglio un gelato; ti serve qualcosa?",
+      "back": {
+        "es": "Quiero un helado; ¿necesitas algo?",
+        "en": "I want an ice cream; do you need anything?"
+      }
+    },
+    {
+      "front": "Sono ancora a casa e sono già stanco.",
+      "back": {
+        "es": "Todavía estoy en casa y ya estoy cansado.",
+        "en": "I'm still at home and already tired."
+      }
+    },
+    {
+      "front": "Non è ancora arrivato, ma arriverà presto.",
+      "back": {
+        "es": "Aún no ha llegado, pero llegará pronto.",
+        "en": "He hasn't arrived yet, but he'll arrive soon."
+      }
+    },
+    {
+      "front": "Presto o tardi, la verità viene fuori.",
+      "back": {
+        "es": "Tarde o temprano, la verdad sale a la luz.",
+        "en": "Sooner or later, the truth comes out."
+      }
+    },
+    {
+      "front": "Mi piace questo posto; mi sento a casa.",
+      "back": {
+        "es": "Me gusta este lugar; me siento en casa.",
+        "en": "I like this place; I feel at home."
+      }
+    },
+    {
+      "front": "Un tempo qui c'era una fabbrica.",
+      "back": {
+        "es": "Antiguamente aquí había una fábrica.",
+        "en": "There used to be a factory here."
+      }
+    },
+    {
+      "front": "Una volta alla settimana vado a nuotare.",
+      "back": {
+        "es": "Una vez por semana voy a nadar.",
+        "en": "Once a week I go swimming."
+      }
+    },
+    {
+      "front": "Dieci volte su dieci vince lui.",
+      "back": {
+        "es": "Diez de cada diez veces gana él.",
+        "en": "Ten times out of ten he wins."
+      }
+    },
+    {
+      "front": "Che vita faticosa! — Che fatica!",
+      "back": {
+        "es": "¡Qué vida tan dura! — ¡Qué esfuerzo!",
+        "en": "What a tiring life! — What an effort!"
+      }
+    },
+    {
+      "front": "Un uomo gentile e un gentiluomo.",
+      "back": {
+        "es": "Un hombre amable y un caballero.",
+        "en": "A kind man and a gentleman."
+      }
+    },
+    {
+      "front": "Sono contento, ma lui è soddisfatto.",
+      "back": {
+        "es": "Estoy contento, pero él está satisfecho.",
+        "en": "I am pleased, but he is satisfied."
+      }
+    },
+    {
+      "front": "Un buon film e un bel film.",
+      "back": {
+        "es": "Una buena película y una bonita película.",
+        "en": "A good film and a fine film."
+      }
+    },
+    {
+      "front": "Ho una grande casa e una gran bella casa.",
+      "back": {
+        "es": "Tengo una casa grande y una casa estupenda.",
+        "en": "I have a big house and a really lovely house."
+      }
+    },
+    {
+      "front": "È un povero uomo. — È un uomo povero.",
+      "back": {
+        "es": "Es un pobre hombre (digno de lástima). — Es un hombre sin dinero.",
+        "en": "He is a poor man (pitiable). — He is a man without money."
+      }
+    },
+    {
+      "front": "È un vecchio amico. — È un amico vecchio.",
+      "back": {
+        "es": "Es un viejo amigo (de hace tiempo). — Es un amigo anciano.",
+        "en": "He is an old friend (of long standing). — He is an elderly friend."
+      }
+    },
+    {
+      "front": "Una nuova macchina. — Una macchina nuova.",
+      "back": {
+        "es": "Un coche otro / diferente. — Un coche nuevo.",
+        "en": "Another car (a different one). — A brand-new car."
+      }
+    },
+    {
+      "front": "Parlo con il mio ex e con la mia attuale compagna.",
+      "back": {
+        "es": "Hablo con mi ex y con mi actual pareja.",
+        "en": "I'm talking to my ex and my current partner."
+      }
+    },
+    {
+      "front": "Attualmente lavoro a Roma.",
+      "back": {
+        "es": "Actualmente trabajo en Roma.",
+        "en": "I currently work in Rome."
+      }
+    },
+    {
+      "front": "In realtà non sapeva nulla.",
+      "back": {
+        "es": "En realidad no sabía nada.",
+        "en": "In fact, he knew nothing."
+      }
+    },
+    {
+      "front": "Eventualmente, potremmo spostare la riunione.",
+      "back": {
+        "es": "Si hiciera falta, podríamos mover la reunión.",
+        "en": "If necessary, we could move the meeting."
+      }
+    },
+    {
+      "front": "Ho assistito alla partita (sono stato presente).",
+      "back": {
+        "es": "He asistido al partido (estuve presente).",
+        "en": "I attended the match."
+      }
+    },
+    {
+      "front": "Ho aiutato mia madre (le ho dato assistenza).",
+      "back": {
+        "es": "He ayudado a mi madre (le he prestado asistencia).",
+        "en": "I helped my mother (I assisted her)."
+      }
+    },
+    {
+      "front": "La sua educazione è impeccabile.",
+      "back": {
+        "es": "Su educación (cortesía) es impecable.",
+        "en": "His manners are impeccable."
+      }
+    },
+    {
+      "front": "Ha ricevuto un'ottima istruzione.",
+      "back": {
+        "es": "Ha recibido una excelente formación.",
+        "en": "He received an excellent education."
+      }
+    },
+    {
+      "front": "Ho una lettera da spedire e un pacco da ritirare.",
+      "back": {
+        "es": "Tengo una carta que enviar y un paquete que recoger.",
+        "en": "I have a letter to send and a parcel to collect."
+      }
+    },
+    {
+      "front": "Il caffè è forte, il tè è leggero.",
+      "back": {
+        "es": "El café es fuerte, el té es suave.",
+        "en": "The coffee is strong, the tea is light."
+      }
+    },
+    {
+      "front": "Una camera con vista e una stanza luminosa.",
+      "back": {
+        "es": "Una habitación con vistas y una sala luminosa.",
+        "en": "A room with a view and a bright room."
+      }
+    },
+    {
+      "front": "Ho freddo; fa freddo.",
+      "back": {
+        "es": "Tengo frío; hace frío.",
+        "en": "I'm cold; it's cold."
+      }
+    },
+    {
+      "front": "Ho caldo e fa caldo, ma non sono caldo.",
+      "back": {
+        "es": "Tengo calor y hace calor (no se dice «estoy caliente» así).",
+        "en": "I feel hot and it is hot (you don't say \"sono caldo\")."
+      }
+    },
+    {
+      "front": "Non è vero, non è giusto.",
+      "back": {
+        "es": "No es verdad, no es justo.",
+        "en": "It's not true, it's not fair."
+      }
+    },
+    {
+      "front": "Sono d'accordo. — Non sono d'accordo.",
+      "back": {
+        "es": "Estoy de acuerdo. — No estoy de acuerdo.",
+        "en": "I agree. — I disagree."
+      }
+    },
+    {
+      "front": "Questo ragazzo è molto simpatico: fa sempre ridere tutti.",
+      "back": {
+        "es": "Este chico es muy simpático: siempre hace reír a todos.",
+        "en": "This boy is very likeable: he always makes everyone laugh."
+      }
+    },
+    {
+      "front": "Lavoro in banca; vado in banca; mi siedo su una panchina.",
+      "back": {
+        "es": "Trabajo en un banco; voy al banco; me siento en un banco (de parque).",
+        "en": "I work at a bank; I go to the bank; I sit on a bench."
+      }
+    },
+    {
+      "front": "La sede della società è a Torino; io ho una sedia nuova.",
+      "back": {
+        "es": "La sede de la sociedad está en Turín; yo tengo una silla nueva.",
+        "en": "The company headquarters are in Turin; I have a new chair."
+      }
+    }
+  ]
+}

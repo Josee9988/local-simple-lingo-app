@@ -1,0 +1,369 @@
+{
+  "id": "it-c2-costruzioni-complesse",
+  "language": "it",
+  "level": "C2",
+  "title": {
+    "es": "Italiano C2: Construcciones complejas y sintaxis avanzada",
+    "en": "Italian C2: Complex constructions and advanced syntax"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Lungi dal criticarlo, vorrei ringraziarlo.",
+      "back": {
+        "es": "Lejos de criticarlo, quisiera darle las gracias.",
+        "en": "Far from criticising him, I would like to thank him."
+      }
+    },
+    {
+      "front": "Per poco non cadevo dalla sedia.",
+      "back": {
+        "es": "Por poco me caigo de la silla.",
+        "en": "I almost fell off the chair."
+      }
+    },
+    {
+      "front": "A costo di rimetterci, manterrò la promessa.",
+      "back": {
+        "es": "Aun a costa de perder, mantendré la promesa.",
+        "en": "Even at the cost of losing out, I'll keep my promise."
+      }
+    },
+    {
+      "front": "Salvo che non intervenga qualche imprevisto, partiremo domani.",
+      "back": {
+        "es": "Salvo que surja algún imprevisto, saldremos mañana.",
+        "en": "Unless something unexpected happens, we'll leave tomorrow."
+      }
+    },
+    {
+      "front": "Aveva promesso di venire, senonché all'ultimo momento cambiò idea.",
+      "back": {
+        "es": "Había prometido venir, pero en el último momento cambió de idea.",
+        "en": "He had promised to come, but at the last moment he changed his mind."
+      }
+    },
+    {
+      "front": "Dal momento che nessuno si offre, lo farò io.",
+      "back": {
+        "es": "Puesto que nadie se ofrece, lo haré yo.",
+        "en": "Since nobody volunteers, I'll do it."
+      }
+    },
+    {
+      "front": "Il problema, il che non sorprende, è tutt'altro che risolto.",
+      "back": {
+        "es": "El problema, lo cual no sorprende, está lejos de resolverse.",
+        "en": "The problem, which is not surprising, is far from solved."
+      }
+    },
+    {
+      "front": "La questione, di cui si è tanto discusso, resta aperta.",
+      "back": {
+        "es": "La cuestión, de la que tanto se ha discutido, sigue abierta.",
+        "en": "The question, which has been much discussed, remains open."
+      }
+    },
+    {
+      "front": "Le persone con le quali ho lavorato erano eccellenti.",
+      "back": {
+        "es": "Las personas con las que he trabajado eran excelentes.",
+        "en": "The people I worked with were excellent."
+      }
+    },
+    {
+      "front": "Il collega, il quale era già stato avvertito, non si presentò.",
+      "back": {
+        "es": "El colega, que ya había sido avisado, no se presentó.",
+        "en": "The colleague, who had already been warned, did not turn up."
+      }
+    },
+    {
+      "front": "Tant'è che alla fine abbiamo dovuto cedere.",
+      "back": {
+        "es": "Tanto es así que al final tuvimos que ceder.",
+        "en": "So much so that in the end we had to give in."
+      }
+    },
+    {
+      "front": "Fatto sta che nessuno ha pagato.",
+      "back": {
+        "es": "El hecho es que nadie ha pagado.",
+        "en": "The fact is that nobody paid."
+      }
+    },
+    {
+      "front": "Sta di fatto che i risultati parlano chiaro.",
+      "back": {
+        "es": "Lo cierto es que los resultados hablan por sí solos.",
+        "en": "The fact remains that the results speak for themselves."
+      }
+    },
+    {
+      "front": "Ciò nonostante, il progetto è andato avanti.",
+      "back": {
+        "es": "A pesar de ello, el proyecto siguió adelante.",
+        "en": "Nevertheless, the project went ahead."
+      }
+    },
+    {
+      "front": "Ove mai tu cambiassi idea, fammelo sapere.",
+      "back": {
+        "es": "Si alguna vez cambiaras de idea, házmelo saber.",
+        "en": "Should you ever change your mind, let me know."
+      }
+    },
+    {
+      "front": "In quanto responsabile, risponderò di persona.",
+      "back": {
+        "es": "En cuanto responsable, responderé personalmente.",
+        "en": "As the person in charge, I will answer personally."
+      }
+    },
+    {
+      "front": "Sicché, a conti fatti, abbiamo guadagnato poco.",
+      "back": {
+        "es": "De modo que, hechas las cuentas, hemos ganado poco.",
+        "en": "So, all things considered, we gained little."
+      }
+    },
+    {
+      "front": "Fermo restando quanto detto, passiamo oltre.",
+      "back": {
+        "es": "Sin perjuicio de lo dicho, pasemos a otra cosa.",
+        "en": "Without prejudice to what has been said, let us move on."
+      }
+    },
+    {
+      "front": "Detto ciò, non mi resta che augurarvi buon lavoro.",
+      "back": {
+        "es": "Dicho esto, solo me queda desearos buen trabajo.",
+        "en": "That said, all that remains is to wish you good work."
+      }
+    },
+    {
+      "front": "Tutt'altro che semplice, la questione richiede cautela.",
+      "back": {
+        "es": "Lejos de ser simple, la cuestión requiere cautela.",
+        "en": "Far from simple, the matter requires caution."
+      }
+    },
+    {
+      "front": "Reduce da un lungo viaggio, si addormentò subito.",
+      "back": {
+        "es": "De regreso de un largo viaje, se durmió enseguida.",
+        "en": "Back from a long journey, he fell asleep at once."
+      }
+    },
+    {
+      "front": "Presa la decisione, non si torna indietro.",
+      "back": {
+        "es": "Una vez tomada la decisión, no hay vuelta atrás.",
+        "en": "Once the decision is taken, there is no turning back."
+      }
+    },
+    {
+      "front": "Stante la situazione, conviene attendere.",
+      "back": {
+        "es": "Dada la situación, conviene esperar.",
+        "en": "Given the situation, it is best to wait."
+      }
+    },
+    {
+      "front": "Data la complessità del tema, serve più tempo.",
+      "back": {
+        "es": "Dada la complejidad del tema, hace falta más tiempo.",
+        "en": "Given the complexity of the subject, more time is needed."
+      }
+    },
+    {
+      "front": "Quanto a me, non ho nulla da aggiungere.",
+      "back": {
+        "es": "En cuanto a mí, no tengo nada que añadir.",
+        "en": "As for me, I have nothing to add."
+      }
+    },
+    {
+      "front": "Quanto più si studia, tanto più si scopre di ignorare.",
+      "back": {
+        "es": "Cuanto más se estudia, más se descubre lo que se ignora.",
+        "en": "The more one studies, the more one discovers one does not know."
+      }
+    },
+    {
+      "front": "Tanto più che nessuno ci aveva avvertito.",
+      "back": {
+        "es": "Tanto más cuanto que nadie nos había avisado.",
+        "en": "All the more so since nobody had warned us."
+      }
+    },
+    {
+      "front": "Per non parlare del fatto che era in ritardo.",
+      "back": {
+        "es": "Por no hablar de que llegaba tarde.",
+        "en": "Not to mention the fact that he was late."
+      }
+    },
+    {
+      "front": "Il che, a ben vedere, non è poco.",
+      "back": {
+        "es": "Lo cual, bien mirado, no es poco.",
+        "en": "Which, on reflection, is not little."
+      }
+    },
+    {
+      "front": "Chi più chi meno, tutti hanno contribuito.",
+      "back": {
+        "es": "Unos más y otros menos, todos han contribuido.",
+        "en": "Some more, some less, everyone contributed."
+      }
+    },
+    {
+      "front": "Chi per un motivo chi per un altro, nessuno è venuto.",
+      "back": {
+        "es": "Unos por un motivo y otros por otro, nadie vino.",
+        "en": "For one reason or another, nobody came."
+      }
+    },
+    {
+      "front": "Sia come sia, la decisione è presa.",
+      "back": {
+        "es": "Sea como sea, la decisión está tomada.",
+        "en": "Be that as it may, the decision is made."
+      }
+    },
+    {
+      "front": "Come che sia, ne riparleremo.",
+      "back": {
+        "es": "Como quiera que sea, ya hablaremos de ello.",
+        "en": "However it may be, we will talk about it again."
+      }
+    },
+    {
+      "front": "Così facendo, rischi di perdere tutto.",
+      "back": {
+        "es": "Haciéndolo así, corres el riesgo de perderlo todo.",
+        "en": "By doing so, you risk losing everything."
+      }
+    },
+    {
+      "front": "Stando a quanto riferiscono i testimoni, nulla è cambiato.",
+      "back": {
+        "es": "Según lo que refieren los testigos, nada ha cambiado.",
+        "en": "According to what witnesses report, nothing has changed."
+      }
+    },
+    {
+      "front": "Ammesso e non concesso che sia vero, resta il problema.",
+      "back": {
+        "es": "Admitido, que no concedido, que sea verdad, el problema permanece.",
+        "en": "Granted, though not conceded, that it is true, the problem remains."
+      }
+    },
+    {
+      "front": "Né più né meno di quanto avessimo previsto.",
+      "back": {
+        "es": "Ni más ni menos de lo que habíamos previsto.",
+        "en": "Neither more nor less than we had foreseen."
+      }
+    },
+    {
+      "front": "Non solo non ha ammesso l'errore, ma ha pure rincarato la dose.",
+      "back": {
+        "es": "No solo no ha admitido el error, sino que ha insistido aún más.",
+        "en": "Not only did he not admit the mistake, he doubled down."
+      }
+    },
+    {
+      "front": "Come se non bastasse, ha anche telefonato alla stampa.",
+      "back": {
+        "es": "Como si no bastara, ha llamado además a la prensa.",
+        "en": "As if that weren't enough, he also phoned the press."
+      }
+    },
+    {
+      "front": "A ben guardare, la differenza è minima.",
+      "back": {
+        "es": "Si se mira bien, la diferencia es mínima.",
+        "en": "On closer inspection, the difference is minimal."
+      }
+    },
+    {
+      "front": "A conti fatti, conviene restare.",
+      "back": {
+        "es": "Hechas las cuentas, conviene quedarse.",
+        "en": "All things considered, it is better to stay."
+      }
+    },
+    {
+      "front": "In ultima analisi, dipende da noi.",
+      "back": {
+        "es": "En última instancia, depende de nosotros.",
+        "en": "Ultimately, it depends on us."
+      }
+    },
+    {
+      "front": "Alla luce di quanto emerso, riconsideriamo la proposta.",
+      "back": {
+        "es": "A la luz de lo que ha salido a la luz, reconsideremos la propuesta.",
+        "en": "In the light of what has emerged, let us reconsider the proposal."
+      }
+    },
+    {
+      "front": "Là dove altri hanno fallito, lei è riuscita.",
+      "back": {
+        "es": "Allí donde otros han fracasado, ella lo ha logrado.",
+        "en": "Where others failed, she succeeded."
+      }
+    },
+    {
+      "front": "Che io sappia, nessuno ne era a conoscenza, tranne lui.",
+      "back": {
+        "es": "Que yo sepa, nadie lo sabía, salvo él.",
+        "en": "As far as I know, nobody knew, except him."
+      }
+    },
+    {
+      "front": "Fosse anche solo per curiosità, vale la pena provare.",
+      "back": {
+        "es": "Aunque solo sea por curiosidad, vale la pena probar.",
+        "en": "Even if only out of curiosity, it's worth trying."
+      }
+    },
+    {
+      "front": "Ci mancherebbe altro!",
+      "back": {
+        "es": "¡Faltaría más!",
+        "en": "I wouldn't hear of it!"
+      }
+    },
+    {
+      "front": "Quand'è così, tanto vale rinunciare.",
+      "back": {
+        "es": "Si es así, más vale renunciar.",
+        "en": "If that's how it is, we might as well give up."
+      }
+    },
+    {
+      "front": "Non sia mai che si pensi male di noi.",
+      "back": {
+        "es": "No sea que piensen mal de nosotros.",
+        "en": "God forbid that people think badly of us."
+      }
+    },
+    {
+      "front": "Non fosse altro che per rispetto, avrebbe dovuto avvisare.",
+      "back": {
+        "es": "Aunque solo fuera por respeto, debería haber avisado.",
+        "en": "If only out of respect, he should have warned us."
+      }
+    },
+    {
+      "front": "Qualora non vi fosse accordo, si procederebbe al voto.",
+      "back": {
+        "es": "Si no hubiera acuerdo, se procedería a la votación.",
+        "en": "Should there be no agreement, a vote would be held."
+      }
+    }
+  ]
+}

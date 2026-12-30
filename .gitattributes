@@ -1,0 +1,4 @@
+# scripts must keep Unix line endings on Windows too: bash does not run them otherwise
+/mvnw text eol=lf
+*.sh text eol=lf
+*.cmd text eol=crlf

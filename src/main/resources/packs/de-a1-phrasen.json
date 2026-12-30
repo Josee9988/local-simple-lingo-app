@@ -1,0 +1,257 @@
+{
+  "id": "de-a1-phrasen",
+  "language": "de",
+  "level": "A1",
+  "title": {
+    "es": "Alemán A1: primeras frases",
+    "en": "German A1: first phrases"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Hallo",
+      "back": {
+        "es": "hola",
+        "en": "hello"
+      }
+    },
+    {
+      "front": "Guten Morgen",
+      "back": {
+        "es": "buenos días",
+        "en": "good morning"
+      }
+    },
+    {
+      "front": "Guten Tag",
+      "back": {
+        "es": "buenas tardes / buen día",
+        "en": "good day"
+      }
+    },
+    {
+      "front": "Guten Abend",
+      "back": {
+        "es": "buenas noches (al llegar)",
+        "en": "good evening"
+      }
+    },
+    {
+      "front": "Gute Nacht",
+      "back": {
+        "es": "buenas noches (al despedirse)",
+        "en": "good night"
+      }
+    },
+    {
+      "front": "Tschüss",
+      "back": {
+        "es": "adiós",
+        "en": "bye"
+      }
+    },
+    {
+      "front": "Auf Wiedersehen",
+      "back": {
+        "es": "hasta la vista / adiós (formal)",
+        "en": "goodbye (formal)"
+      }
+    },
+    {
+      "front": "Bis bald",
+      "back": {
+        "es": "hasta pronto",
+        "en": "see you soon"
+      }
+    },
+    {
+      "front": "Bis morgen",
+      "back": {
+        "es": "hasta mañana",
+        "en": "see you tomorrow"
+      }
+    },
+    {
+      "front": "Danke",
+      "back": {
+        "es": "gracias",
+        "en": "thank you"
+      }
+    },
+    {
+      "front": "Vielen Dank",
+      "back": {
+        "es": "muchas gracias",
+        "en": "thank you very much"
+      }
+    },
+    {
+      "front": "Bitte",
+      "back": {
+        "es": "por favor / de nada",
+        "en": "please / you're welcome"
+      }
+    },
+    {
+      "front": "Entschuldigung",
+      "back": {
+        "es": "perdón / disculpe",
+        "en": "excuse me / sorry"
+      }
+    },
+    {
+      "front": "Ja",
+      "back": {
+        "es": "sí",
+        "en": "yes"
+      }
+    },
+    {
+      "front": "Nein",
+      "back": {
+        "es": "no",
+        "en": "no"
+      }
+    },
+    {
+      "front": "Wie geht es Ihnen?",
+      "back": {
+        "es": "¿cómo está usted?",
+        "en": "how are you? (formal)"
+      }
+    },
+    {
+      "front": "Wie geht's?",
+      "back": {
+        "es": "¿qué tal?",
+        "en": "how's it going?"
+      }
+    },
+    {
+      "front": "Mir geht es gut",
+      "back": {
+        "es": "estoy bien",
+        "en": "I'm fine"
+      }
+    },
+    {
+      "front": "Ich heiße…",
+      "back": {
+        "es": "me llamo…",
+        "en": "my name is…"
+      }
+    },
+    {
+      "front": "Wie heißt du?",
+      "back": {
+        "es": "¿cómo te llamas?",
+        "en": "what's your name?"
+      }
+    },
+    {
+      "front": "Freut mich",
+      "back": {
+        "es": "encantado",
+        "en": "nice to meet you"
+      }
+    },
+    {
+      "front": "Ich komme aus Spanien",
+      "back": {
+        "es": "soy de España",
+        "en": "I come from Spain"
+      }
+    },
+    {
+      "front": "Ich wohne in…",
+      "back": {
+        "es": "vivo en…",
+        "en": "I live in…"
+      }
+    },
+    {
+      "front": "Ich verstehe nicht",
+      "back": {
+        "es": "no entiendo",
+        "en": "I don't understand"
+      }
+    },
+    {
+      "front": "Ich weiß nicht",
+      "back": {
+        "es": "no lo sé",
+        "en": "I don't know"
+      }
+    },
+    {
+      "front": "Sprechen Sie Englisch?",
+      "back": {
+        "es": "¿habla inglés?",
+        "en": "do you speak English?"
+      }
+    },
+    {
+      "front": "Langsamer, bitte",
+      "back": {
+        "es": "más despacio, por favor",
+        "en": "more slowly, please"
+      }
+    },
+    {
+      "front": "Können Sie das wiederholen?",
+      "back": {
+        "es": "¿puede repetirlo?",
+        "en": "can you repeat that?"
+      }
+    },
+    {
+      "front": "Wo ist die Toilette?",
+      "back": {
+        "es": "¿dónde están los servicios?",
+        "en": "where is the toilet?"
+      }
+    },
+    {
+      "front": "Was kostet das?",
+      "back": {
+        "es": "¿cuánto cuesta?",
+        "en": "how much is it?"
+      }
+    },
+    {
+      "front": "Die Rechnung, bitte",
+      "back": {
+        "es": "la cuenta, por favor",
+        "en": "the bill, please"
+      }
+    },
+    {
+      "front": "Prost!",
+      "back": {
+        "es": "¡salud!",
+        "en": "cheers!"
+      }
+    },
+    {
+      "front": "Guten Appetit!",
+      "back": {
+        "es": "¡buen provecho!",
+        "en": "enjoy your meal!"
+      }
+    },
+    {
+      "front": "Viel Glück!",
+      "back": {
+        "es": "¡buena suerte!",
+        "en": "good luck!"
+      }
+    },
+    {
+      "front": "Gute Reise!",
+      "back": {
+        "es": "¡buen viaje!",
+        "en": "have a good trip!"
+      }
+    }
+  ]
+}

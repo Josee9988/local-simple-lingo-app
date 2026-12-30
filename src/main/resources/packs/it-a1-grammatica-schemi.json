@@ -1,0 +1,84 @@
+{
+  "id": "it-a1-grammatica-schemi",
+  "language": "it",
+  "level": "A1",
+  "title": {
+    "es": "Italiano A1: Esquemas de gramática",
+    "en": "Italian A1: Grammar charts"
+  },
+  "about": "Original pictures drawn for this project and released under CC0 (emoji are drawn with the Noto Color Emoji font, SIL OFL).",
+  "entries": [
+    {
+      "front": "Schema: i possessivi (mio, tuo, suo…)",
+      "back": {
+        "es": "Los posesivos con su artículo y cómo concuerdan con la cosa poseída; sin artículo con familiares en singular.",
+        "en": "Possessives with their article and how they agree with the thing owned; no article with a singular family member."
+      },
+      "image": "img/it-a1-possessivi.png"
+    },
+    {
+      "front": "Schema: questo e quello",
+      "back": {
+        "es": "Demostrativos: «questo» (cerca) y «quello» (lejos), que cambia como el artículo determinado.",
+        "en": "Demonstratives: \"questo\" (near) and \"quello\" (far), which changes like the definite article."
+      },
+      "image": "img/it-a1-questo-quello.png"
+    },
+    {
+      "front": "Schema: le parole interrogative",
+      "back": {
+        "es": "Las palabras interrogativas (chi, che cosa, dove, quando, perché, come, quanto, quale) con ejemplos.",
+        "en": "Question words (chi, che cosa, dove, quando, perché, come, quanto, quale) with examples."
+      },
+      "image": "img/it-a1-domande.png"
+    },
+    {
+      "front": "Schema: c’è, ci sono e dove",
+      "back": {
+        "es": "«C’è» y «ci sono» para existencia, «dov’è» para posición, y las preposiciones de lugar (davanti a, dietro, accanto a…).",
+        "en": "\"C’è\" and \"ci sono\" for existence, \"dov’è\" for position, and the place prepositions (davanti a, dietro, accanto a…)."
+      },
+      "image": "img/it-a1-ce-dove.png"
+    },
+    {
+      "front": "Schema: il verbo piacere",
+      "back": {
+        "es": "Cómo funciona «piacere»: mi piace + singular, mi piacciono + plural, con los pronombres de cada persona.",
+        "en": "How \"piacere\" works: mi piace + singular, mi piacciono + plural, with the pronoun of each person."
+      },
+      "image": "img/it-a1-piacere.png"
+    },
+    {
+      "front": "Schema: le preposizioni articolate",
+      "back": {
+        "es": "La tabla completa de preposición + artículo (al, del, dal, nel, sul…).",
+        "en": "The full table of preposition + article (al, del, dal, nel, sul…)."
+      },
+      "image": "img/it-a1-articolate.png"
+    },
+    {
+      "front": "Schema: gli avverbi di frequenza",
+      "back": {
+        "es": "De «sempre» a «mai»: los adverbios de frecuencia ordenados de más a menos.",
+        "en": "From \"sempre\" to \"mai\": adverbs of frequency from most to least."
+      },
+      "image": "img/it-a1-frequenza.png"
+    },
+    {
+      "front": "Schema: i verbi riflessivi",
+      "back": {
+        "es": "Los verbos reflexivos en presente (lavarsi) y una rutina diaria con los más comunes.",
+        "en": "Reflexive verbs in the present (lavarsi) and a daily routine with the most common ones."
+      },
+      "image": "img/it-a1-riflessivi.png"
+    },
+    {
+      "front": "Schema: la negazione",
+      "back": {
+        "es": "Cómo negar en italiano: non, non… mai, non… niente, non… nessuno, non… più, neanche.",
+        "en": "How to negate in Italian: non, non… mai, non… niente, non… nessuno, non… più, neanche."
+      },
+      "image": "img/it-a1-negazione.png"
+    }
+  ]
+}

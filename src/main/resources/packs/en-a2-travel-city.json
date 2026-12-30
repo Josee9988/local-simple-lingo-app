@@ -1,0 +1,264 @@
+{
+  "id": "en-a2-travel-city",
+  "language": "en",
+  "level": "A2",
+  "title": {
+    "es": "Inglés A2: viajes y ciudad",
+    "en": "English A2: travel and the city"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "trip",
+      "back": {
+        "es": "viaje"
+      }
+    },
+    {
+      "front": "suitcase",
+      "back": {
+        "es": "maleta"
+      }
+    },
+    {
+      "front": "ticket",
+      "back": {
+        "es": "billete / entrada"
+      }
+    },
+    {
+      "front": "train",
+      "back": {
+        "es": "tren"
+      }
+    },
+    {
+      "front": "station",
+      "back": {
+        "es": "estación"
+      }
+    },
+    {
+      "front": "bus",
+      "back": {
+        "es": "autobús"
+      }
+    },
+    {
+      "front": "bus stop",
+      "back": {
+        "es": "parada de autobús"
+      }
+    },
+    {
+      "front": "plane",
+      "back": {
+        "es": "avión"
+      }
+    },
+    {
+      "front": "airport",
+      "back": {
+        "es": "aeropuerto"
+      }
+    },
+    {
+      "front": "flight",
+      "back": {
+        "es": "vuelo"
+      }
+    },
+    {
+      "front": "car",
+      "back": {
+        "es": "coche"
+      }
+    },
+    {
+      "front": "bicycle",
+      "back": {
+        "es": "bicicleta"
+      }
+    },
+    {
+      "front": "underground",
+      "back": {
+        "es": "metro (UK)"
+      }
+    },
+    {
+      "front": "booking",
+      "back": {
+        "es": "reserva"
+      }
+    },
+    {
+      "front": "hotel",
+      "back": {
+        "es": "hotel"
+      }
+    },
+    {
+      "front": "passport",
+      "back": {
+        "es": "pasaporte"
+      }
+    },
+    {
+      "front": "delay",
+      "back": {
+        "es": "retraso"
+      }
+    },
+    {
+      "front": "departure",
+      "back": {
+        "es": "salida"
+      }
+    },
+    {
+      "front": "arrival",
+      "back": {
+        "es": "llegada"
+      }
+    },
+    {
+      "front": "turn right",
+      "back": {
+        "es": "gira a la derecha"
+      }
+    },
+    {
+      "front": "turn left",
+      "back": {
+        "es": "gira a la izquierda"
+      }
+    },
+    {
+      "front": "straight on",
+      "back": {
+        "es": "todo recto"
+      }
+    },
+    {
+      "front": "street",
+      "back": {
+        "es": "calle"
+      }
+    },
+    {
+      "front": "map",
+      "back": {
+        "es": "mapa"
+      }
+    },
+    {
+      "front": "city",
+      "back": {
+        "es": "ciudad"
+      }
+    },
+    {
+      "front": "city centre",
+      "back": {
+        "es": "centro de la ciudad"
+      }
+    },
+    {
+      "front": "square",
+      "back": {
+        "es": "plaza"
+      }
+    },
+    {
+      "front": "shop",
+      "back": {
+        "es": "tienda"
+      }
+    },
+    {
+      "front": "supermarket",
+      "back": {
+        "es": "supermercado"
+      }
+    },
+    {
+      "front": "market",
+      "back": {
+        "es": "mercado"
+      }
+    },
+    {
+      "front": "pharmacy",
+      "back": {
+        "es": "farmacia"
+      }
+    },
+    {
+      "front": "bank",
+      "back": {
+        "es": "banco"
+      }
+    },
+    {
+      "front": "post office",
+      "back": {
+        "es": "oficina de correos"
+      }
+    },
+    {
+      "front": "museum",
+      "back": {
+        "es": "museo"
+      }
+    },
+    {
+      "front": "church",
+      "back": {
+        "es": "iglesia"
+      }
+    },
+    {
+      "front": "park",
+      "back": {
+        "es": "parque"
+      }
+    },
+    {
+      "front": "bridge",
+      "back": {
+        "es": "puente"
+      }
+    },
+    {
+      "front": "price",
+      "back": {
+        "es": "precio"
+      }
+    },
+    {
+      "front": "cheap",
+      "back": {
+        "es": "barato"
+      }
+    },
+    {
+      "front": "expensive",
+      "back": {
+        "es": "caro"
+      }
+    },
+    {
+      "front": "open",
+      "back": {
+        "es": "abierto"
+      }
+    },
+    {
+      "front": "closed",
+      "back": {
+        "es": "cerrado"
+      }
+    }
+  ]
+}

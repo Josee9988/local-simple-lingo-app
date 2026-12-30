@@ -1,0 +1,92 @@
+{
+  "id": "it-a1-schemi",
+  "language": "it",
+  "level": "A1",
+  "title": {
+    "es": "Italiano A1: Esquemas e imágenes: gramática y vocabulario",
+    "en": "Italian A1: Charts and pictures: grammar and vocabulary"
+  },
+  "about": "Original grammar and vocabulary pictures drawn for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Gli articoli (il, lo, la, l’, i, gli, le)",
+      "back": {
+        "es": "Artículos determinados e indeterminados: cuál usar según el género, el número y la letra con que empieza la palabra.",
+        "en": "Definite and indefinite articles: which one to use depending on gender, number and the first letter of the word."
+      },
+      "image": "img/it-a1-articoli.png"
+    },
+    {
+      "front": "Essere e avere (presente)",
+      "back": {
+        "es": "Los dos verbos más importantes: «essere» (ser/estar) y «avere» (tener/haber), en presente.",
+        "en": "The two most important verbs: \"essere\" (to be) and \"avere\" (to have), in the present tense."
+      },
+      "image": "img/it-a1-essere-avere.png"
+    },
+    {
+      "front": "Il presente dei verbi regolari",
+      "back": {
+        "es": "Terminaciones del presente de los verbos regulares en -are, -ere, -ire y en -ire con «-isc-».",
+        "en": "Present-tense endings of regular verbs in -are, -ere, -ire and -ire verbs that take \"-isc-\"."
+      },
+      "image": "img/it-a1-presente-regolari.png"
+    },
+    {
+      "front": "Il plurale dei nomi",
+      "back": {
+        "es": "Cómo formar el plural: -o→-i, -a→-e, -e→-i, y los casos especiales (-co/-go, invariables, irregulares).",
+        "en": "How to form the plural: -o→-i, -a→-e, -e→-i, and the special cases (-co/-go, invariable and irregular nouns)."
+      },
+      "image": "img/it-a1-plurali.png"
+    },
+    {
+      "front": "I numeri da 0 a 100 (e 1000)",
+      "back": {
+        "es": "Los números del 0 al 20, las decenas, el 100 y el 1000. Fíjate en «ventuno», «ventitré» y «ventotto».",
+        "en": "Numbers from 0 to 20, the tens, 100 and 1000. Note \"ventuno\", \"ventitré\" and \"ventotto\"."
+      },
+      "image": "img/it-a1-numeri.png"
+    },
+    {
+      "front": "I giorni, i mesi e le stagioni",
+      "back": {
+        "es": "Días de la semana, meses y estaciones. En italiano van en minúscula y la semana empieza en lunes.",
+        "en": "Days of the week, months and seasons. In Italian they are written in lower case and the week starts on Monday."
+      },
+      "image": "img/it-a1-giorni-mesi.png"
+    },
+    {
+      "front": "L’orologio: che ore sono?",
+      "back": {
+        "es": "Cómo decir la hora: «È l’una», «Sono le tre», «e mezza», «e un quarto», «meno un quarto».",
+        "en": "How to tell the time: \"È l’una\", \"Sono le tre\", \"e mezza\", \"e un quarto\", \"meno un quarto\"."
+      },
+      "image": "img/it-a1-ore.png"
+    },
+    {
+      "front": "I colori",
+      "back": {
+        "es": "Los colores. «blu», «rosa» y «viola» no cambian de género ni de número; los demás concuerdan (rosso/rossa/rossi/rosse).",
+        "en": "The colours. \"blu\", \"rosa\" and \"viola\" never change; the others agree (rosso/rossa/rossi/rosse)."
+      },
+      "image": "img/it-a1-colori.png"
+    },
+    {
+      "front": "L’albero della famiglia",
+      "back": {
+        "es": "Los miembros de la familia por generaciones: abuelos, padres, tíos, hermanos y primos.",
+        "en": "Family members by generation: grandparents, parents, uncles and aunts, siblings and cousins."
+      },
+      "image": "img/it-a1-famiglia.png"
+    },
+    {
+      "front": "Le preposizioni semplici",
+      "back": {
+        "es": "Las ocho preposiciones simples más usadas con un ejemplo cada una. Con el artículo se funden: di + il = del, in + la = nella…",
+        "en": "The eight most common simple prepositions with an example each. With an article they merge: di + il = del, in + la = nella…"
+      },
+      "image": "img/it-a1-preposizioni.png"
+    }
+  ]
+}

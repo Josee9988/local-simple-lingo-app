@@ -1,0 +1,376 @@
+{
+  "id": "it-b2-congiuntivo-imperfetto",
+  "language": "it",
+  "level": "B2",
+  "title": {
+    "es": "Italiano B2: Congiuntivo imperfetto y trapassato: conjugaciones",
+    "en": "Italian B2: Imperfect and pluperfect subjunctive: conjugations"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "essere · congiuntivo imperfetto",
+      "back": {
+        "es": "fossi, fossi, fosse, fossimo, foste, fossero  —  ser / estar · subjuntivo imperfecto",
+        "en": "fossi, fossi, fosse, fossimo, foste, fossero  —  to be · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "avere · congiuntivo imperfetto",
+      "back": {
+        "es": "avessi, avessi, avesse, avessimo, aveste, avessero  —  tener / haber · subjuntivo imperfecto",
+        "en": "avessi, avessi, avesse, avessimo, aveste, avessero  —  to have · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "fare · congiuntivo imperfetto",
+      "back": {
+        "es": "facessi, facessi, facesse, facessimo, faceste, facessero  —  hacer · subjuntivo imperfecto",
+        "en": "facessi, facessi, facesse, facessimo, faceste, facessero  —  to do / to make · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "andare · congiuntivo imperfetto",
+      "back": {
+        "es": "andassi, andassi, andasse, andassimo, andaste, andassero  —  ir · subjuntivo imperfecto",
+        "en": "andassi, andassi, andasse, andassimo, andaste, andassero  —  to go · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "venire · congiuntivo imperfetto",
+      "back": {
+        "es": "venissi, venissi, venisse, venissimo, veniste, venissero  —  venir · subjuntivo imperfecto",
+        "en": "venissi, venissi, venisse, venissimo, veniste, venissero  —  to come · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "dire · congiuntivo imperfetto",
+      "back": {
+        "es": "dicessi, dicessi, dicesse, dicessimo, diceste, dicessero  —  decir · subjuntivo imperfecto",
+        "en": "dicessi, dicessi, dicesse, dicessimo, diceste, dicessero  —  to say · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "potere · congiuntivo imperfetto",
+      "back": {
+        "es": "potessi, potessi, potesse, potessimo, poteste, potessero  —  poder · subjuntivo imperfecto",
+        "en": "potessi, potessi, potesse, potessimo, poteste, potessero  —  can / to be able · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "volere · congiuntivo imperfetto",
+      "back": {
+        "es": "volessi, volessi, volesse, volessimo, voleste, volessero  —  querer · subjuntivo imperfecto",
+        "en": "volessi, volessi, volesse, volessimo, voleste, volessero  —  to want · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "dovere · congiuntivo imperfetto",
+      "back": {
+        "es": "dovessi, dovessi, dovesse, dovessimo, doveste, dovessero  —  deber / tener que · subjuntivo imperfecto",
+        "en": "dovessi, dovessi, dovesse, dovessimo, doveste, dovessero  —  must / to have to · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "sapere · congiuntivo imperfetto",
+      "back": {
+        "es": "sapessi, sapessi, sapesse, sapessimo, sapeste, sapessero  —  saber · subjuntivo imperfecto",
+        "en": "sapessi, sapessi, sapesse, sapessimo, sapeste, sapessero  —  to know (a fact) · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "stare · congiuntivo imperfetto",
+      "back": {
+        "es": "stessi, stessi, stesse, stessimo, steste, stessero  —  estar / quedarse · subjuntivo imperfecto",
+        "en": "stessi, stessi, stesse, stessimo, steste, stessero  —  to stay / to be · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "dare · congiuntivo imperfetto",
+      "back": {
+        "es": "dessi, dessi, desse, dessimo, deste, dessero  —  dar · subjuntivo imperfecto",
+        "en": "dessi, dessi, desse, dessimo, deste, dessero  —  to give · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "uscire · congiuntivo imperfetto",
+      "back": {
+        "es": "uscissi, uscissi, uscisse, uscissimo, usciste, uscissero  —  salir · subjuntivo imperfecto",
+        "en": "uscissi, uscissi, uscisse, uscissimo, usciste, uscissero  —  to go out · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "bere · congiuntivo imperfetto",
+      "back": {
+        "es": "bevessi, bevessi, bevesse, bevessimo, beveste, bevessero  —  beber · subjuntivo imperfecto",
+        "en": "bevessi, bevessi, bevesse, bevessimo, beveste, bevessero  —  to drink · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "tradurre · congiuntivo imperfetto",
+      "back": {
+        "es": "traducessi, traducessi, traducesse, traducessimo, traduceste, traducessero  —  traducir · subjuntivo imperfecto",
+        "en": "traducessi, traducessi, traducesse, traducessimo, traduceste, traducessero  —  to translate · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "porre · congiuntivo imperfetto",
+      "back": {
+        "es": "ponessi, ponessi, ponesse, ponessimo, poneste, ponessero  —  poner / plantear · subjuntivo imperfecto",
+        "en": "ponessi, ponessi, ponesse, ponessimo, poneste, ponessero  —  to put / to pose · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "parlare · congiuntivo imperfetto",
+      "back": {
+        "es": "parlassi, parlassi, parlasse, parlassimo, parlaste, parlassero  —  hablar · subjuntivo imperfecto",
+        "en": "parlassi, parlassi, parlasse, parlassimo, parlaste, parlassero  —  to speak · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "mangiare · congiuntivo imperfetto",
+      "back": {
+        "es": "mangiassi, mangiassi, mangiasse, mangiassimo, mangiaste, mangiassero  —  comer · subjuntivo imperfecto",
+        "en": "mangiassi, mangiassi, mangiasse, mangiassimo, mangiaste, mangiassero  —  to eat · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "studiare · congiuntivo imperfetto",
+      "back": {
+        "es": "studiassi, studiassi, studiasse, studiassimo, studiaste, studiassero  —  estudiar · subjuntivo imperfecto",
+        "en": "studiassi, studiassi, studiasse, studiassimo, studiaste, studiassero  —  to study · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "cercare · congiuntivo imperfetto",
+      "back": {
+        "es": "cercassi, cercassi, cercasse, cercassimo, cercaste, cercassero  —  buscar · subjuntivo imperfecto",
+        "en": "cercassi, cercassi, cercasse, cercassimo, cercaste, cercassero  —  to look for · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "capire · congiuntivo imperfetto",
+      "back": {
+        "es": "capissi, capissi, capisse, capissimo, capiste, capissero  —  entender · subjuntivo imperfecto",
+        "en": "capissi, capissi, capisse, capissimo, capiste, capissero  —  to understand · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "finire · congiuntivo imperfetto",
+      "back": {
+        "es": "finissi, finissi, finisse, finissimo, finiste, finissero  —  terminar · subjuntivo imperfecto",
+        "en": "finissi, finissi, finisse, finissimo, finiste, finissero  —  to finish · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "dormire · congiuntivo imperfetto",
+      "back": {
+        "es": "dormissi, dormissi, dormisse, dormissimo, dormiste, dormissero  —  dormir · subjuntivo imperfecto",
+        "en": "dormissi, dormissi, dormisse, dormissimo, dormiste, dormissero  —  to sleep · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "partire · congiuntivo imperfetto",
+      "back": {
+        "es": "partissi, partissi, partisse, partissimo, partiste, partissero  —  salir / partir · subjuntivo imperfecto",
+        "en": "partissi, partissi, partisse, partissimo, partiste, partissero  —  to leave · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "credere · congiuntivo imperfetto",
+      "back": {
+        "es": "credessi, credessi, credesse, credessimo, credeste, credessero  —  creer · subjuntivo imperfecto",
+        "en": "credessi, credessi, credesse, credessimo, credeste, credessero  —  to believe · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "vedere · congiuntivo imperfetto",
+      "back": {
+        "es": "vedessi, vedessi, vedesse, vedessimo, vedeste, vedessero  —  ver · subjuntivo imperfecto",
+        "en": "vedessi, vedessi, vedesse, vedessimo, vedeste, vedessero  —  to see · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "prendere · congiuntivo imperfetto",
+      "back": {
+        "es": "prendessi, prendessi, prendesse, prendessimo, prendeste, prendessero  —  coger / tomar · subjuntivo imperfecto",
+        "en": "prendessi, prendessi, prendesse, prendessimo, prendeste, prendessero  —  to take · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "scrivere · congiuntivo imperfetto",
+      "back": {
+        "es": "scrivessi, scrivessi, scrivesse, scrivessimo, scriveste, scrivessero  —  escribir · subjuntivo imperfecto",
+        "en": "scrivessi, scrivessi, scrivesse, scrivessimo, scriveste, scrivessero  —  to write · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "leggere · congiuntivo imperfetto",
+      "back": {
+        "es": "leggessi, leggessi, leggesse, leggessimo, leggeste, leggessero  —  leer · subjuntivo imperfecto",
+        "en": "leggessi, leggessi, leggesse, leggessimo, leggeste, leggessero  —  to read · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "vivere · congiuntivo imperfetto",
+      "back": {
+        "es": "vivessi, vivessi, vivesse, vivessimo, viveste, vivessero  —  vivir · subjuntivo imperfecto",
+        "en": "vivessi, vivessi, vivesse, vivessimo, viveste, vivessero  —  to live · imperfect subjunctive"
+      }
+    },
+    {
+      "front": "essere · congiuntivo trapassato",
+      "back": {
+        "es": "fossi stato/a, fossi stato/a, fosse stato/a, fossimo stati/e, foste stati/e, fossero stati/e  —  ser / estar · subjuntivo pluscuamperfecto",
+        "en": "fossi stato/a, fossi stato/a, fosse stato/a, fossimo stati/e, foste stati/e, fossero stati/e  —  to be · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "avere · congiuntivo trapassato",
+      "back": {
+        "es": "avessi avuto, avessi avuto, avesse avuto, avessimo avuto, aveste avuto, avessero avuto  —  tener / haber · subjuntivo pluscuamperfecto",
+        "en": "avessi avuto, avessi avuto, avesse avuto, avessimo avuto, aveste avuto, avessero avuto  —  to have · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "fare · congiuntivo trapassato",
+      "back": {
+        "es": "avessi fatto, avessi fatto, avesse fatto, avessimo fatto, aveste fatto, avessero fatto  —  hacer · subjuntivo pluscuamperfecto",
+        "en": "avessi fatto, avessi fatto, avesse fatto, avessimo fatto, aveste fatto, avessero fatto  —  to do / to make · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "andare · congiuntivo trapassato",
+      "back": {
+        "es": "fossi andato/a, fossi andato/a, fosse andato/a, fossimo andati/e, foste andati/e, fossero andati/e  —  ir · subjuntivo pluscuamperfecto",
+        "en": "fossi andato/a, fossi andato/a, fosse andato/a, fossimo andati/e, foste andati/e, fossero andati/e  —  to go · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "venire · congiuntivo trapassato",
+      "back": {
+        "es": "fossi venuto/a, fossi venuto/a, fosse venuto/a, fossimo venuti/e, foste venuti/e, fossero venuti/e  —  venir · subjuntivo pluscuamperfecto",
+        "en": "fossi venuto/a, fossi venuto/a, fosse venuto/a, fossimo venuti/e, foste venuti/e, fossero venuti/e  —  to come · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "dire · congiuntivo trapassato",
+      "back": {
+        "es": "avessi detto, avessi detto, avesse detto, avessimo detto, aveste detto, avessero detto  —  decir · subjuntivo pluscuamperfecto",
+        "en": "avessi detto, avessi detto, avesse detto, avessimo detto, aveste detto, avessero detto  —  to say · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "potere · congiuntivo trapassato",
+      "back": {
+        "es": "avessi potuto, avessi potuto, avesse potuto, avessimo potuto, aveste potuto, avessero potuto  —  poder · subjuntivo pluscuamperfecto",
+        "en": "avessi potuto, avessi potuto, avesse potuto, avessimo potuto, aveste potuto, avessero potuto  —  can / to be able · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "volere · congiuntivo trapassato",
+      "back": {
+        "es": "avessi voluto, avessi voluto, avesse voluto, avessimo voluto, aveste voluto, avessero voluto  —  querer · subjuntivo pluscuamperfecto",
+        "en": "avessi voluto, avessi voluto, avesse voluto, avessimo voluto, aveste voluto, avessero voluto  —  to want · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "dovere · congiuntivo trapassato",
+      "back": {
+        "es": "avessi dovuto, avessi dovuto, avesse dovuto, avessimo dovuto, aveste dovuto, avessero dovuto  —  deber / tener que · subjuntivo pluscuamperfecto",
+        "en": "avessi dovuto, avessi dovuto, avesse dovuto, avessimo dovuto, aveste dovuto, avessero dovuto  —  must / to have to · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "sapere · congiuntivo trapassato",
+      "back": {
+        "es": "avessi saputo, avessi saputo, avesse saputo, avessimo saputo, aveste saputo, avessero saputo  —  saber · subjuntivo pluscuamperfecto",
+        "en": "avessi saputo, avessi saputo, avesse saputo, avessimo saputo, aveste saputo, avessero saputo  —  to know (a fact) · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "vedere · congiuntivo trapassato",
+      "back": {
+        "es": "avessi visto, avessi visto, avesse visto, avessimo visto, aveste visto, avessero visto  —  ver · subjuntivo pluscuamperfecto",
+        "en": "avessi visto, avessi visto, avesse visto, avessimo visto, aveste visto, avessero visto  —  to see · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "partire · congiuntivo trapassato",
+      "back": {
+        "es": "fossi partito/a, fossi partito/a, fosse partito/a, fossimo partiti/e, foste partiti/e, fossero partiti/e  —  salir / partir · subjuntivo pluscuamperfecto",
+        "en": "fossi partito/a, fossi partito/a, fosse partito/a, fossimo partiti/e, foste partiti/e, fossero partiti/e  —  to leave · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "finire · congiuntivo trapassato",
+      "back": {
+        "es": "avessi finito, avessi finito, avesse finito, avessimo finito, aveste finito, avessero finito  —  terminar · subjuntivo pluscuamperfecto",
+        "en": "avessi finito, avessi finito, avesse finito, avessimo finito, aveste finito, avessero finito  —  to finish · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "capire · congiuntivo trapassato",
+      "back": {
+        "es": "avessi capito, avessi capito, avesse capito, avessimo capito, aveste capito, avessero capito  —  entender · subjuntivo pluscuamperfecto",
+        "en": "avessi capito, avessi capito, avesse capito, avessimo capito, aveste capito, avessero capito  —  to understand · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "studiare · congiuntivo trapassato",
+      "back": {
+        "es": "avessi studiato, avessi studiato, avesse studiato, avessimo studiato, aveste studiato, avessero studiato  —  estudiar · subjuntivo pluscuamperfecto",
+        "en": "avessi studiato, avessi studiato, avesse studiato, avessimo studiato, aveste studiato, avessero studiato  —  to study · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "mangiare · congiuntivo trapassato",
+      "back": {
+        "es": "avessi mangiato, avessi mangiato, avesse mangiato, avessimo mangiato, aveste mangiato, avessero mangiato  —  comer · subjuntivo pluscuamperfecto",
+        "en": "avessi mangiato, avessi mangiato, avesse mangiato, avessimo mangiato, aveste mangiato, avessero mangiato  —  to eat · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "nascere · congiuntivo trapassato",
+      "back": {
+        "es": "fossi nato/a, fossi nato/a, fosse nato/a, fossimo nati/e, foste nati/e, fossero nati/e  —  nacer · subjuntivo pluscuamperfecto",
+        "en": "fossi nato/a, fossi nato/a, fosse nato/a, fossimo nati/e, foste nati/e, fossero nati/e  —  to be born · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "vivere · congiuntivo trapassato",
+      "back": {
+        "es": "avessi vissuto, avessi vissuto, avesse vissuto, avessimo vissuto, aveste vissuto, avessero vissuto  —  vivir · subjuntivo pluscuamperfecto",
+        "en": "avessi vissuto, avessi vissuto, avesse vissuto, avessimo vissuto, aveste vissuto, avessero vissuto  —  to live · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "scrivere · congiuntivo trapassato",
+      "back": {
+        "es": "avessi scritto, avessi scritto, avesse scritto, avessimo scritto, aveste scritto, avessero scritto  —  escribir · subjuntivo pluscuamperfecto",
+        "en": "avessi scritto, avessi scritto, avesse scritto, avessimo scritto, aveste scritto, avessero scritto  —  to write · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "prendere · congiuntivo trapassato",
+      "back": {
+        "es": "avessi preso, avessi preso, avesse preso, avessimo preso, aveste preso, avessero preso  —  coger / tomar · subjuntivo pluscuamperfecto",
+        "en": "avessi preso, avessi preso, avesse preso, avessimo preso, aveste preso, avessero preso  —  to take · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "uscire · congiuntivo trapassato",
+      "back": {
+        "es": "fossi uscito/a, fossi uscito/a, fosse uscito/a, fossimo usciti/e, foste usciti/e, fossero usciti/e  —  salir · subjuntivo pluscuamperfecto",
+        "en": "fossi uscito/a, fossi uscito/a, fosse uscito/a, fossimo usciti/e, foste usciti/e, fossero usciti/e  —  to go out · pluperfect subjunctive"
+      }
+    },
+    {
+      "front": "rimanere · congiuntivo trapassato",
+      "back": {
+        "es": "fossi rimasto/a, fossi rimasto/a, fosse rimasto/a, fossimo rimasti/e, foste rimasti/e, fossero rimasti/e  —  quedarse · subjuntivo pluscuamperfecto",
+        "en": "fossi rimasto/a, fossi rimasto/a, fosse rimasto/a, fossimo rimasti/e, foste rimasti/e, fossero rimasti/e  —  to remain · pluperfect subjunctive"
+      }
+    }
+  ]
+}

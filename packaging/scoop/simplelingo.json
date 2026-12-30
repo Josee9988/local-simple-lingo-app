@@ -1,0 +1,27 @@
+{
+    "version": "VERSION",
+    "description": "Learn vocabulary with spaced repetition, on your own computer",
+    "homepage": "https://github.com/josee9988/local-simple-lingo-app",
+    "license": "Unknown",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/josee9988/local-simple-lingo-app/releases/download/vVERSION/SimpleLingo-windows-x64.msi",
+            "hash": "SHA256_OF_SimpleLingo-windows-x64.msi"
+        }
+    },
+    "extract_dir": "SimpleLingo",
+    "shortcuts": [
+        ["SimpleLingo.exe", "SimpleLingo"]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/josee9988/local-simple-lingo-app/releases/download/v$version/SimpleLingo-windows-x64.msi",
+                "hash": {
+                    "url": "$baseurl/SHA256SUMS.txt"
+                }
+            }
+        }
+    }
+}

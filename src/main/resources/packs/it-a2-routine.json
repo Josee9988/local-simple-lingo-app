@@ -1,0 +1,278 @@
+{
+  "id": "it-a2-routine",
+  "language": "it",
+  "level": "A2",
+  "title": {
+    "es": "Italiano A2: Rutina diaria y tiempo libre",
+    "en": "Italian A2: Daily routine and free time"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "svegliarsi",
+      "back": {
+        "es": "despertarse",
+        "en": "to wake up"
+      }
+    },
+    {
+      "front": "alzarsi",
+      "back": {
+        "es": "levantarse",
+        "en": "to get up"
+      }
+    },
+    {
+      "front": "lavarsi",
+      "back": {
+        "es": "lavarse",
+        "en": "to wash (oneself)"
+      }
+    },
+    {
+      "front": "vestirsi",
+      "back": {
+        "es": "vestirse",
+        "en": "to get dressed"
+      }
+    },
+    {
+      "front": "fare la doccia",
+      "back": {
+        "es": "ducharse",
+        "en": "to take a shower"
+      }
+    },
+    {
+      "front": "fare colazione",
+      "back": {
+        "es": "desayunar",
+        "en": "to have breakfast"
+      }
+    },
+    {
+      "front": "pettinarsi",
+      "back": {
+        "es": "peinarse",
+        "en": "to comb one's hair"
+      }
+    },
+    {
+      "front": "truccarsi",
+      "back": {
+        "es": "maquillarse",
+        "en": "to put on make-up"
+      }
+    },
+    {
+      "front": "radersi",
+      "back": {
+        "es": "afeitarse",
+        "en": "to shave"
+      }
+    },
+    {
+      "front": "uscire",
+      "back": {
+        "es": "salir",
+        "en": "to go out"
+      }
+    },
+    {
+      "front": "tornare",
+      "back": {
+        "es": "volver",
+        "en": "to come back"
+      }
+    },
+    {
+      "front": "cucinare",
+      "back": {
+        "es": "cocinar",
+        "en": "to cook"
+      }
+    },
+    {
+      "front": "pulire",
+      "back": {
+        "es": "limpiar",
+        "en": "to clean"
+      }
+    },
+    {
+      "front": "fare la spesa",
+      "back": {
+        "es": "hacer la compra",
+        "en": "to do the shopping"
+      }
+    },
+    {
+      "front": "fare la lavatrice",
+      "back": {
+        "es": "poner la lavadora",
+        "en": "to do the laundry"
+      }
+    },
+    {
+      "front": "stirare",
+      "back": {
+        "es": "planchar",
+        "en": "to iron"
+      }
+    },
+    {
+      "front": "apparecchiare",
+      "back": {
+        "es": "poner la mesa",
+        "en": "to set the table"
+      }
+    },
+    {
+      "front": "rilassarsi",
+      "back": {
+        "es": "relajarse",
+        "en": "to relax"
+      }
+    },
+    {
+      "front": "riposarsi",
+      "back": {
+        "es": "descansar",
+        "en": "to rest"
+      }
+    },
+    {
+      "front": "addormentarsi",
+      "back": {
+        "es": "dormirse",
+        "en": "to fall asleep"
+      }
+    },
+    {
+      "front": "andare a letto",
+      "back": {
+        "es": "irse a la cama",
+        "en": "to go to bed"
+      }
+    },
+    {
+      "front": "la scuola",
+      "back": {
+        "es": "la escuela",
+        "en": "school"
+      }
+    },
+    {
+      "front": "la lezione",
+      "back": {
+        "es": "la clase",
+        "en": "lesson"
+      }
+    },
+    {
+      "front": "l'appuntamento",
+      "back": {
+        "es": "la cita",
+        "en": "appointment"
+      }
+    },
+    {
+      "front": "il compito",
+      "back": {
+        "es": "la tarea",
+        "en": "homework"
+      }
+    },
+    {
+      "front": "il tempo libero",
+      "back": {
+        "es": "el tiempo libre",
+        "en": "free time"
+      }
+    },
+    {
+      "front": "il fine settimana",
+      "back": {
+        "es": "el fin de semana",
+        "en": "weekend"
+      }
+    },
+    {
+      "front": "la passeggiata",
+      "back": {
+        "es": "el paseo",
+        "en": "walk"
+      }
+    },
+    {
+      "front": "fare sport",
+      "back": {
+        "es": "hacer deporte",
+        "en": "to do sport"
+      }
+    },
+    {
+      "front": "giocare",
+      "back": {
+        "es": "jugar",
+        "en": "to play"
+      }
+    },
+    {
+      "front": "suonare",
+      "back": {
+        "es": "tocar (un instrumento)",
+        "en": "to play (an instrument)"
+      }
+    },
+    {
+      "front": "cantare",
+      "back": {
+        "es": "cantar",
+        "en": "to sing"
+      }
+    },
+    {
+      "front": "ballare",
+      "back": {
+        "es": "bailar",
+        "en": "to dance"
+      }
+    },
+    {
+      "front": "guardare la TV",
+      "back": {
+        "es": "ver la tele",
+        "en": "to watch TV"
+      }
+    },
+    {
+      "front": "navigare in rete",
+      "back": {
+        "es": "navegar por internet",
+        "en": "to browse the internet"
+      }
+    },
+    {
+      "front": "mandare un messaggio",
+      "back": {
+        "es": "mandar un mensaje",
+        "en": "to send a message"
+      }
+    },
+    {
+      "front": "il hobby",
+      "back": {
+        "es": "la afición",
+        "en": "hobby"
+      }
+    },
+    {
+      "front": "il cinema",
+      "back": {
+        "es": "el cine",
+        "en": "cinema"
+      }
+    }
+  ]
+}

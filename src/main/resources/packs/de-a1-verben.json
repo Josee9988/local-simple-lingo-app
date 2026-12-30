@@ -1,0 +1,292 @@
+{
+  "id": "de-a1-verben",
+  "language": "de",
+  "level": "A1",
+  "title": {
+    "es": "Alemán A1: verbos esenciales",
+    "en": "German A1: essential verbs"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "sein",
+      "back": {
+        "es": "ser / estar",
+        "en": "to be"
+      }
+    },
+    {
+      "front": "haben",
+      "back": {
+        "es": "tener / haber",
+        "en": "to have"
+      }
+    },
+    {
+      "front": "machen",
+      "back": {
+        "es": "hacer",
+        "en": "to do / to make"
+      }
+    },
+    {
+      "front": "gehen",
+      "back": {
+        "es": "ir (a pie)",
+        "en": "to go"
+      }
+    },
+    {
+      "front": "kommen",
+      "back": {
+        "es": "venir",
+        "en": "to come"
+      }
+    },
+    {
+      "front": "sagen",
+      "back": {
+        "es": "decir",
+        "en": "to say"
+      }
+    },
+    {
+      "front": "sehen",
+      "back": {
+        "es": "ver",
+        "en": "to see"
+      }
+    },
+    {
+      "front": "wissen",
+      "back": {
+        "es": "saber",
+        "en": "to know (a fact)"
+      }
+    },
+    {
+      "front": "kennen",
+      "back": {
+        "es": "conocer",
+        "en": "to know (a person)"
+      }
+    },
+    {
+      "front": "wollen",
+      "back": {
+        "es": "querer",
+        "en": "to want"
+      }
+    },
+    {
+      "front": "können",
+      "back": {
+        "es": "poder / saber hacer",
+        "en": "can / to be able"
+      }
+    },
+    {
+      "front": "müssen",
+      "back": {
+        "es": "tener que",
+        "en": "must"
+      }
+    },
+    {
+      "front": "essen",
+      "back": {
+        "es": "comer",
+        "en": "to eat"
+      }
+    },
+    {
+      "front": "trinken",
+      "back": {
+        "es": "beber",
+        "en": "to drink"
+      }
+    },
+    {
+      "front": "schlafen",
+      "back": {
+        "es": "dormir",
+        "en": "to sleep"
+      }
+    },
+    {
+      "front": "sprechen",
+      "back": {
+        "es": "hablar",
+        "en": "to speak"
+      }
+    },
+    {
+      "front": "verstehen",
+      "back": {
+        "es": "entender",
+        "en": "to understand"
+      }
+    },
+    {
+      "front": "lesen",
+      "back": {
+        "es": "leer",
+        "en": "to read"
+      }
+    },
+    {
+      "front": "schreiben",
+      "back": {
+        "es": "escribir",
+        "en": "to write"
+      }
+    },
+    {
+      "front": "hören",
+      "back": {
+        "es": "oír / escuchar",
+        "en": "to hear"
+      }
+    },
+    {
+      "front": "kaufen",
+      "back": {
+        "es": "comprar",
+        "en": "to buy"
+      }
+    },
+    {
+      "front": "bezahlen",
+      "back": {
+        "es": "pagar",
+        "en": "to pay"
+      }
+    },
+    {
+      "front": "nehmen",
+      "back": {
+        "es": "coger / tomar",
+        "en": "to take"
+      }
+    },
+    {
+      "front": "geben",
+      "back": {
+        "es": "dar",
+        "en": "to give"
+      }
+    },
+    {
+      "front": "arbeiten",
+      "back": {
+        "es": "trabajar",
+        "en": "to work"
+      }
+    },
+    {
+      "front": "lernen",
+      "back": {
+        "es": "aprender / estudiar",
+        "en": "to learn"
+      }
+    },
+    {
+      "front": "wohnen",
+      "back": {
+        "es": "vivir (en un lugar)",
+        "en": "to live (somewhere)"
+      }
+    },
+    {
+      "front": "lieben",
+      "back": {
+        "es": "amar",
+        "en": "to love"
+      }
+    },
+    {
+      "front": "mögen",
+      "back": {
+        "es": "gustar (algo a alguien)",
+        "en": "to like"
+      }
+    },
+    {
+      "front": "öffnen",
+      "back": {
+        "es": "abrir",
+        "en": "to open"
+      }
+    },
+    {
+      "front": "schließen",
+      "back": {
+        "es": "cerrar",
+        "en": "to close"
+      }
+    },
+    {
+      "front": "beginnen",
+      "back": {
+        "es": "empezar",
+        "en": "to begin"
+      }
+    },
+    {
+      "front": "warten",
+      "back": {
+        "es": "esperar",
+        "en": "to wait"
+      }
+    },
+    {
+      "front": "rufen",
+      "back": {
+        "es": "llamar (en voz alta)",
+        "en": "to call"
+      }
+    },
+    {
+      "front": "anrufen",
+      "back": {
+        "es": "llamar por teléfono",
+        "en": "to phone"
+      }
+    },
+    {
+      "front": "suchen",
+      "back": {
+        "es": "buscar",
+        "en": "to look for"
+      }
+    },
+    {
+      "front": "finden",
+      "back": {
+        "es": "encontrar",
+        "en": "to find"
+      }
+    },
+    {
+      "front": "bleiben",
+      "back": {
+        "es": "quedarse",
+        "en": "to stay"
+      }
+    },
+    {
+      "front": "fahren",
+      "back": {
+        "es": "ir (en vehículo) / conducir",
+        "en": "to drive / to go"
+      }
+    },
+    {
+      "front": "spielen",
+      "back": {
+        "es": "jugar / tocar",
+        "en": "to play"
+      }
+    }
+  ]
+}

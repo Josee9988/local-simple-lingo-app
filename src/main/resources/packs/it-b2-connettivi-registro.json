@@ -1,0 +1,383 @@
+{
+  "id": "it-b2-connettivi-registro",
+  "language": "it",
+  "level": "B2",
+  "title": {
+    "es": "Italiano B2: Conectores y registro formal",
+    "en": "Italian B2: Connectors and formal register"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "In primo luogo, vorrei ringraziarvi.",
+      "back": {
+        "es": "En primer lugar, quisiera darles las gracias.",
+        "en": "First of all, I would like to thank you."
+      }
+    },
+    {
+      "front": "In secondo luogo, analizziamo i dati.",
+      "back": {
+        "es": "En segundo lugar, analicemos los datos.",
+        "en": "Secondly, let us analyse the data."
+      }
+    },
+    {
+      "front": "Per quanto riguarda il prezzo, è accettabile.",
+      "back": {
+        "es": "En cuanto al precio, es aceptable.",
+        "en": "As for the price, it is acceptable."
+      }
+    },
+    {
+      "front": "Per quel che mi riguarda, non ho obiezioni.",
+      "back": {
+        "es": "Por lo que a mí respecta, no tengo objeciones.",
+        "en": "As far as I'm concerned, I have no objections."
+      }
+    },
+    {
+      "front": "Dal mio punto di vista, è un errore.",
+      "back": {
+        "es": "Desde mi punto de vista, es un error.",
+        "en": "From my point of view, it is a mistake."
+      }
+    },
+    {
+      "front": "A mio avviso, bisogna cambiare strategia.",
+      "back": {
+        "es": "A mi juicio, hay que cambiar de estrategia.",
+        "en": "In my view, we need to change strategy."
+      }
+    },
+    {
+      "front": "Sono convinto che abbiamo sbagliato.",
+      "back": {
+        "es": "Estoy convencido de que nos hemos equivocado.",
+        "en": "I am convinced we made a mistake."
+      }
+    },
+    {
+      "front": "Concordo pienamente con lei.",
+      "back": {
+        "es": "Estoy totalmente de acuerdo con usted.",
+        "en": "I fully agree with you."
+      }
+    },
+    {
+      "front": "Non la penso allo stesso modo.",
+      "back": {
+        "es": "No lo veo de la misma manera.",
+        "en": "I don't see it the same way."
+      }
+    },
+    {
+      "front": "Mi permetto di dissentire.",
+      "back": {
+        "es": "Me permito discrepar.",
+        "en": "I beg to differ."
+      }
+    },
+    {
+      "front": "Vorrei sottolineare un aspetto importante.",
+      "back": {
+        "es": "Quisiera subrayar un aspecto importante.",
+        "en": "I would like to stress an important point."
+      }
+    },
+    {
+      "front": "Ciò significa che dobbiamo agire subito.",
+      "back": {
+        "es": "Eso significa que debemos actuar ya.",
+        "en": "This means we must act immediately."
+      }
+    },
+    {
+      "front": "Di conseguenza, il progetto è sospeso.",
+      "back": {
+        "es": "En consecuencia, el proyecto queda suspendido.",
+        "en": "Consequently, the project is suspended."
+      }
+    },
+    {
+      "front": "Pertanto, la riunione è annullata.",
+      "back": {
+        "es": "Por tanto, la reunión queda anulada.",
+        "en": "Therefore, the meeting is cancelled."
+      }
+    },
+    {
+      "front": "Ne deriva che i costi aumenteranno.",
+      "back": {
+        "es": "De ello se deduce que los costes aumentarán.",
+        "en": "It follows that costs will rise."
+      }
+    },
+    {
+      "front": "Tuttavia, ci sono alcune eccezioni.",
+      "back": {
+        "es": "Sin embargo, hay algunas excepciones.",
+        "en": "However, there are some exceptions."
+      }
+    },
+    {
+      "front": "Nondimeno, il risultato è positivo.",
+      "back": {
+        "es": "No obstante, el resultado es positivo.",
+        "en": "Nevertheless, the result is positive."
+      }
+    },
+    {
+      "front": "D'altra parte, bisogna ammettere i rischi.",
+      "back": {
+        "es": "Por otra parte, hay que admitir los riesgos.",
+        "en": "On the other hand, the risks must be admitted."
+      }
+    },
+    {
+      "front": "Al contrario, i dati dimostrano il contrario.",
+      "back": {
+        "es": "Al contrario, los datos demuestran lo opuesto.",
+        "en": "On the contrary, the data show the opposite."
+      }
+    },
+    {
+      "front": "In altre parole, non è cambiato nulla.",
+      "back": {
+        "es": "En otras palabras, no ha cambiado nada.",
+        "en": "In other words, nothing has changed."
+      }
+    },
+    {
+      "front": "Ad esempio, prendiamo il caso di Milano.",
+      "back": {
+        "es": "Por ejemplo, tomemos el caso de Milán.",
+        "en": "For example, let us take the case of Milan."
+      }
+    },
+    {
+      "front": "Infine, vorrei ringraziare tutti.",
+      "back": {
+        "es": "Por último, quisiera dar las gracias a todos.",
+        "en": "Finally, I would like to thank everyone."
+      }
+    },
+    {
+      "front": "In conclusione, il bilancio è positivo.",
+      "back": {
+        "es": "En conclusión, el balance es positivo.",
+        "en": "In conclusion, the outcome is positive."
+      }
+    },
+    {
+      "front": "Gentile Dottor Rossi,",
+      "back": {
+        "es": "Estimado Dr. Rossi:",
+        "en": "Dear Dr Rossi,"
+      }
+    },
+    {
+      "front": "Egregio Signor Bianchi,",
+      "back": {
+        "es": "Muy señor mío:",
+        "en": "Dear Mr Bianchi,"
+      }
+    },
+    {
+      "front": "Gentili Signori,",
+      "back": {
+        "es": "Estimados señores:",
+        "en": "Dear Sirs,"
+      }
+    },
+    {
+      "front": "Le scrivo per chiederLe un'informazione.",
+      "back": {
+        "es": "Le escribo para pedirle una información.",
+        "en": "I am writing to ask you for some information."
+      }
+    },
+    {
+      "front": "Con la presente Le comunico che…",
+      "back": {
+        "es": "Por la presente le comunico que…",
+        "en": "I hereby inform you that…"
+      }
+    },
+    {
+      "front": "In riferimento alla Sua email del 5 maggio,",
+      "back": {
+        "es": "En referencia a su correo del 5 de mayo,",
+        "en": "With reference to your email of 5 May,"
+      }
+    },
+    {
+      "front": "Resto a Sua disposizione per ulteriori chiarimenti.",
+      "back": {
+        "es": "Quedo a su disposición para cualquier aclaración.",
+        "en": "I remain at your disposal for any further clarification."
+      }
+    },
+    {
+      "front": "La ringrazio anticipatamente.",
+      "back": {
+        "es": "Le doy las gracias de antemano.",
+        "en": "Thank you in advance."
+      }
+    },
+    {
+      "front": "In attesa di una Sua risposta, porgo distinti saluti.",
+      "back": {
+        "es": "A la espera de su respuesta, reciba un cordial saludo.",
+        "en": "Looking forward to your reply, yours sincerely."
+      }
+    },
+    {
+      "front": "Cordiali saluti.",
+      "back": {
+        "es": "Un cordial saludo.",
+        "en": "Kind regards."
+      }
+    },
+    {
+      "front": "Distinti saluti.",
+      "back": {
+        "es": "Atentamente.",
+        "en": "Yours faithfully."
+      }
+    },
+    {
+      "front": "Mi scuso per il disagio.",
+      "back": {
+        "es": "Me disculpo por las molestias.",
+        "en": "I apologise for the inconvenience."
+      }
+    },
+    {
+      "front": "Ci scusiamo per il ritardo nella risposta.",
+      "back": {
+        "es": "Nos disculpamos por el retraso en la respuesta.",
+        "en": "We apologise for the delay in replying."
+      }
+    },
+    {
+      "front": "Allego il documento richiesto.",
+      "back": {
+        "es": "Adjunto el documento solicitado.",
+        "en": "I am attaching the requested document."
+      }
+    },
+    {
+      "front": "Può inviarmi una conferma scritta?",
+      "back": {
+        "es": "¿Puede enviarme una confirmación por escrito?",
+        "en": "Could you send me a written confirmation?"
+      }
+    },
+    {
+      "front": "Sarei grato se potesse rispondere entro venerdì.",
+      "back": {
+        "es": "Le agradecería que pudiera responder antes del viernes.",
+        "en": "I would be grateful if you could reply by Friday."
+      }
+    },
+    {
+      "front": "Se ha bisogno di altre informazioni, mi contatti.",
+      "back": {
+        "es": "Si necesita más información, póngase en contacto conmigo.",
+        "en": "If you need further information, please contact me."
+      }
+    },
+    {
+      "front": "Ci vediamo alla riunione di giovedì.",
+      "back": {
+        "es": "Nos vemos en la reunión del jueves.",
+        "en": "See you at Thursday's meeting."
+      }
+    },
+    {
+      "front": "Passo e chiudo.",
+      "back": {
+        "es": "Corto y cierro.",
+        "en": "Over and out."
+      }
+    },
+    {
+      "front": "Ciao Marco, ti scrivo due righe.",
+      "back": {
+        "es": "Hola Marco, te escribo unas líneas.",
+        "en": "Hi Marco, just a few lines."
+      }
+    },
+    {
+      "front": "Fammi sapere appena puoi.",
+      "back": {
+        "es": "Dime algo en cuanto puedas.",
+        "en": "Let me know as soon as you can."
+      }
+    },
+    {
+      "front": "Un abbraccio e a presto!",
+      "back": {
+        "es": "¡Un abrazo y hasta pronto!",
+        "en": "A hug and see you soon!"
+      }
+    },
+    {
+      "front": "Tante belle cose.",
+      "back": {
+        "es": "Un saludo afectuoso / que te vaya bien.",
+        "en": "All the best."
+      }
+    },
+    {
+      "front": "Ho il piacere di invitarLa alla cerimonia.",
+      "back": {
+        "es": "Tengo el placer de invitarle a la ceremonia.",
+        "en": "I have the pleasure of inviting you to the ceremony."
+      }
+    },
+    {
+      "front": "Siamo lieti di annunciare che…",
+      "back": {
+        "es": "Nos complace anunciar que…",
+        "en": "We are pleased to announce that…"
+      }
+    },
+    {
+      "front": "Siamo spiacenti di informarLa che…",
+      "back": {
+        "es": "Lamentamos informarle de que…",
+        "en": "We regret to inform you that…"
+      }
+    },
+    {
+      "front": "Si prega di compilare il modulo.",
+      "back": {
+        "es": "Se ruega rellenar el formulario.",
+        "en": "Please fill in the form."
+      }
+    },
+    {
+      "front": "Vietato l'ingresso ai non addetti.",
+      "back": {
+        "es": "Prohibida la entrada a personas no autorizadas.",
+        "en": "No entry for unauthorised persons."
+      }
+    },
+    {
+      "front": "È severamente vietato fumare.",
+      "back": {
+        "es": "Está terminantemente prohibido fumar.",
+        "en": "Smoking is strictly forbidden."
+      }
+    },
+    {
+      "front": "Salvo diversa indicazione, l'orario è invariato.",
+      "back": {
+        "es": "Salvo indicación contraria, el horario no varía.",
+        "en": "Unless otherwise stated, the timetable is unchanged."
+      }
+    }
+  ]
+}

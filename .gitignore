@@ -1,25 +1,12 @@
-###> Josee9988/project-template ###
-
-##### Folders #####
-build/
-dist/
-node_modules/
-vendor/
-var/
-.tmp/
-
-# IDE's
-.vscode/
+target/
 .idea/
-
-
-##### Files #####
-ignore.*
-*.ignore.*
-
-# Environment variables and secret keys
+*.iml
+.vscode/
 .env
-.env.test
-*.pem
-
-###< Josee9988/project-template ###
+*.log
+.DS_Store
+node_modules/
+backups/
+frontend/node_modules/
+frontend/dist/
+dist/

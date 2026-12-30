@@ -1,0 +1,258 @@
+{
+  "id": "en-a1-verbs",
+  "language": "en",
+  "level": "A1",
+  "title": {
+    "es": "Inglés A1: verbos esenciales",
+    "en": "English A1: essential verbs"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "to be",
+      "back": {
+        "es": "ser / estar"
+      }
+    },
+    {
+      "front": "to have",
+      "back": {
+        "es": "tener / haber"
+      }
+    },
+    {
+      "front": "to do",
+      "back": {
+        "es": "hacer"
+      }
+    },
+    {
+      "front": "to make",
+      "back": {
+        "es": "hacer / fabricar"
+      }
+    },
+    {
+      "front": "to go",
+      "back": {
+        "es": "ir"
+      }
+    },
+    {
+      "front": "to come",
+      "back": {
+        "es": "venir"
+      }
+    },
+    {
+      "front": "to say",
+      "back": {
+        "es": "decir"
+      }
+    },
+    {
+      "front": "to see",
+      "back": {
+        "es": "ver"
+      }
+    },
+    {
+      "front": "to know",
+      "back": {
+        "es": "saber / conocer"
+      }
+    },
+    {
+      "front": "to want",
+      "back": {
+        "es": "querer"
+      }
+    },
+    {
+      "front": "can",
+      "back": {
+        "es": "poder / saber hacer"
+      }
+    },
+    {
+      "front": "must",
+      "back": {
+        "es": "deber"
+      }
+    },
+    {
+      "front": "to eat",
+      "back": {
+        "es": "comer"
+      }
+    },
+    {
+      "front": "to drink",
+      "back": {
+        "es": "beber"
+      }
+    },
+    {
+      "front": "to sleep",
+      "back": {
+        "es": "dormir"
+      }
+    },
+    {
+      "front": "to speak",
+      "back": {
+        "es": "hablar"
+      }
+    },
+    {
+      "front": "to understand",
+      "back": {
+        "es": "entender"
+      }
+    },
+    {
+      "front": "to read",
+      "back": {
+        "es": "leer"
+      }
+    },
+    {
+      "front": "to write",
+      "back": {
+        "es": "escribir"
+      }
+    },
+    {
+      "front": "to listen",
+      "back": {
+        "es": "escuchar"
+      }
+    },
+    {
+      "front": "to look",
+      "back": {
+        "es": "mirar"
+      }
+    },
+    {
+      "front": "to buy",
+      "back": {
+        "es": "comprar"
+      }
+    },
+    {
+      "front": "to pay",
+      "back": {
+        "es": "pagar"
+      }
+    },
+    {
+      "front": "to take",
+      "back": {
+        "es": "coger / tomar"
+      }
+    },
+    {
+      "front": "to give",
+      "back": {
+        "es": "dar"
+      }
+    },
+    {
+      "front": "to work",
+      "back": {
+        "es": "trabajar"
+      }
+    },
+    {
+      "front": "to study",
+      "back": {
+        "es": "estudiar"
+      }
+    },
+    {
+      "front": "to live",
+      "back": {
+        "es": "vivir"
+      }
+    },
+    {
+      "front": "to love",
+      "back": {
+        "es": "amar"
+      }
+    },
+    {
+      "front": "to like",
+      "back": {
+        "es": "gustar"
+      }
+    },
+    {
+      "front": "to open",
+      "back": {
+        "es": "abrir"
+      }
+    },
+    {
+      "front": "to close",
+      "back": {
+        "es": "cerrar"
+      }
+    },
+    {
+      "front": "to start",
+      "back": {
+        "es": "empezar"
+      }
+    },
+    {
+      "front": "to finish",
+      "back": {
+        "es": "terminar"
+      }
+    },
+    {
+      "front": "to wait",
+      "back": {
+        "es": "esperar"
+      }
+    },
+    {
+      "front": "to call",
+      "back": {
+        "es": "llamar"
+      }
+    },
+    {
+      "front": "to look for",
+      "back": {
+        "es": "buscar"
+      }
+    },
+    {
+      "front": "to find",
+      "back": {
+        "es": "encontrar"
+      }
+    },
+    {
+      "front": "to stay",
+      "back": {
+        "es": "quedarse"
+      }
+    },
+    {
+      "front": "to arrive",
+      "back": {
+        "es": "llegar"
+      }
+    },
+    {
+      "front": "to leave",
+      "back": {
+        "es": "salir / irse"
+      }
+    }
+  ]
+}

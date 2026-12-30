@@ -1,0 +1,313 @@
+{
+  "id": "fr-b1-travail-opinions",
+  "language": "fr",
+  "level": "B1",
+  "title": {
+    "es": "Francés B1: trabajo y opiniones",
+    "en": "French B1: work and opinions"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "le travail",
+      "back": {
+        "es": "el trabajo",
+        "en": "work"
+      }
+    },
+    {
+      "front": "l'entreprise",
+      "back": {
+        "es": "la empresa",
+        "en": "company"
+      }
+    },
+    {
+      "front": "l'entretien",
+      "back": {
+        "es": "la entrevista",
+        "en": "interview"
+      }
+    },
+    {
+      "front": "le salaire",
+      "back": {
+        "es": "el sueldo",
+        "en": "salary"
+      }
+    },
+    {
+      "front": "le contrat",
+      "back": {
+        "es": "el contrato",
+        "en": "contract"
+      }
+    },
+    {
+      "front": "le patron",
+      "back": {
+        "es": "el jefe",
+        "en": "boss"
+      }
+    },
+    {
+      "front": "la réunion",
+      "back": {
+        "es": "la reunión",
+        "en": "meeting"
+      }
+    },
+    {
+      "front": "le délai",
+      "back": {
+        "es": "el plazo",
+        "en": "deadline"
+      }
+    },
+    {
+      "front": "l'expérience",
+      "back": {
+        "es": "la experiencia",
+        "en": "experience"
+      }
+    },
+    {
+      "front": "embaucher",
+      "back": {
+        "es": "contratar",
+        "en": "to hire"
+      }
+    },
+    {
+      "front": "démissionner",
+      "back": {
+        "es": "dimitir",
+        "en": "to resign"
+      }
+    },
+    {
+      "front": "gagner",
+      "back": {
+        "es": "ganar",
+        "en": "to earn / to win"
+      }
+    },
+    {
+      "front": "le projet",
+      "back": {
+        "es": "el proyecto",
+        "en": "project"
+      }
+    },
+    {
+      "front": "le client",
+      "back": {
+        "es": "el cliente",
+        "en": "client"
+      }
+    },
+    {
+      "front": "les congés",
+      "back": {
+        "es": "las vacaciones (laborales)",
+        "en": "paid leave"
+      }
+    },
+    {
+      "front": "le chômage",
+      "back": {
+        "es": "el paro",
+        "en": "unemployment"
+      }
+    },
+    {
+      "front": "l'université",
+      "back": {
+        "es": "la universidad",
+        "en": "university"
+      }
+    },
+    {
+      "front": "l'examen",
+      "back": {
+        "es": "el examen",
+        "en": "exam"
+      }
+    },
+    {
+      "front": "apprendre",
+      "back": {
+        "es": "aprender",
+        "en": "to learn"
+      }
+    },
+    {
+      "front": "enseigner",
+      "back": {
+        "es": "enseñar",
+        "en": "to teach"
+      }
+    },
+    {
+      "front": "cependant",
+      "back": {
+        "es": "sin embargo",
+        "en": "however"
+      }
+    },
+    {
+      "front": "pourtant",
+      "back": {
+        "es": "sin embargo / y eso que",
+        "en": "yet"
+      }
+    },
+    {
+      "front": "donc",
+      "back": {
+        "es": "por lo tanto",
+        "en": "so / therefore"
+      }
+    },
+    {
+      "front": "en effet",
+      "back": {
+        "es": "en efecto",
+        "en": "indeed"
+      }
+    },
+    {
+      "front": "de plus",
+      "back": {
+        "es": "además",
+        "en": "moreover"
+      }
+    },
+    {
+      "front": "d'ailleurs",
+      "back": {
+        "es": "por cierto / además",
+        "en": "besides"
+      }
+    },
+    {
+      "front": "malheureusement",
+      "back": {
+        "es": "por desgracia",
+        "en": "unfortunately"
+      }
+    },
+    {
+      "front": "heureusement",
+      "back": {
+        "es": "por suerte",
+        "en": "fortunately"
+      }
+    },
+    {
+      "front": "peut-être",
+      "back": {
+        "es": "quizás",
+        "en": "maybe"
+      }
+    },
+    {
+      "front": "probablement",
+      "back": {
+        "es": "probablemente",
+        "en": "probably"
+      }
+    },
+    {
+      "front": "en général",
+      "back": {
+        "es": "en general",
+        "en": "in general"
+      }
+    },
+    {
+      "front": "surtout",
+      "back": {
+        "es": "sobre todo",
+        "en": "especially"
+      }
+    },
+    {
+      "front": "c'est-à-dire",
+      "back": {
+        "es": "es decir",
+        "en": "that is"
+      }
+    },
+    {
+      "front": "par exemple",
+      "back": {
+        "es": "por ejemplo",
+        "en": "for example"
+      }
+    },
+    {
+      "front": "à mon avis",
+      "back": {
+        "es": "en mi opinión",
+        "en": "in my opinion"
+      }
+    },
+    {
+      "front": "je pense que",
+      "back": {
+        "es": "pienso que",
+        "en": "I think that"
+      }
+    },
+    {
+      "front": "je trouve que",
+      "back": {
+        "es": "me parece que",
+        "en": "I find that"
+      }
+    },
+    {
+      "front": "ça dépend",
+      "back": {
+        "es": "depende",
+        "en": "it depends"
+      }
+    },
+    {
+      "front": "en fait",
+      "back": {
+        "es": "en realidad",
+        "en": "actually"
+      }
+    },
+    {
+      "front": "d'abord",
+      "back": {
+        "es": "primero",
+        "en": "first"
+      }
+    },
+    {
+      "front": "finalement",
+      "back": {
+        "es": "por fin",
+        "en": "finally"
+      }
+    },
+    {
+      "front": "bien que",
+      "back": {
+        "es": "aunque",
+        "en": "although"
+      }
+    },
+    {
+      "front": "pendant que",
+      "back": {
+        "es": "mientras",
+        "en": "while"
+      }
+    }
+  ]
+}

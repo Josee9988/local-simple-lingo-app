@@ -1,0 +1,383 @@
+{
+  "id": "it-a2-pronomi",
+  "language": "it",
+  "level": "A2",
+  "title": {
+    "es": "Italiano A2: Pronombres átonos, ci, ne y posesivos",
+    "en": "Italian A2: Object pronouns, ci, ne and possessives"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Lo vedo ogni giorno.",
+      "back": {
+        "es": "Lo veo cada día.",
+        "en": "I see him every day."
+      }
+    },
+    {
+      "front": "La conosco da molto tempo.",
+      "back": {
+        "es": "La conozco desde hace mucho.",
+        "en": "I have known her for a long time."
+      }
+    },
+    {
+      "front": "Li chiamo stasera.",
+      "back": {
+        "es": "Los llamo esta noche.",
+        "en": "I'll call them tonight."
+      }
+    },
+    {
+      "front": "Le compro domani.",
+      "back": {
+        "es": "Las compro mañana.",
+        "en": "I'll buy them tomorrow."
+      }
+    },
+    {
+      "front": "Mi senti?",
+      "back": {
+        "es": "¿Me oyes?",
+        "en": "Can you hear me?"
+      }
+    },
+    {
+      "front": "Ti aspetto davanti al bar.",
+      "back": {
+        "es": "Te espero delante del bar.",
+        "en": "I'll wait for you in front of the café."
+      }
+    },
+    {
+      "front": "Ci invitano a cena.",
+      "back": {
+        "es": "Nos invitan a cenar.",
+        "en": "They are inviting us to dinner."
+      }
+    },
+    {
+      "front": "Vi ringrazio tutti.",
+      "back": {
+        "es": "Os doy las gracias a todos.",
+        "en": "I thank you all."
+      }
+    },
+    {
+      "front": "Mi puoi aiutare?",
+      "back": {
+        "es": "¿Me puedes ayudar?",
+        "en": "Can you help me?"
+      }
+    },
+    {
+      "front": "Puoi aiutarmi?",
+      "back": {
+        "es": "¿Puedes ayudarme?",
+        "en": "Can you help me?"
+      }
+    },
+    {
+      "front": "Voglio vederlo.",
+      "back": {
+        "es": "Quiero verlo.",
+        "en": "I want to see it."
+      }
+    },
+    {
+      "front": "Lo voglio vedere.",
+      "back": {
+        "es": "Lo quiero ver.",
+        "en": "I want to see it."
+      }
+    },
+    {
+      "front": "Gli telefono domani.",
+      "back": {
+        "es": "Le llamo mañana (a él).",
+        "en": "I'll phone him tomorrow."
+      }
+    },
+    {
+      "front": "Le scrivo una mail.",
+      "back": {
+        "es": "Le escribo un correo (a ella).",
+        "en": "I'll write her an email."
+      }
+    },
+    {
+      "front": "Ti do un consiglio.",
+      "back": {
+        "es": "Te doy un consejo.",
+        "en": "I'll give you some advice."
+      }
+    },
+    {
+      "front": "Mi porti il conto?",
+      "back": {
+        "es": "¿Me trae la cuenta?",
+        "en": "Will you bring me the bill?"
+      }
+    },
+    {
+      "front": "Mi piace il tuo vestito.",
+      "back": {
+        "es": "Me gusta tu vestido.",
+        "en": "I like your dress."
+      }
+    },
+    {
+      "front": "Ti piacciono i gatti?",
+      "back": {
+        "es": "¿Te gustan los gatos?",
+        "en": "Do you like cats?"
+      }
+    },
+    {
+      "front": "A lui piace il calcio, a lei piace il tennis.",
+      "back": {
+        "es": "A él le gusta el fútbol, a ella el tenis.",
+        "en": "He likes football, she likes tennis."
+      }
+    },
+    {
+      "front": "A me no, a te sì.",
+      "back": {
+        "es": "A mí no, a ti sí.",
+        "en": "Not me, but you do."
+      }
+    },
+    {
+      "front": "Vai a Roma? — Sì, ci vado domani.",
+      "back": {
+        "es": "¿Vas a Roma? — Sí, voy mañana.",
+        "en": "Are you going to Rome? — Yes, I'm going tomorrow."
+      }
+    },
+    {
+      "front": "Ci sono stato l'anno scorso.",
+      "back": {
+        "es": "Estuve allí el año pasado.",
+        "en": "I was there last year."
+      }
+    },
+    {
+      "front": "Ci penso io.",
+      "back": {
+        "es": "Yo me ocupo / yo lo pienso.",
+        "en": "I'll take care of it."
+      }
+    },
+    {
+      "front": "Ne vuoi ancora? — No, grazie, ne ho abbastanza.",
+      "back": {
+        "es": "¿Quieres más? — No, gracias, ya tengo bastante.",
+        "en": "Do you want some more? — No, thanks, I have enough."
+      }
+    },
+    {
+      "front": "Quanti fratelli hai? — Ne ho due.",
+      "back": {
+        "es": "¿Cuántos hermanos tienes? — Tengo dos.",
+        "en": "How many brothers do you have? — I have two."
+      }
+    },
+    {
+      "front": "Parlo spesso di te; ne parlo con tutti.",
+      "back": {
+        "es": "Hablo a menudo de ti; hablo de ello con todos.",
+        "en": "I often talk about you; I talk about it with everyone."
+      }
+    },
+    {
+      "front": "Ne ho voglia.",
+      "back": {
+        "es": "Tengo ganas (de eso).",
+        "en": "I feel like it."
+      }
+    },
+    {
+      "front": "Dove sono le mie chiavi? — Sono sul tavolo.",
+      "back": {
+        "es": "¿Dónde están mis llaves? — Están sobre la mesa.",
+        "en": "Where are my keys? — They are on the table."
+      }
+    },
+    {
+      "front": "Questa è la mia macchina e quella è la tua.",
+      "back": {
+        "es": "Este es mi coche y aquel es el tuyo.",
+        "en": "This is my car and that one is yours."
+      }
+    },
+    {
+      "front": "I miei genitori vivono a Torino.",
+      "back": {
+        "es": "Mis padres viven en Turín.",
+        "en": "My parents live in Turin."
+      }
+    },
+    {
+      "front": "Mia sorella ha trent'anni.",
+      "back": {
+        "es": "Mi hermana tiene treinta años.",
+        "en": "My sister is thirty."
+      }
+    },
+    {
+      "front": "Le mie sorelle abitano vicino a me.",
+      "back": {
+        "es": "Mis hermanas viven cerca de mí.",
+        "en": "My sisters live near me."
+      }
+    },
+    {
+      "front": "Il suo amico è molto gentile.",
+      "back": {
+        "es": "Su amigo es muy amable.",
+        "en": "His/her friend is very kind."
+      }
+    },
+    {
+      "front": "Il loro figlio studia medicina.",
+      "back": {
+        "es": "Su hijo estudia medicina.",
+        "en": "Their son studies medicine."
+      }
+    },
+    {
+      "front": "Questo è il nostro cane.",
+      "back": {
+        "es": "Este es nuestro perro.",
+        "en": "This is our dog."
+      }
+    },
+    {
+      "front": "Quel ragazzo è un mio collega.",
+      "back": {
+        "es": "Ese chico es un compañero mío.",
+        "en": "That boy is a colleague of mine."
+      }
+    },
+    {
+      "front": "Questo zaino è mio, quello è tuo.",
+      "back": {
+        "es": "Esta mochila es mía, aquella es tuya.",
+        "en": "This backpack is mine, that one is yours."
+      }
+    },
+    {
+      "front": "Quale preferisci: questo o quello?",
+      "back": {
+        "es": "¿Cuál prefieres: este o aquel?",
+        "en": "Which do you prefer: this one or that one?"
+      }
+    },
+    {
+      "front": "Quella casa laggiù è bellissima.",
+      "back": {
+        "es": "Aquella casa de allá es preciosa.",
+        "en": "That house over there is gorgeous."
+      }
+    },
+    {
+      "front": "Quello studente è molto bravo.",
+      "back": {
+        "es": "Ese estudiante es muy bueno.",
+        "en": "That student is very good."
+      }
+    },
+    {
+      "front": "Quell'amico di Paolo non mi piace.",
+      "back": {
+        "es": "Ese amigo de Paolo no me gusta.",
+        "en": "I don't like that friend of Paolo's."
+      }
+    },
+    {
+      "front": "Dammi il libro, per favore.",
+      "back": {
+        "es": "Dame el libro, por favor.",
+        "en": "Give me the book, please."
+      }
+    },
+    {
+      "front": "Dimmi la verità.",
+      "back": {
+        "es": "Dime la verdad.",
+        "en": "Tell me the truth."
+      }
+    },
+    {
+      "front": "Aspettami!",
+      "back": {
+        "es": "¡Espérame!",
+        "en": "Wait for me!"
+      }
+    },
+    {
+      "front": "Non farlo!",
+      "back": {
+        "es": "¡No lo hagas!",
+        "en": "Don't do it!"
+      }
+    },
+    {
+      "front": "Chiamami domani.",
+      "back": {
+        "es": "Llámame mañana.",
+        "en": "Call me tomorrow."
+      }
+    },
+    {
+      "front": "Scrivimi quando arrivi.",
+      "back": {
+        "es": "Escríbeme cuando llegues.",
+        "en": "Write to me when you arrive."
+      }
+    },
+    {
+      "front": "Guarda! — Dove? Non lo vedo.",
+      "back": {
+        "es": "¡Mira! — ¿Dónde? No lo veo.",
+        "en": "Look! — Where? I can't see it."
+      }
+    },
+    {
+      "front": "Eccomi!",
+      "back": {
+        "es": "¡Aquí estoy!",
+        "en": "Here I am!"
+      }
+    },
+    {
+      "front": "Eccolo!",
+      "back": {
+        "es": "¡Aquí está!",
+        "en": "Here it is!"
+      }
+    },
+    {
+      "front": "Qualcuno mi ha chiamato?",
+      "back": {
+        "es": "¿Me ha llamado alguien?",
+        "en": "Did anyone call me?"
+      }
+    },
+    {
+      "front": "Non c'è nessuno.",
+      "back": {
+        "es": "No hay nadie.",
+        "en": "There is nobody."
+      }
+    },
+    {
+      "front": "Non ho visto niente.",
+      "back": {
+        "es": "No he visto nada.",
+        "en": "I didn't see anything."
+      }
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+name: Release
+
+# Builds what people download: an installer for each system (each carries its own Java and its own database, so it needs
+# no Docker and no Java) and one jar that runs anywhere with Java 25. Push a tag such as v1.0.0 to publish them; one with a
+# suffix (v1.1.0-rc1) is published as a pre-release, which "latest" links (the landing page, install.sh) never point to.
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  tag:
+    name: The tag is a version
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          [[ "$GITHUB_REF_NAME" =~ ^v[1-9][0-9]*\.[0-9]+\.[0-9]+(-[0-9A-Za-z.]+)?$ ]] \
+            || { echo "::error::$GITHUB_REF_NAME is not a version such as v1.0.0 (macOS does not accept one that starts with 0)"; exit 1; }
+
+  # the same checks as every push: tests, coverage, type check
+  tests:
+    needs: tag
+    uses: ./.github/workflows/ci.yml
+
+  # every installer is built, installed and used on a machine of its own system (installers.yml) before anything is published
+  installer:
+    needs: tag
+    uses: ./.github/workflows/installers.yml
+
+  jar:
+    name: One jar for every system
+    needs: tag
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with: {distribution: temurin, java-version: 25, cache: maven}
+      - uses: actions/setup-node@v7
+        with: {node-version: 22, cache: npm, cache-dependency-path: frontend/package-lock.json}
+      - run: ./mvnw -B -q -DskipTests -Dall-platforms "-Drevision=${GITHUB_REF_NAME#v}" "-Dbuild.commit=$GITHUB_SHA" package
+      - run: cp target/simplelingo-*.jar simplelingo.jar
+      - name: It starts and works
+        run: |
+          printf '#!/bin/sh\nexec java -jar "%s/simplelingo.jar" "$@"\n' "$PWD" > "$RUNNER_TEMP/simplelingo" && chmod +x "$RUNNER_TEMP/simplelingo"
+          ./scripts/test-installer.sh "$RUNNER_TEMP/simplelingo"
+      - uses: actions/upload-artifact@v7
+        with: {name: jar, path: simplelingo.jar, if-no-files-found: error}
+
+  publish:
+    name: Publish the release
+    needs: [tests, installer, jar]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with: {path: assets, pattern: '{jar,installer-*}', merge-multiple: true}
+      - name: Everything is there
+        run: |
+          cd assets
+          for f in simplelingo.jar SimpleLingo-{linux-x64.deb,linux-arm64.deb,windows-x64.msi,macos-x64.dmg,macos-arm64.dmg}; do [ -s "$f" ] || { echo "::error::$f is missing"; exit 1; }; done
+          sha256sum * > SHA256SUMS.txt && cat SHA256SUMS.txt
+      # pinned to a commit: it is the only third-party action that can write to the repository
+      - uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5 # v3.1.1
+        with:
+          files: assets/*
+          generate_release_notes: true
+          prerelease: ${{ contains(github.ref_name, '-') }}

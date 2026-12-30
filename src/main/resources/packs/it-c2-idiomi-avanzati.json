@@ -1,0 +1,383 @@
+{
+  "id": "it-c2-idiomi-avanzati",
+  "language": "it",
+  "level": "C2",
+  "title": {
+    "es": "Italiano C2: Locuciones y modismos avanzados",
+    "en": "Italian C2: Advanced idioms and set phrases"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "A bocca asciutta",
+      "back": {
+        "es": "Con las manos vacías / sin nada",
+        "en": "Empty-handed"
+      }
+    },
+    {
+      "front": "A spron battuto",
+      "back": {
+        "es": "A toda prisa",
+        "en": "At full speed"
+      }
+    },
+    {
+      "front": "A tutto spiano",
+      "back": {
+        "es": "A todo trapo / sin freno",
+        "en": "Full blast"
+      }
+    },
+    {
+      "front": "Alla chetichella",
+      "back": {
+        "es": "A la chita callando",
+        "en": "On the sly"
+      }
+    },
+    {
+      "front": "Alla bell'e meglio",
+      "back": {
+        "es": "Como buenamente se puede",
+        "en": "As best one can / any old how"
+      }
+    },
+    {
+      "front": "A più non posso",
+      "back": {
+        "es": "Con todas las fuerzas",
+        "en": "As much as one can"
+      }
+    },
+    {
+      "front": "A denti stretti",
+      "back": {
+        "es": "Apretando los dientes",
+        "en": "Through gritted teeth"
+      }
+    },
+    {
+      "front": "Con il cuore in mano",
+      "back": {
+        "es": "Con el corazón en la mano",
+        "en": "With heartfelt sincerity"
+      }
+    },
+    {
+      "front": "Con le pive nel sacco",
+      "back": {
+        "es": "Con las orejas gachas",
+        "en": "With one's tail between one's legs"
+      }
+    },
+    {
+      "front": "Di punto in bianco",
+      "back": {
+        "es": "De buenas a primeras",
+        "en": "Out of the blue"
+      }
+    },
+    {
+      "front": "Di sana pianta",
+      "back": {
+        "es": "De cabo a rabo / de raíz",
+        "en": "From scratch / completely"
+      }
+    },
+    {
+      "front": "In quattro e quattr'otto",
+      "back": {
+        "es": "En un abrir y cerrar de ojos",
+        "en": "In the blink of an eye"
+      }
+    },
+    {
+      "front": "In punta di piedi",
+      "back": {
+        "es": "De puntillas",
+        "en": "On tiptoe"
+      }
+    },
+    {
+      "front": "In barba a qualcuno",
+      "back": {
+        "es": "A pesar de alguien / a su costa",
+        "en": "In defiance of someone"
+      }
+    },
+    {
+      "front": "Per filo e per segno",
+      "back": {
+        "es": "Con pelos y señales",
+        "en": "In minute detail"
+      }
+    },
+    {
+      "front": "Per un pelo",
+      "back": {
+        "es": "Por los pelos",
+        "en": "By a whisker"
+      }
+    },
+    {
+      "front": "Per sentito dire",
+      "back": {
+        "es": "De oídas",
+        "en": "By hearsay"
+      }
+    },
+    {
+      "front": "Sul filo del rasoio",
+      "back": {
+        "es": "Al filo de la navaja",
+        "en": "On a knife-edge"
+      }
+    },
+    {
+      "front": "Su due piedi",
+      "back": {
+        "es": "Sobre la marcha / sin pensarlo",
+        "en": "On the spot"
+      }
+    },
+    {
+      "front": "Il vaso di Pandora",
+      "back": {
+        "es": "La caja de Pandora",
+        "en": "Pandora's box"
+      }
+    },
+    {
+      "front": "Il canto del cigno",
+      "back": {
+        "es": "El canto del cisne",
+        "en": "The swan song"
+      }
+    },
+    {
+      "front": "Un fuoco di paglia",
+      "back": {
+        "es": "Fuego de paja",
+        "en": "A flash in the pan"
+      }
+    },
+    {
+      "front": "Un'arma a doppio taglio",
+      "back": {
+        "es": "Un arma de doble filo",
+        "en": "A double-edged sword"
+      }
+    },
+    {
+      "front": "Il tallone d'Achille",
+      "back": {
+        "es": "El talón de Aquiles",
+        "en": "Achilles' heel"
+      }
+    },
+    {
+      "front": "Il pomo della discordia",
+      "back": {
+        "es": "La manzana de la discordia",
+        "en": "The bone of contention"
+      }
+    },
+    {
+      "front": "La goccia che fa traboccare il vaso",
+      "back": {
+        "es": "La gota que colma el vaso",
+        "en": "The straw that breaks the camel's back"
+      }
+    },
+    {
+      "front": "La punta dell'iceberg",
+      "back": {
+        "es": "La punta del iceberg",
+        "en": "The tip of the iceberg"
+      }
+    },
+    {
+      "front": "Una spada di Damocle",
+      "back": {
+        "es": "Una espada de Damocles",
+        "en": "A sword of Damocles"
+      }
+    },
+    {
+      "front": "Una vittoria di Pirro",
+      "back": {
+        "es": "Una victoria pírrica",
+        "en": "A Pyrrhic victory"
+      }
+    },
+    {
+      "front": "Avere le spalle coperte",
+      "back": {
+        "es": "Tener las espaldas cubiertas",
+        "en": "To have someone to back one up"
+      }
+    },
+    {
+      "front": "Avere una spina nel fianco",
+      "back": {
+        "es": "Tener una espina clavada",
+        "en": "To have a thorn in one's side"
+      }
+    },
+    {
+      "front": "Avere il dente avvelenato",
+      "back": {
+        "es": "Guardar rencor",
+        "en": "To bear a grudge"
+      }
+    },
+    {
+      "front": "Avere la coda di paglia",
+      "back": {
+        "es": "Tener cargo de conciencia",
+        "en": "To have a guilty conscience"
+      }
+    },
+    {
+      "front": "Avere carta bianca",
+      "back": {
+        "es": "Tener carta blanca",
+        "en": "To have carte blanche"
+      }
+    },
+    {
+      "front": "Avere voce in capitolo",
+      "back": {
+        "es": "Tener voz y voto",
+        "en": "To have a say"
+      }
+    },
+    {
+      "front": "Avere le carte in regola",
+      "back": {
+        "es": "Tener los papeles en regla",
+        "en": "To have all the right credentials"
+      }
+    },
+    {
+      "front": "Averne fin sopra i capelli",
+      "back": {
+        "es": "Estar hasta la coronilla",
+        "en": "To be fed up to the back teeth"
+      }
+    },
+    {
+      "front": "Beccarsi una lavata di capo",
+      "back": {
+        "es": "Llevarse una bronca",
+        "en": "To get a dressing-down"
+      }
+    },
+    {
+      "front": "Cadere in piedi",
+      "back": {
+        "es": "Salir bien parado",
+        "en": "To land on one's feet"
+      }
+    },
+    {
+      "front": "Cavarsi d'impiccio",
+      "back": {
+        "es": "Salir de un apuro",
+        "en": "To get out of a scrape"
+      }
+    },
+    {
+      "front": "Chiudere i battenti",
+      "back": {
+        "es": "Cerrar el negocio",
+        "en": "To shut up shop"
+      }
+    },
+    {
+      "front": "Dare di matto",
+      "back": {
+        "es": "Volverse loco",
+        "en": "To go crazy"
+      }
+    },
+    {
+      "front": "Darsi alla macchia",
+      "back": {
+        "es": "Echarse al monte / desaparecer",
+        "en": "To go into hiding"
+      }
+    },
+    {
+      "front": "Fare le ore piccole",
+      "back": {
+        "es": "Trasnochar",
+        "en": "To stay up into the small hours"
+      }
+    },
+    {
+      "front": "Fare fiasco",
+      "back": {
+        "es": "Fracasar estrepitosamente",
+        "en": "To flop"
+      }
+    },
+    {
+      "front": "Fare il muso",
+      "back": {
+        "es": "Poner mala cara",
+        "en": "To sulk"
+      }
+    },
+    {
+      "front": "Girare a vuoto",
+      "back": {
+        "es": "Dar vueltas en el vacío",
+        "en": "To spin one's wheels"
+      }
+    },
+    {
+      "front": "Lasciare il tempo che trova",
+      "back": {
+        "es": "Quedar todo igual",
+        "en": "To change nothing"
+      }
+    },
+    {
+      "front": "Montarsi la testa",
+      "back": {
+        "es": "Subírsele a uno los humos",
+        "en": "To get a swollen head"
+      }
+    },
+    {
+      "front": "Perdere la bussola",
+      "back": {
+        "es": "Perder el norte",
+        "en": "To lose one's bearings"
+      }
+    },
+    {
+      "front": "Piantare in asso",
+      "back": {
+        "es": "Dejar plantado",
+        "en": "To leave in the lurch"
+      }
+    },
+    {
+      "front": "Restare con un palmo di naso",
+      "back": {
+        "es": "Quedarse con un palmo de narices",
+        "en": "To be left disappointed"
+      }
+    },
+    {
+      "front": "Vuotare il sacco",
+      "back": {
+        "es": "Soltar prenda / confesarlo todo",
+        "en": "To spill the beans"
+      }
+    }
+  ]
+}

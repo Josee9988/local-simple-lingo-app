@@ -1,0 +1,376 @@
+{
+  "id": "it-b1-pronomi-relativi",
+  "language": "it",
+  "level": "B1",
+  "title": {
+    "es": "Italiano B1: Pronombres combinados y oraciones de relativo",
+    "en": "Italian B1: Combined pronouns and relative clauses"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Me lo dai?",
+      "back": {
+        "es": "¿Me lo das?",
+        "en": "Will you give it to me?"
+      }
+    },
+    {
+      "front": "Te lo spiego domani.",
+      "back": {
+        "es": "Te lo explico mañana.",
+        "en": "I'll explain it to you tomorrow."
+      }
+    },
+    {
+      "front": "Ce la fai da solo?",
+      "back": {
+        "es": "¿Puedes tú solo?",
+        "en": "Can you manage on your own?"
+      }
+    },
+    {
+      "front": "Non ce la faccio più.",
+      "back": {
+        "es": "Ya no puedo más.",
+        "en": "I can't take any more."
+      }
+    },
+    {
+      "front": "Gliel'ho detto ieri.",
+      "back": {
+        "es": "Se lo dije ayer.",
+        "en": "I told him/her yesterday."
+      }
+    },
+    {
+      "front": "Glielo porto io.",
+      "back": {
+        "es": "Se lo llevo yo.",
+        "en": "I'll take it to him/her."
+      }
+    },
+    {
+      "front": "Ve lo mando stasera.",
+      "back": {
+        "es": "Os lo mando esta noche.",
+        "en": "I'll send it to you tonight."
+      }
+    },
+    {
+      "front": "Me ne parli dopo?",
+      "back": {
+        "es": "¿Me hablas de ello luego?",
+        "en": "Will you tell me about it later?"
+      }
+    },
+    {
+      "front": "Ce ne andiamo.",
+      "back": {
+        "es": "Nos vamos.",
+        "en": "We're leaving."
+      }
+    },
+    {
+      "front": "Se ne è andato senza salutare.",
+      "back": {
+        "es": "Se fue sin despedirse.",
+        "en": "He left without saying goodbye."
+      }
+    },
+    {
+      "front": "Me la sono cavata bene.",
+      "back": {
+        "es": "Me las arreglé bien.",
+        "en": "I managed well."
+      }
+    },
+    {
+      "front": "Non te l'avevo detto?",
+      "back": {
+        "es": "¿No te lo había dicho?",
+        "en": "Hadn't I told you?"
+      }
+    },
+    {
+      "front": "Dammelo subito!",
+      "back": {
+        "es": "¡Dámelo ya!",
+        "en": "Give it to me now!"
+      }
+    },
+    {
+      "front": "Dimmelo con calma.",
+      "back": {
+        "es": "Dímelo con calma.",
+        "en": "Tell me calmly."
+      }
+    },
+    {
+      "front": "Portamele domani.",
+      "back": {
+        "es": "Tráemelas mañana.",
+        "en": "Bring them to me tomorrow."
+      }
+    },
+    {
+      "front": "Mandaglielo per mail.",
+      "back": {
+        "es": "Envíaselo por correo.",
+        "en": "Send it to him/her by email."
+      }
+    },
+    {
+      "front": "Non dirmelo!",
+      "back": {
+        "es": "¡No me lo digas!",
+        "en": "Don't tell me!"
+      }
+    },
+    {
+      "front": "L'uomo che parla è mio zio.",
+      "back": {
+        "es": "El hombre que habla es mi tío.",
+        "en": "The man who is speaking is my uncle."
+      }
+    },
+    {
+      "front": "Il libro che ho letto è bellissimo.",
+      "back": {
+        "es": "El libro que he leído es precioso.",
+        "en": "The book I read is wonderful."
+      }
+    },
+    {
+      "front": "La ragazza di cui ti ho parlato è qui.",
+      "back": {
+        "es": "La chica de la que te hablé está aquí.",
+        "en": "The girl I told you about is here."
+      }
+    },
+    {
+      "front": "Il film di cui parli non l'ho visto.",
+      "back": {
+        "es": "No he visto la película de la que hablas.",
+        "en": "I haven't seen the film you're talking about."
+      }
+    },
+    {
+      "front": "La città in cui sono nato è piccola.",
+      "back": {
+        "es": "La ciudad en la que nací es pequeña.",
+        "en": "The city I was born in is small."
+      }
+    },
+    {
+      "front": "L'amico con cui viaggio è francese.",
+      "back": {
+        "es": "El amigo con el que viajo es francés.",
+        "en": "The friend I'm travelling with is French."
+      }
+    },
+    {
+      "front": "Il ristorante dove mangiamo è vicino.",
+      "back": {
+        "es": "El restaurante donde comemos está cerca.",
+        "en": "The restaurant where we eat is nearby."
+      }
+    },
+    {
+      "front": "Ecco la persona a cui devi scrivere.",
+      "back": {
+        "es": "Esta es la persona a quien debes escribir.",
+        "en": "Here is the person you have to write to."
+      }
+    },
+    {
+      "front": "Non ho capito ciò che hai detto.",
+      "back": {
+        "es": "No he entendido lo que has dicho.",
+        "en": "I didn't understand what you said."
+      }
+    },
+    {
+      "front": "Quello che dici è vero.",
+      "back": {
+        "es": "Lo que dices es verdad.",
+        "en": "What you say is true."
+      }
+    },
+    {
+      "front": "Chi dorme non piglia pesci.",
+      "back": {
+        "es": "Quien duerme no pesca.",
+        "en": "He who sleeps catches no fish."
+      }
+    },
+    {
+      "front": "Chiunque può provare.",
+      "back": {
+        "es": "Cualquiera puede probar.",
+        "en": "Anyone can try."
+      }
+    },
+    {
+      "front": "Qualunque cosa succeda, ti aiuterò.",
+      "back": {
+        "es": "Pase lo que pase, te ayudaré.",
+        "en": "Whatever happens, I'll help you."
+      }
+    },
+    {
+      "front": "Dovunque tu vada, ti penserò.",
+      "back": {
+        "es": "Vayas donde vayas, pensaré en ti.",
+        "en": "Wherever you go, I'll think of you."
+      }
+    },
+    {
+      "front": "Questo è il libro che mi hai regalato.",
+      "back": {
+        "es": "Este es el libro que me regalaste.",
+        "en": "This is the book you gave me."
+      }
+    },
+    {
+      "front": "L'ho visto in un negozio che si chiama \"Il Gufo\".",
+      "back": {
+        "es": "Lo vi en una tienda que se llama \"Il Gufo\".",
+        "en": "I saw it in a shop called \"Il Gufo\"."
+      }
+    },
+    {
+      "front": "La macchina che ho comprato è usata.",
+      "back": {
+        "es": "El coche que compré es de segunda mano.",
+        "en": "The car I bought is second-hand."
+      }
+    },
+    {
+      "front": "Le scarpe che hai comprato sono belle.",
+      "back": {
+        "es": "Los zapatos que has comprado son bonitos.",
+        "en": "The shoes you bought are nice."
+      }
+    },
+    {
+      "front": "Ha comprato i fiori e li ha messi in un vaso.",
+      "back": {
+        "es": "Compró las flores y las puso en un jarrón.",
+        "en": "He bought the flowers and put them in a vase."
+      }
+    },
+    {
+      "front": "Le ho viste e le ho salutate.",
+      "back": {
+        "es": "Las vi y las saludé.",
+        "en": "I saw them and greeted them."
+      }
+    },
+    {
+      "front": "Hai visto Anna? — Sì, l'ho vista.",
+      "back": {
+        "es": "¿Has visto a Anna? — Sí, la he visto.",
+        "en": "Have you seen Anna? — Yes, I've seen her."
+      }
+    },
+    {
+      "front": "Quanti libri hai letto? — Ne ho letti cinque.",
+      "back": {
+        "es": "¿Cuántos libros has leído? — He leído cinco.",
+        "en": "How many books have you read? — I've read five."
+      }
+    },
+    {
+      "front": "Di vino ne ho bevuto poco.",
+      "back": {
+        "es": "De vino he bebido poco.",
+        "en": "I've drunk little wine."
+      }
+    },
+    {
+      "front": "Ci vuole un'ora per arrivare.",
+      "back": {
+        "es": "Se tarda una hora en llegar.",
+        "en": "It takes an hour to get there."
+      }
+    },
+    {
+      "front": "Ci vogliono due ore di treno.",
+      "back": {
+        "es": "Hacen falta dos horas de tren.",
+        "en": "It takes two hours by train."
+      }
+    },
+    {
+      "front": "Ci metto mezz'ora a prepararmi.",
+      "back": {
+        "es": "Tardo media hora en prepararme.",
+        "en": "It takes me half an hour to get ready."
+      }
+    },
+    {
+      "front": "Che cosa ci guadagni?",
+      "back": {
+        "es": "¿Qué ganas con ello?",
+        "en": "What do you get out of it?"
+      }
+    },
+    {
+      "front": "Non ci credo.",
+      "back": {
+        "es": "No me lo creo.",
+        "en": "I don't believe it."
+      }
+    },
+    {
+      "front": "Ci tengo molto.",
+      "back": {
+        "es": "Me importa mucho.",
+        "en": "It matters a lot to me."
+      }
+    },
+    {
+      "front": "Ci sentiamo domani.",
+      "back": {
+        "es": "Hablamos mañana.",
+        "en": "We'll talk tomorrow."
+      }
+    },
+    {
+      "front": "Ci vediamo presto.",
+      "back": {
+        "es": "Nos vemos pronto.",
+        "en": "See you soon."
+      }
+    },
+    {
+      "front": "Chi è venuto alla festa?",
+      "back": {
+        "es": "¿Quién vino a la fiesta?",
+        "en": "Who came to the party?"
+      }
+    },
+    {
+      "front": "Con chi parli?",
+      "back": {
+        "es": "¿Con quién hablas?",
+        "en": "Who are you talking to?"
+      }
+    },
+    {
+      "front": "Di chi è questa borsa?",
+      "back": {
+        "es": "¿De quién es este bolso?",
+        "en": "Whose bag is this?"
+      }
+    },
+    {
+      "front": "Quale preferisci?",
+      "back": {
+        "es": "¿Cuál prefieres?",
+        "en": "Which one do you prefer?"
+      }
+    }
+  ]
+}

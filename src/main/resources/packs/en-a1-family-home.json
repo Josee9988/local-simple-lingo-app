@@ -1,0 +1,258 @@
+{
+  "id": "en-a1-family-home",
+  "language": "en",
+  "level": "A1",
+  "title": {
+    "es": "Inglés A1: familia, casa y colores",
+    "en": "English A1: family, home and colours"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "family",
+      "back": {
+        "es": "familia"
+      }
+    },
+    {
+      "front": "mother",
+      "back": {
+        "es": "madre"
+      }
+    },
+    {
+      "front": "father",
+      "back": {
+        "es": "padre"
+      }
+    },
+    {
+      "front": "brother",
+      "back": {
+        "es": "hermano"
+      }
+    },
+    {
+      "front": "sister",
+      "back": {
+        "es": "hermana"
+      }
+    },
+    {
+      "front": "son",
+      "back": {
+        "es": "hijo"
+      }
+    },
+    {
+      "front": "daughter",
+      "back": {
+        "es": "hija"
+      }
+    },
+    {
+      "front": "grandfather",
+      "back": {
+        "es": "abuelo"
+      }
+    },
+    {
+      "front": "grandmother",
+      "back": {
+        "es": "abuela"
+      }
+    },
+    {
+      "front": "uncle",
+      "back": {
+        "es": "tío"
+      }
+    },
+    {
+      "front": "aunt",
+      "back": {
+        "es": "tía"
+      }
+    },
+    {
+      "front": "husband",
+      "back": {
+        "es": "marido"
+      }
+    },
+    {
+      "front": "wife",
+      "back": {
+        "es": "esposa"
+      }
+    },
+    {
+      "front": "friend",
+      "back": {
+        "es": "amigo / amiga"
+      }
+    },
+    {
+      "front": "child",
+      "back": {
+        "es": "niño / niña"
+      }
+    },
+    {
+      "front": "neighbour",
+      "back": {
+        "es": "vecino"
+      }
+    },
+    {
+      "front": "house",
+      "back": {
+        "es": "casa"
+      }
+    },
+    {
+      "front": "flat",
+      "back": {
+        "es": "piso (UK)"
+      }
+    },
+    {
+      "front": "room",
+      "back": {
+        "es": "habitación"
+      }
+    },
+    {
+      "front": "kitchen",
+      "back": {
+        "es": "cocina"
+      }
+    },
+    {
+      "front": "bathroom",
+      "back": {
+        "es": "baño"
+      }
+    },
+    {
+      "front": "bedroom",
+      "back": {
+        "es": "dormitorio"
+      }
+    },
+    {
+      "front": "living room",
+      "back": {
+        "es": "salón"
+      }
+    },
+    {
+      "front": "door",
+      "back": {
+        "es": "puerta"
+      }
+    },
+    {
+      "front": "window",
+      "back": {
+        "es": "ventana"
+      }
+    },
+    {
+      "front": "table",
+      "back": {
+        "es": "mesa"
+      }
+    },
+    {
+      "front": "chair",
+      "back": {
+        "es": "silla"
+      }
+    },
+    {
+      "front": "bed",
+      "back": {
+        "es": "cama"
+      }
+    },
+    {
+      "front": "key",
+      "back": {
+        "es": "llave"
+      }
+    },
+    {
+      "front": "book",
+      "back": {
+        "es": "libro"
+      }
+    },
+    {
+      "front": "phone",
+      "back": {
+        "es": "teléfono"
+      }
+    },
+    {
+      "front": "red",
+      "back": {
+        "es": "rojo"
+      }
+    },
+    {
+      "front": "blue",
+      "back": {
+        "es": "azul"
+      }
+    },
+    {
+      "front": "green",
+      "back": {
+        "es": "verde"
+      }
+    },
+    {
+      "front": "yellow",
+      "back": {
+        "es": "amarillo"
+      }
+    },
+    {
+      "front": "black",
+      "back": {
+        "es": "negro"
+      }
+    },
+    {
+      "front": "white",
+      "back": {
+        "es": "blanco"
+      }
+    },
+    {
+      "front": "grey",
+      "back": {
+        "es": "gris"
+      }
+    },
+    {
+      "front": "small",
+      "back": {
+        "es": "pequeño"
+      }
+    },
+    {
+      "front": "big",
+      "back": {
+        "es": "grande"
+      }
+    },
+    {
+      "front": "new",
+      "back": {
+        "es": "nuevo"
+      }
+    }
+  ]
+}

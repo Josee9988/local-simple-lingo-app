@@ -1,0 +1,292 @@
+{
+  "id": "it-a1-verbi",
+  "language": "it",
+  "level": "A1",
+  "title": {
+    "es": "Italiano A1: Verbos esenciales",
+    "en": "Italian A1: Essential verbs"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "essere",
+      "back": {
+        "es": "ser / estar",
+        "en": "to be"
+      }
+    },
+    {
+      "front": "avere",
+      "back": {
+        "es": "tener / haber",
+        "en": "to have"
+      }
+    },
+    {
+      "front": "fare",
+      "back": {
+        "es": "hacer",
+        "en": "to do / to make"
+      }
+    },
+    {
+      "front": "andare",
+      "back": {
+        "es": "ir",
+        "en": "to go"
+      }
+    },
+    {
+      "front": "venire",
+      "back": {
+        "es": "venir",
+        "en": "to come"
+      }
+    },
+    {
+      "front": "stare",
+      "back": {
+        "es": "estar / quedarse",
+        "en": "to stay / to be"
+      }
+    },
+    {
+      "front": "dire",
+      "back": {
+        "es": "decir",
+        "en": "to say"
+      }
+    },
+    {
+      "front": "vedere",
+      "back": {
+        "es": "ver",
+        "en": "to see"
+      }
+    },
+    {
+      "front": "sapere",
+      "back": {
+        "es": "saber",
+        "en": "to know (a fact)"
+      }
+    },
+    {
+      "front": "conoscere",
+      "back": {
+        "es": "conocer",
+        "en": "to know (a person)"
+      }
+    },
+    {
+      "front": "volere",
+      "back": {
+        "es": "querer",
+        "en": "to want"
+      }
+    },
+    {
+      "front": "potere",
+      "back": {
+        "es": "poder",
+        "en": "can / to be able"
+      }
+    },
+    {
+      "front": "dovere",
+      "back": {
+        "es": "deber / tener que",
+        "en": "must / to have to"
+      }
+    },
+    {
+      "front": "mangiare",
+      "back": {
+        "es": "comer",
+        "en": "to eat"
+      }
+    },
+    {
+      "front": "bere",
+      "back": {
+        "es": "beber",
+        "en": "to drink"
+      }
+    },
+    {
+      "front": "dormire",
+      "back": {
+        "es": "dormir",
+        "en": "to sleep"
+      }
+    },
+    {
+      "front": "parlare",
+      "back": {
+        "es": "hablar",
+        "en": "to speak"
+      }
+    },
+    {
+      "front": "capire",
+      "back": {
+        "es": "entender",
+        "en": "to understand"
+      }
+    },
+    {
+      "front": "leggere",
+      "back": {
+        "es": "leer",
+        "en": "to read"
+      }
+    },
+    {
+      "front": "scrivere",
+      "back": {
+        "es": "escribir",
+        "en": "to write"
+      }
+    },
+    {
+      "front": "ascoltare",
+      "back": {
+        "es": "escuchar",
+        "en": "to listen"
+      }
+    },
+    {
+      "front": "guardare",
+      "back": {
+        "es": "mirar",
+        "en": "to watch / to look"
+      }
+    },
+    {
+      "front": "comprare",
+      "back": {
+        "es": "comprar",
+        "en": "to buy"
+      }
+    },
+    {
+      "front": "pagare",
+      "back": {
+        "es": "pagar",
+        "en": "to pay"
+      }
+    },
+    {
+      "front": "prendere",
+      "back": {
+        "es": "coger / tomar",
+        "en": "to take"
+      }
+    },
+    {
+      "front": "dare",
+      "back": {
+        "es": "dar",
+        "en": "to give"
+      }
+    },
+    {
+      "front": "lavorare",
+      "back": {
+        "es": "trabajar",
+        "en": "to work"
+      }
+    },
+    {
+      "front": "studiare",
+      "back": {
+        "es": "estudiar",
+        "en": "to study"
+      }
+    },
+    {
+      "front": "abitare",
+      "back": {
+        "es": "vivir (en un lugar)",
+        "en": "to live (somewhere)"
+      }
+    },
+    {
+      "front": "vivere",
+      "back": {
+        "es": "vivir",
+        "en": "to live"
+      }
+    },
+    {
+      "front": "amare",
+      "back": {
+        "es": "amar",
+        "en": "to love"
+      }
+    },
+    {
+      "front": "piacere",
+      "back": {
+        "es": "gustar",
+        "en": "to like (be pleasing)"
+      }
+    },
+    {
+      "front": "aprire",
+      "back": {
+        "es": "abrir",
+        "en": "to open"
+      }
+    },
+    {
+      "front": "chiudere",
+      "back": {
+        "es": "cerrar",
+        "en": "to close"
+      }
+    },
+    {
+      "front": "cominciare",
+      "back": {
+        "es": "empezar",
+        "en": "to begin"
+      }
+    },
+    {
+      "front": "finire",
+      "back": {
+        "es": "terminar",
+        "en": "to finish"
+      }
+    },
+    {
+      "front": "aspettare",
+      "back": {
+        "es": "esperar",
+        "en": "to wait"
+      }
+    },
+    {
+      "front": "chiamare",
+      "back": {
+        "es": "llamar",
+        "en": "to call"
+      }
+    },
+    {
+      "front": "cercare",
+      "back": {
+        "es": "buscar",
+        "en": "to look for"
+      }
+    },
+    {
+      "front": "trovare",
+      "back": {
+        "es": "encontrar",
+        "en": "to find"
+      }
+    }
+  ]
+}

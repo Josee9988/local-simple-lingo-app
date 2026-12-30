@@ -1,0 +1,299 @@
+{
+  "id": "de-a1-familie-haus",
+  "language": "de",
+  "level": "A1",
+  "title": {
+    "es": "Alemán A1: familia, casa y colores",
+    "en": "German A1: family, home and colours"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "die Familie",
+      "back": {
+        "es": "la familia",
+        "en": "family"
+      }
+    },
+    {
+      "front": "die Mutter",
+      "back": {
+        "es": "la madre",
+        "en": "mother"
+      }
+    },
+    {
+      "front": "der Vater",
+      "back": {
+        "es": "el padre",
+        "en": "father"
+      }
+    },
+    {
+      "front": "der Bruder",
+      "back": {
+        "es": "el hermano",
+        "en": "brother"
+      }
+    },
+    {
+      "front": "die Schwester",
+      "back": {
+        "es": "la hermana",
+        "en": "sister"
+      }
+    },
+    {
+      "front": "der Sohn",
+      "back": {
+        "es": "el hijo",
+        "en": "son"
+      }
+    },
+    {
+      "front": "die Tochter",
+      "back": {
+        "es": "la hija",
+        "en": "daughter"
+      }
+    },
+    {
+      "front": "der Großvater",
+      "back": {
+        "es": "el abuelo",
+        "en": "grandfather"
+      }
+    },
+    {
+      "front": "die Großmutter",
+      "back": {
+        "es": "la abuela",
+        "en": "grandmother"
+      }
+    },
+    {
+      "front": "der Onkel",
+      "back": {
+        "es": "el tío",
+        "en": "uncle"
+      }
+    },
+    {
+      "front": "die Tante",
+      "back": {
+        "es": "la tía",
+        "en": "aunt"
+      }
+    },
+    {
+      "front": "der Mann",
+      "back": {
+        "es": "el hombre / el marido",
+        "en": "man / husband"
+      }
+    },
+    {
+      "front": "die Frau",
+      "back": {
+        "es": "la mujer / la esposa",
+        "en": "woman / wife"
+      }
+    },
+    {
+      "front": "das Kind",
+      "back": {
+        "es": "el niño",
+        "en": "child"
+      }
+    },
+    {
+      "front": "der Freund",
+      "back": {
+        "es": "el amigo / el novio",
+        "en": "friend / boyfriend"
+      }
+    },
+    {
+      "front": "die Freundin",
+      "back": {
+        "es": "la amiga / la novia",
+        "en": "friend / girlfriend"
+      }
+    },
+    {
+      "front": "der Nachbar",
+      "back": {
+        "es": "el vecino",
+        "en": "neighbour"
+      }
+    },
+    {
+      "front": "das Haus",
+      "back": {
+        "es": "la casa",
+        "en": "house"
+      }
+    },
+    {
+      "front": "die Wohnung",
+      "back": {
+        "es": "el piso",
+        "en": "flat"
+      }
+    },
+    {
+      "front": "das Zimmer",
+      "back": {
+        "es": "la habitación",
+        "en": "room"
+      }
+    },
+    {
+      "front": "die Küche",
+      "back": {
+        "es": "la cocina",
+        "en": "kitchen"
+      }
+    },
+    {
+      "front": "das Bad",
+      "back": {
+        "es": "el baño",
+        "en": "bathroom"
+      }
+    },
+    {
+      "front": "das Schlafzimmer",
+      "back": {
+        "es": "el dormitorio",
+        "en": "bedroom"
+      }
+    },
+    {
+      "front": "die Tür",
+      "back": {
+        "es": "la puerta",
+        "en": "door"
+      }
+    },
+    {
+      "front": "das Fenster",
+      "back": {
+        "es": "la ventana",
+        "en": "window"
+      }
+    },
+    {
+      "front": "der Tisch",
+      "back": {
+        "es": "la mesa",
+        "en": "table"
+      }
+    },
+    {
+      "front": "der Stuhl",
+      "back": {
+        "es": "la silla",
+        "en": "chair"
+      }
+    },
+    {
+      "front": "das Bett",
+      "back": {
+        "es": "la cama",
+        "en": "bed"
+      }
+    },
+    {
+      "front": "der Schlüssel",
+      "back": {
+        "es": "la llave",
+        "en": "key"
+      }
+    },
+    {
+      "front": "das Buch",
+      "back": {
+        "es": "el libro",
+        "en": "book"
+      }
+    },
+    {
+      "front": "das Handy",
+      "back": {
+        "es": "el móvil",
+        "en": "mobile phone"
+      }
+    },
+    {
+      "front": "rot",
+      "back": {
+        "es": "rojo",
+        "en": "red"
+      }
+    },
+    {
+      "front": "blau",
+      "back": {
+        "es": "azul",
+        "en": "blue"
+      }
+    },
+    {
+      "front": "grün",
+      "back": {
+        "es": "verde",
+        "en": "green"
+      }
+    },
+    {
+      "front": "gelb",
+      "back": {
+        "es": "amarillo",
+        "en": "yellow"
+      }
+    },
+    {
+      "front": "schwarz",
+      "back": {
+        "es": "negro",
+        "en": "black"
+      }
+    },
+    {
+      "front": "weiß",
+      "back": {
+        "es": "blanco",
+        "en": "white"
+      }
+    },
+    {
+      "front": "grau",
+      "back": {
+        "es": "gris",
+        "en": "grey"
+      }
+    },
+    {
+      "front": "klein",
+      "back": {
+        "es": "pequeño",
+        "en": "small"
+      }
+    },
+    {
+      "front": "groß",
+      "back": {
+        "es": "grande",
+        "en": "big"
+      }
+    },
+    {
+      "front": "neu",
+      "back": {
+        "es": "nuevo",
+        "en": "new"
+      }
+    }
+  ]
+}

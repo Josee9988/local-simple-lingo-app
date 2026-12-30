@@ -1,0 +1,292 @@
+{
+  "id": "fr-a1-nombres",
+  "language": "fr",
+  "level": "A1",
+  "title": {
+    "es": "Francés A1: números, días y meses",
+    "en": "French A1: numbers, days and months"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "zéro",
+      "back": {
+        "es": "cero",
+        "en": "zero"
+      }
+    },
+    {
+      "front": "un",
+      "back": {
+        "es": "uno",
+        "en": "one"
+      }
+    },
+    {
+      "front": "deux",
+      "back": {
+        "es": "dos",
+        "en": "two"
+      }
+    },
+    {
+      "front": "trois",
+      "back": {
+        "es": "tres",
+        "en": "three"
+      }
+    },
+    {
+      "front": "quatre",
+      "back": {
+        "es": "cuatro",
+        "en": "four"
+      }
+    },
+    {
+      "front": "cinq",
+      "back": {
+        "es": "cinco",
+        "en": "five"
+      }
+    },
+    {
+      "front": "six",
+      "back": {
+        "es": "seis",
+        "en": "six"
+      }
+    },
+    {
+      "front": "sept",
+      "back": {
+        "es": "siete",
+        "en": "seven"
+      }
+    },
+    {
+      "front": "huit",
+      "back": {
+        "es": "ocho",
+        "en": "eight"
+      }
+    },
+    {
+      "front": "neuf",
+      "back": {
+        "es": "nueve",
+        "en": "nine"
+      }
+    },
+    {
+      "front": "dix",
+      "back": {
+        "es": "diez",
+        "en": "ten"
+      }
+    },
+    {
+      "front": "onze",
+      "back": {
+        "es": "once",
+        "en": "eleven"
+      }
+    },
+    {
+      "front": "douze",
+      "back": {
+        "es": "doce",
+        "en": "twelve"
+      }
+    },
+    {
+      "front": "vingt",
+      "back": {
+        "es": "veinte",
+        "en": "twenty"
+      }
+    },
+    {
+      "front": "trente",
+      "back": {
+        "es": "treinta",
+        "en": "thirty"
+      }
+    },
+    {
+      "front": "cinquante",
+      "back": {
+        "es": "cincuenta",
+        "en": "fifty"
+      }
+    },
+    {
+      "front": "cent",
+      "back": {
+        "es": "cien",
+        "en": "one hundred"
+      }
+    },
+    {
+      "front": "mille",
+      "back": {
+        "es": "mil",
+        "en": "one thousand"
+      }
+    },
+    {
+      "front": "lundi",
+      "back": {
+        "es": "lunes",
+        "en": "Monday"
+      }
+    },
+    {
+      "front": "mardi",
+      "back": {
+        "es": "martes",
+        "en": "Tuesday"
+      }
+    },
+    {
+      "front": "mercredi",
+      "back": {
+        "es": "miércoles",
+        "en": "Wednesday"
+      }
+    },
+    {
+      "front": "jeudi",
+      "back": {
+        "es": "jueves",
+        "en": "Thursday"
+      }
+    },
+    {
+      "front": "vendredi",
+      "back": {
+        "es": "viernes",
+        "en": "Friday"
+      }
+    },
+    {
+      "front": "samedi",
+      "back": {
+        "es": "sábado",
+        "en": "Saturday"
+      }
+    },
+    {
+      "front": "dimanche",
+      "back": {
+        "es": "domingo",
+        "en": "Sunday"
+      }
+    },
+    {
+      "front": "janvier",
+      "back": {
+        "es": "enero",
+        "en": "January"
+      }
+    },
+    {
+      "front": "février",
+      "back": {
+        "es": "febrero",
+        "en": "February"
+      }
+    },
+    {
+      "front": "mars",
+      "back": {
+        "es": "marzo",
+        "en": "March"
+      }
+    },
+    {
+      "front": "avril",
+      "back": {
+        "es": "abril",
+        "en": "April"
+      }
+    },
+    {
+      "front": "mai",
+      "back": {
+        "es": "mayo",
+        "en": "May"
+      }
+    },
+    {
+      "front": "juin",
+      "back": {
+        "es": "junio",
+        "en": "June"
+      }
+    },
+    {
+      "front": "juillet",
+      "back": {
+        "es": "julio",
+        "en": "July"
+      }
+    },
+    {
+      "front": "août",
+      "back": {
+        "es": "agosto",
+        "en": "August"
+      }
+    },
+    {
+      "front": "septembre",
+      "back": {
+        "es": "septiembre",
+        "en": "September"
+      }
+    },
+    {
+      "front": "octobre",
+      "back": {
+        "es": "octubre",
+        "en": "October"
+      }
+    },
+    {
+      "front": "novembre",
+      "back": {
+        "es": "noviembre",
+        "en": "November"
+      }
+    },
+    {
+      "front": "décembre",
+      "back": {
+        "es": "diciembre",
+        "en": "December"
+      }
+    },
+    {
+      "front": "aujourd'hui",
+      "back": {
+        "es": "hoy",
+        "en": "today"
+      }
+    },
+    {
+      "front": "demain",
+      "back": {
+        "es": "mañana",
+        "en": "tomorrow"
+      }
+    },
+    {
+      "front": "hier",
+      "back": {
+        "es": "ayer",
+        "en": "yesterday"
+      }
+    }
+  ]
+}

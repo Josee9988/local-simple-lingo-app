@@ -1,0 +1,292 @@
+{
+  "id": "pt-a1-familia-casa",
+  "language": "pt",
+  "level": "A1",
+  "title": {
+    "es": "Portugués A1: familia, casa y colores",
+    "en": "Portuguese A1: family, home and colours"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "a família",
+      "back": {
+        "es": "la familia",
+        "en": "family"
+      }
+    },
+    {
+      "front": "a mãe",
+      "back": {
+        "es": "la madre",
+        "en": "mother"
+      }
+    },
+    {
+      "front": "o pai",
+      "back": {
+        "es": "el padre",
+        "en": "father"
+      }
+    },
+    {
+      "front": "o irmão",
+      "back": {
+        "es": "el hermano",
+        "en": "brother"
+      }
+    },
+    {
+      "front": "a irmã",
+      "back": {
+        "es": "la hermana",
+        "en": "sister"
+      }
+    },
+    {
+      "front": "o filho",
+      "back": {
+        "es": "el hijo",
+        "en": "son"
+      }
+    },
+    {
+      "front": "a filha",
+      "back": {
+        "es": "la hija",
+        "en": "daughter"
+      }
+    },
+    {
+      "front": "o avô",
+      "back": {
+        "es": "el abuelo",
+        "en": "grandfather"
+      }
+    },
+    {
+      "front": "a avó",
+      "back": {
+        "es": "la abuela",
+        "en": "grandmother"
+      }
+    },
+    {
+      "front": "o tio",
+      "back": {
+        "es": "el tío",
+        "en": "uncle"
+      }
+    },
+    {
+      "front": "a tia",
+      "back": {
+        "es": "la tía",
+        "en": "aunt"
+      }
+    },
+    {
+      "front": "o marido",
+      "back": {
+        "es": "el marido",
+        "en": "husband"
+      }
+    },
+    {
+      "front": "a mulher",
+      "back": {
+        "es": "la mujer / la esposa",
+        "en": "woman / wife"
+      }
+    },
+    {
+      "front": "o amigo",
+      "back": {
+        "es": "el amigo",
+        "en": "friend"
+      }
+    },
+    {
+      "front": "a criança",
+      "back": {
+        "es": "el niño / la niña",
+        "en": "child"
+      }
+    },
+    {
+      "front": "o vizinho",
+      "back": {
+        "es": "el vecino",
+        "en": "neighbour"
+      }
+    },
+    {
+      "front": "a casa",
+      "back": {
+        "es": "la casa",
+        "en": "house"
+      }
+    },
+    {
+      "front": "o apartamento",
+      "back": {
+        "es": "el piso",
+        "en": "flat"
+      }
+    },
+    {
+      "front": "o quarto",
+      "back": {
+        "es": "la habitación",
+        "en": "bedroom / room"
+      }
+    },
+    {
+      "front": "a cozinha",
+      "back": {
+        "es": "la cocina",
+        "en": "kitchen"
+      }
+    },
+    {
+      "front": "a casa de banho",
+      "back": {
+        "es": "el baño (Portugal)",
+        "en": "bathroom (Portugal)"
+      }
+    },
+    {
+      "front": "a sala",
+      "back": {
+        "es": "el salón",
+        "en": "living room"
+      }
+    },
+    {
+      "front": "a porta",
+      "back": {
+        "es": "la puerta",
+        "en": "door"
+      }
+    },
+    {
+      "front": "a janela",
+      "back": {
+        "es": "la ventana",
+        "en": "window"
+      }
+    },
+    {
+      "front": "a mesa",
+      "back": {
+        "es": "la mesa",
+        "en": "table"
+      }
+    },
+    {
+      "front": "a cadeira",
+      "back": {
+        "es": "la silla",
+        "en": "chair"
+      }
+    },
+    {
+      "front": "a cama",
+      "back": {
+        "es": "la cama",
+        "en": "bed"
+      }
+    },
+    {
+      "front": "a chave",
+      "back": {
+        "es": "la llave",
+        "en": "key"
+      }
+    },
+    {
+      "front": "o livro",
+      "back": {
+        "es": "el libro",
+        "en": "book"
+      }
+    },
+    {
+      "front": "o telemóvel",
+      "back": {
+        "es": "el móvil (Portugal)",
+        "en": "mobile phone (Portugal)"
+      }
+    },
+    {
+      "front": "vermelho",
+      "back": {
+        "es": "rojo",
+        "en": "red"
+      }
+    },
+    {
+      "front": "azul",
+      "back": {
+        "es": "azul",
+        "en": "blue"
+      }
+    },
+    {
+      "front": "verde",
+      "back": {
+        "es": "verde",
+        "en": "green"
+      }
+    },
+    {
+      "front": "amarelo",
+      "back": {
+        "es": "amarillo",
+        "en": "yellow"
+      }
+    },
+    {
+      "front": "preto",
+      "back": {
+        "es": "negro",
+        "en": "black"
+      }
+    },
+    {
+      "front": "branco",
+      "back": {
+        "es": "blanco",
+        "en": "white"
+      }
+    },
+    {
+      "front": "cinzento",
+      "back": {
+        "es": "gris",
+        "en": "grey"
+      }
+    },
+    {
+      "front": "pequeno",
+      "back": {
+        "es": "pequeño",
+        "en": "small"
+      }
+    },
+    {
+      "front": "grande",
+      "back": {
+        "es": "grande",
+        "en": "big"
+      }
+    },
+    {
+      "front": "novo",
+      "back": {
+        "es": "nuevo",
+        "en": "new"
+      }
+    }
+  ]
+}

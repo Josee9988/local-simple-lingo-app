@@ -1,0 +1,299 @@
+{
+  "id": "de-a1-essen",
+  "language": "de",
+  "level": "A1",
+  "title": {
+    "es": "Alemán A1: comida y bebida",
+    "en": "German A1: food and drink"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "der Kaffee",
+      "back": {
+        "es": "el café",
+        "en": "coffee"
+      }
+    },
+    {
+      "front": "der Tee",
+      "back": {
+        "es": "el té",
+        "en": "tea"
+      }
+    },
+    {
+      "front": "die Milch",
+      "back": {
+        "es": "la leche",
+        "en": "milk"
+      }
+    },
+    {
+      "front": "das Wasser",
+      "back": {
+        "es": "el agua",
+        "en": "water"
+      }
+    },
+    {
+      "front": "der Wein",
+      "back": {
+        "es": "el vino",
+        "en": "wine"
+      }
+    },
+    {
+      "front": "das Bier",
+      "back": {
+        "es": "la cerveza",
+        "en": "beer"
+      }
+    },
+    {
+      "front": "der Saft",
+      "back": {
+        "es": "el zumo",
+        "en": "juice"
+      }
+    },
+    {
+      "front": "das Frühstück",
+      "back": {
+        "es": "el desayuno",
+        "en": "breakfast"
+      }
+    },
+    {
+      "front": "das Mittagessen",
+      "back": {
+        "es": "el almuerzo",
+        "en": "lunch"
+      }
+    },
+    {
+      "front": "das Abendessen",
+      "back": {
+        "es": "la cena",
+        "en": "dinner"
+      }
+    },
+    {
+      "front": "das Brot",
+      "back": {
+        "es": "el pan",
+        "en": "bread"
+      }
+    },
+    {
+      "front": "die Butter",
+      "back": {
+        "es": "la mantequilla",
+        "en": "butter"
+      }
+    },
+    {
+      "front": "der Käse",
+      "back": {
+        "es": "el queso",
+        "en": "cheese"
+      }
+    },
+    {
+      "front": "das Ei",
+      "back": {
+        "es": "el huevo",
+        "en": "egg"
+      }
+    },
+    {
+      "front": "das Fleisch",
+      "back": {
+        "es": "la carne",
+        "en": "meat"
+      }
+    },
+    {
+      "front": "der Fisch",
+      "back": {
+        "es": "el pescado",
+        "en": "fish"
+      }
+    },
+    {
+      "front": "das Hähnchen",
+      "back": {
+        "es": "el pollo",
+        "en": "chicken"
+      }
+    },
+    {
+      "front": "der Schinken",
+      "back": {
+        "es": "el jamón",
+        "en": "ham"
+      }
+    },
+    {
+      "front": "der Reis",
+      "back": {
+        "es": "el arroz",
+        "en": "rice"
+      }
+    },
+    {
+      "front": "die Nudeln",
+      "back": {
+        "es": "la pasta",
+        "en": "noodles / pasta"
+      }
+    },
+    {
+      "front": "die Suppe",
+      "back": {
+        "es": "la sopa",
+        "en": "soup"
+      }
+    },
+    {
+      "front": "der Salat",
+      "back": {
+        "es": "la ensalada",
+        "en": "salad"
+      }
+    },
+    {
+      "front": "das Gemüse",
+      "back": {
+        "es": "la verdura",
+        "en": "vegetables"
+      }
+    },
+    {
+      "front": "das Obst",
+      "back": {
+        "es": "la fruta",
+        "en": "fruit"
+      }
+    },
+    {
+      "front": "der Apfel",
+      "back": {
+        "es": "la manzana",
+        "en": "apple"
+      }
+    },
+    {
+      "front": "die Orange",
+      "back": {
+        "es": "la naranja",
+        "en": "orange"
+      }
+    },
+    {
+      "front": "die Erdbeere",
+      "back": {
+        "es": "la fresa",
+        "en": "strawberry"
+      }
+    },
+    {
+      "front": "die Tomate",
+      "back": {
+        "es": "el tomate",
+        "en": "tomato"
+      }
+    },
+    {
+      "front": "die Kartoffel",
+      "back": {
+        "es": "la patata",
+        "en": "potato"
+      }
+    },
+    {
+      "front": "die Zwiebel",
+      "back": {
+        "es": "la cebolla",
+        "en": "onion"
+      }
+    },
+    {
+      "front": "das Salz",
+      "back": {
+        "es": "la sal",
+        "en": "salt"
+      }
+    },
+    {
+      "front": "der Pfeffer",
+      "back": {
+        "es": "la pimienta",
+        "en": "pepper"
+      }
+    },
+    {
+      "front": "der Zucker",
+      "back": {
+        "es": "el azúcar",
+        "en": "sugar"
+      }
+    },
+    {
+      "front": "der Kuchen",
+      "back": {
+        "es": "la tarta",
+        "en": "cake"
+      }
+    },
+    {
+      "front": "das Eis",
+      "back": {
+        "es": "el helado",
+        "en": "ice cream"
+      }
+    },
+    {
+      "front": "der Teller",
+      "back": {
+        "es": "el plato",
+        "en": "plate"
+      }
+    },
+    {
+      "front": "das Glas",
+      "back": {
+        "es": "el vaso",
+        "en": "glass"
+      }
+    },
+    {
+      "front": "die Gabel",
+      "back": {
+        "es": "el tenedor",
+        "en": "fork"
+      }
+    },
+    {
+      "front": "das Messer",
+      "back": {
+        "es": "el cuchillo",
+        "en": "knife"
+      }
+    },
+    {
+      "front": "der Löffel",
+      "back": {
+        "es": "la cuchara",
+        "en": "spoon"
+      }
+    },
+    {
+      "front": "die Flasche",
+      "back": {
+        "es": "la botella",
+        "en": "bottle"
+      }
+    }
+  ]
+}

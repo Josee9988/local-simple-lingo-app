@@ -1,0 +1,9 @@
+[Unit]
+Description=SimpleLingo: remind me to review after logging in
+
+[Timer]
+# Counted from the start of the user's systemd instance, i.e. from login.
+OnStartupSec=1min
+
+[Install]
+WantedBy=timers.target

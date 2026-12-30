@@ -1,0 +1,299 @@
+{
+  "id": "it-a1-cibo",
+  "language": "it",
+  "level": "A1",
+  "title": {
+    "es": "Italiano A1: Comida y bebida",
+    "en": "Italian A1: Food and drink"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "il tè",
+      "back": {
+        "es": "el té",
+        "en": "tea"
+      }
+    },
+    {
+      "front": "il latte",
+      "back": {
+        "es": "la leche",
+        "en": "milk"
+      }
+    },
+    {
+      "front": "il vino",
+      "back": {
+        "es": "el vino",
+        "en": "wine"
+      }
+    },
+    {
+      "front": "la birra",
+      "back": {
+        "es": "la cerveza",
+        "en": "beer"
+      }
+    },
+    {
+      "front": "il succo",
+      "back": {
+        "es": "el zumo",
+        "en": "juice"
+      }
+    },
+    {
+      "front": "la colazione",
+      "back": {
+        "es": "el desayuno",
+        "en": "breakfast"
+      }
+    },
+    {
+      "front": "il pranzo",
+      "back": {
+        "es": "el almuerzo",
+        "en": "lunch"
+      }
+    },
+    {
+      "front": "la cena",
+      "back": {
+        "es": "la cena",
+        "en": "dinner"
+      }
+    },
+    {
+      "front": "la carne",
+      "back": {
+        "es": "la carne",
+        "en": "meat"
+      }
+    },
+    {
+      "front": "il pesce",
+      "back": {
+        "es": "el pescado",
+        "en": "fish"
+      }
+    },
+    {
+      "front": "il pollo",
+      "back": {
+        "es": "el pollo",
+        "en": "chicken"
+      }
+    },
+    {
+      "front": "il prosciutto",
+      "back": {
+        "es": "el jamón",
+        "en": "ham"
+      }
+    },
+    {
+      "front": "l'uovo",
+      "back": {
+        "es": "el huevo",
+        "en": "egg"
+      }
+    },
+    {
+      "front": "il formaggio",
+      "back": {
+        "es": "el queso",
+        "en": "cheese"
+      }
+    },
+    {
+      "front": "il riso",
+      "back": {
+        "es": "el arroz",
+        "en": "rice"
+      }
+    },
+    {
+      "front": "la pasta",
+      "back": {
+        "es": "la pasta",
+        "en": "pasta"
+      }
+    },
+    {
+      "front": "la pizza",
+      "back": {
+        "es": "la pizza",
+        "en": "pizza"
+      }
+    },
+    {
+      "front": "l'insalata",
+      "back": {
+        "es": "la ensalada",
+        "en": "salad"
+      }
+    },
+    {
+      "front": "la zuppa",
+      "back": {
+        "es": "la sopa",
+        "en": "soup"
+      }
+    },
+    {
+      "front": "la verdura",
+      "back": {
+        "es": "la verdura",
+        "en": "vegetables"
+      }
+    },
+    {
+      "front": "la frutta",
+      "back": {
+        "es": "la fruta",
+        "en": "fruit"
+      }
+    },
+    {
+      "front": "la mela",
+      "back": {
+        "es": "la manzana",
+        "en": "apple"
+      }
+    },
+    {
+      "front": "l'arancia",
+      "back": {
+        "es": "la naranja",
+        "en": "orange"
+      }
+    },
+    {
+      "front": "la banana",
+      "back": {
+        "es": "el plátano",
+        "en": "banana"
+      }
+    },
+    {
+      "front": "la fragola",
+      "back": {
+        "es": "la fresa",
+        "en": "strawberry"
+      }
+    },
+    {
+      "front": "il pomodoro",
+      "back": {
+        "es": "el tomate",
+        "en": "tomato"
+      }
+    },
+    {
+      "front": "la patata",
+      "back": {
+        "es": "la patata",
+        "en": "potato"
+      }
+    },
+    {
+      "front": "la cipolla",
+      "back": {
+        "es": "la cebolla",
+        "en": "onion"
+      }
+    },
+    {
+      "front": "l'olio",
+      "back": {
+        "es": "el aceite",
+        "en": "oil"
+      }
+    },
+    {
+      "front": "il sale",
+      "back": {
+        "es": "la sal",
+        "en": "salt"
+      }
+    },
+    {
+      "front": "il pepe",
+      "back": {
+        "es": "la pimienta",
+        "en": "pepper"
+      }
+    },
+    {
+      "front": "lo zucchero",
+      "back": {
+        "es": "el azúcar",
+        "en": "sugar"
+      }
+    },
+    {
+      "front": "il dolce",
+      "back": {
+        "es": "el postre",
+        "en": "dessert"
+      }
+    },
+    {
+      "front": "il gelato",
+      "back": {
+        "es": "el helado",
+        "en": "ice cream"
+      }
+    },
+    {
+      "front": "il cornetto",
+      "back": {
+        "es": "el cruasán",
+        "en": "croissant"
+      }
+    },
+    {
+      "front": "la bottiglia",
+      "back": {
+        "es": "la botella",
+        "en": "bottle"
+      }
+    },
+    {
+      "front": "il bicchiere",
+      "back": {
+        "es": "el vaso",
+        "en": "glass"
+      }
+    },
+    {
+      "front": "il piatto",
+      "back": {
+        "es": "el plato",
+        "en": "plate"
+      }
+    },
+    {
+      "front": "la forchetta",
+      "back": {
+        "es": "el tenedor",
+        "en": "fork"
+      }
+    },
+    {
+      "front": "il coltello",
+      "back": {
+        "es": "el cuchillo",
+        "en": "knife"
+      }
+    },
+    {
+      "front": "il cucchiaio",
+      "back": {
+        "es": "la cuchara",
+        "en": "spoon"
+      }
+    }
+  ]
+}

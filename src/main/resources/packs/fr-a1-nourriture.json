@@ -1,0 +1,299 @@
+{
+  "id": "fr-a1-nourriture",
+  "language": "fr",
+  "level": "A1",
+  "title": {
+    "es": "Francés A1: comida y bebida",
+    "en": "French A1: food and drink"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "le café",
+      "back": {
+        "es": "el café",
+        "en": "coffee"
+      }
+    },
+    {
+      "front": "le thé",
+      "back": {
+        "es": "el té",
+        "en": "tea"
+      }
+    },
+    {
+      "front": "le lait",
+      "back": {
+        "es": "la leche",
+        "en": "milk"
+      }
+    },
+    {
+      "front": "l'eau",
+      "back": {
+        "es": "el agua",
+        "en": "water"
+      }
+    },
+    {
+      "front": "le vin",
+      "back": {
+        "es": "el vino",
+        "en": "wine"
+      }
+    },
+    {
+      "front": "la bière",
+      "back": {
+        "es": "la cerveza",
+        "en": "beer"
+      }
+    },
+    {
+      "front": "le jus",
+      "back": {
+        "es": "el zumo",
+        "en": "juice"
+      }
+    },
+    {
+      "front": "le petit-déjeuner",
+      "back": {
+        "es": "el desayuno",
+        "en": "breakfast"
+      }
+    },
+    {
+      "front": "le déjeuner",
+      "back": {
+        "es": "el almuerzo",
+        "en": "lunch"
+      }
+    },
+    {
+      "front": "le dîner",
+      "back": {
+        "es": "la cena",
+        "en": "dinner"
+      }
+    },
+    {
+      "front": "le pain",
+      "back": {
+        "es": "el pan",
+        "en": "bread"
+      }
+    },
+    {
+      "front": "le beurre",
+      "back": {
+        "es": "la mantequilla",
+        "en": "butter"
+      }
+    },
+    {
+      "front": "le fromage",
+      "back": {
+        "es": "el queso",
+        "en": "cheese"
+      }
+    },
+    {
+      "front": "l'œuf",
+      "back": {
+        "es": "el huevo",
+        "en": "egg"
+      }
+    },
+    {
+      "front": "la viande",
+      "back": {
+        "es": "la carne",
+        "en": "meat"
+      }
+    },
+    {
+      "front": "le poisson",
+      "back": {
+        "es": "el pescado",
+        "en": "fish"
+      }
+    },
+    {
+      "front": "le poulet",
+      "back": {
+        "es": "el pollo",
+        "en": "chicken"
+      }
+    },
+    {
+      "front": "le jambon",
+      "back": {
+        "es": "el jamón",
+        "en": "ham"
+      }
+    },
+    {
+      "front": "le riz",
+      "back": {
+        "es": "el arroz",
+        "en": "rice"
+      }
+    },
+    {
+      "front": "les pâtes",
+      "back": {
+        "es": "la pasta",
+        "en": "pasta"
+      }
+    },
+    {
+      "front": "la soupe",
+      "back": {
+        "es": "la sopa",
+        "en": "soup"
+      }
+    },
+    {
+      "front": "la salade",
+      "back": {
+        "es": "la ensalada",
+        "en": "salad"
+      }
+    },
+    {
+      "front": "les légumes",
+      "back": {
+        "es": "las verduras",
+        "en": "vegetables"
+      }
+    },
+    {
+      "front": "les fruits",
+      "back": {
+        "es": "la fruta",
+        "en": "fruit"
+      }
+    },
+    {
+      "front": "la pomme",
+      "back": {
+        "es": "la manzana",
+        "en": "apple"
+      }
+    },
+    {
+      "front": "l'orange",
+      "back": {
+        "es": "la naranja",
+        "en": "orange"
+      }
+    },
+    {
+      "front": "la fraise",
+      "back": {
+        "es": "la fresa",
+        "en": "strawberry"
+      }
+    },
+    {
+      "front": "la tomate",
+      "back": {
+        "es": "el tomate",
+        "en": "tomato"
+      }
+    },
+    {
+      "front": "la pomme de terre",
+      "back": {
+        "es": "la patata",
+        "en": "potato"
+      }
+    },
+    {
+      "front": "l'oignon",
+      "back": {
+        "es": "la cebolla",
+        "en": "onion"
+      }
+    },
+    {
+      "front": "le sel",
+      "back": {
+        "es": "la sal",
+        "en": "salt"
+      }
+    },
+    {
+      "front": "le poivre",
+      "back": {
+        "es": "la pimienta",
+        "en": "pepper"
+      }
+    },
+    {
+      "front": "le sucre",
+      "back": {
+        "es": "el azúcar",
+        "en": "sugar"
+      }
+    },
+    {
+      "front": "le gâteau",
+      "back": {
+        "es": "la tarta / el pastel",
+        "en": "cake"
+      }
+    },
+    {
+      "front": "le croissant",
+      "back": {
+        "es": "el cruasán",
+        "en": "croissant"
+      }
+    },
+    {
+      "front": "la glace",
+      "back": {
+        "es": "el helado",
+        "en": "ice cream"
+      }
+    },
+    {
+      "front": "l'assiette",
+      "back": {
+        "es": "el plato",
+        "en": "plate"
+      }
+    },
+    {
+      "front": "le verre",
+      "back": {
+        "es": "el vaso",
+        "en": "glass"
+      }
+    },
+    {
+      "front": "la fourchette",
+      "back": {
+        "es": "el tenedor",
+        "en": "fork"
+      }
+    },
+    {
+      "front": "le couteau",
+      "back": {
+        "es": "el cuchillo",
+        "en": "knife"
+      }
+    },
+    {
+      "front": "la cuillère",
+      "back": {
+        "es": "la cuchara",
+        "en": "spoon"
+      }
+    }
+  ]
+}

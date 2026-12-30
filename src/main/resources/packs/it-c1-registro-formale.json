@@ -1,0 +1,376 @@
+{
+  "id": "it-c1-registro-formale",
+  "language": "it",
+  "level": "C1",
+  "title": {
+    "es": "Italiano C1: Lenguaje administrativo y periodístico",
+    "en": "Italian C1: Administrative and journalistic language"
+  },
+  "about": "Original example sentences and conjugations written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "Si comunica che l'ufficio resterà chiuso per lavori di manutenzione.",
+      "back": {
+        "es": "Se comunica que la oficina permanecerá cerrada por obras de mantenimiento.",
+        "en": "Notice is given that the office will be closed for maintenance work."
+      }
+    },
+    {
+      "front": "La domanda va presentata entro il termine perentorio del 30 giugno.",
+      "back": {
+        "es": "La solicitud debe presentarse antes del plazo improrrogable del 30 de junio.",
+        "en": "The application must be submitted by the strict deadline of 30 June."
+      }
+    },
+    {
+      "front": "Il richiedente dovrà allegare copia di un documento di identità.",
+      "back": {
+        "es": "El solicitante deberá adjuntar copia de un documento de identidad.",
+        "en": "The applicant must attach a copy of an identity document."
+      }
+    },
+    {
+      "front": "In caso di mancata risposta, la pratica si intende archiviata.",
+      "back": {
+        "es": "En caso de no obtener respuesta, el expediente se considerará archivado.",
+        "en": "If no reply is received, the file will be considered closed."
+      }
+    },
+    {
+      "front": "Ai sensi dell'articolo 5, è fatto obbligo di denunciare l'evento.",
+      "back": {
+        "es": "Con arreglo al artículo 5, es obligatorio denunciar el hecho.",
+        "en": "Pursuant to Article 5, it is mandatory to report the event."
+      }
+    },
+    {
+      "front": "Il contratto è stato sottoscritto da entrambe le parti.",
+      "back": {
+        "es": "El contrato ha sido suscrito por ambas partes.",
+        "en": "The contract has been signed by both parties."
+      }
+    },
+    {
+      "front": "La società si riserva il diritto di modificare le condizioni.",
+      "back": {
+        "es": "La sociedad se reserva el derecho de modificar las condiciones.",
+        "en": "The company reserves the right to amend the terms."
+      }
+    },
+    {
+      "front": "Si prega di voler cortesemente confermare la ricezione.",
+      "back": {
+        "es": "Se ruega confirmar amablemente la recepción.",
+        "en": "Please kindly confirm receipt."
+      }
+    },
+    {
+      "front": "Il sottoscritto dichiara di essere a conoscenza delle sanzioni previste.",
+      "back": {
+        "es": "El abajo firmante declara conocer las sanciones previstas.",
+        "en": "The undersigned declares that they are aware of the penalties provided for."
+      }
+    },
+    {
+      "front": "Il presente documento ha validità di sei mesi.",
+      "back": {
+        "es": "El presente documento tiene validez de seis meses.",
+        "en": "This document is valid for six months."
+      }
+    },
+    {
+      "front": "Il rimborso verrà effettuato entro trenta giorni dalla richiesta.",
+      "back": {
+        "es": "El reembolso se efectuará en un plazo de treinta días desde la solicitud.",
+        "en": "The refund will be made within thirty days of the request."
+      }
+    },
+    {
+      "front": "Qualora i dati risultassero incompleti, la richiesta sarà respinta.",
+      "back": {
+        "es": "Si los datos resultaran incompletos, la solicitud será rechazada.",
+        "en": "Should the data prove incomplete, the request will be rejected."
+      }
+    },
+    {
+      "front": "Il Consiglio dei ministri ha approvato il decreto.",
+      "back": {
+        "es": "El Consejo de Ministros ha aprobado el decreto.",
+        "en": "The Council of Ministers has approved the decree."
+      }
+    },
+    {
+      "front": "Il provvedimento entrerà in vigore il primo gennaio.",
+      "back": {
+        "es": "La medida entrará en vigor el uno de enero.",
+        "en": "The measure will come into force on 1 January."
+      }
+    },
+    {
+      "front": "L'opposizione ha presentato una mozione di sfiducia.",
+      "back": {
+        "es": "La oposición ha presentado una moción de censura.",
+        "en": "The opposition has tabled a vote of no confidence."
+      }
+    },
+    {
+      "front": "Il governo ha posto la questione di fiducia.",
+      "back": {
+        "es": "El Gobierno ha planteado la cuestión de confianza.",
+        "en": "The government has called a confidence vote."
+      }
+    },
+    {
+      "front": "Secondo fonti attendibili, il ministro si sarebbe dimesso.",
+      "back": {
+        "es": "Según fuentes fiables, el ministro habría dimitido.",
+        "en": "According to reliable sources, the minister has reportedly resigned."
+      }
+    },
+    {
+      "front": "Sarebbero oltre cento i feriti, secondo le prime stime.",
+      "back": {
+        "es": "Serían más de cien los heridos, según las primeras estimaciones.",
+        "en": "The injured are reportedly over a hundred, according to first estimates."
+      }
+    },
+    {
+      "front": "Le indagini proseguono senza sosta.",
+      "back": {
+        "es": "Las investigaciones prosiguen sin descanso.",
+        "en": "The investigation continues without pause."
+      }
+    },
+    {
+      "front": "La polizia ha fermato un uomo di quarant'anni.",
+      "back": {
+        "es": "La policía ha detenido a un hombre de cuarenta años.",
+        "en": "Police have arrested a forty-year-old man."
+      }
+    },
+    {
+      "front": "Il bilancio provvisorio è di due morti e tre dispersi.",
+      "back": {
+        "es": "El balance provisional es de dos muertos y tres desaparecidos.",
+        "en": "The provisional toll is two dead and three missing."
+      }
+    },
+    {
+      "front": "I mercati hanno chiuso in forte rialzo.",
+      "back": {
+        "es": "Los mercados han cerrado con fuerte subida.",
+        "en": "The markets closed sharply higher."
+      }
+    },
+    {
+      "front": "L'inflazione è salita al tre per cento.",
+      "back": {
+        "es": "La inflación ha subido al tres por ciento.",
+        "en": "Inflation has risen to three per cent."
+      }
+    },
+    {
+      "front": "Il tasso di disoccupazione è sceso ai minimi storici.",
+      "back": {
+        "es": "La tasa de desempleo ha bajado a mínimos históricos.",
+        "en": "The unemployment rate has fallen to a record low."
+      }
+    },
+    {
+      "front": "La Banca centrale ha lasciato invariati i tassi.",
+      "back": {
+        "es": "El Banco Central ha dejado los tipos sin cambios.",
+        "en": "The central bank left rates unchanged."
+      }
+    },
+    {
+      "front": "Le trattative sono in una fase di stallo.",
+      "back": {
+        "es": "Las negociaciones están en punto muerto.",
+        "en": "The negotiations are at a standstill."
+      }
+    },
+    {
+      "front": "Le parti hanno raggiunto un accordo di massima.",
+      "back": {
+        "es": "Las partes han alcanzado un acuerdo de principio.",
+        "en": "The parties have reached an agreement in principle."
+      }
+    },
+    {
+      "front": "Il vertice si è concluso senza un comunicato congiunto.",
+      "back": {
+        "es": "La cumbre ha concluido sin comunicado conjunto.",
+        "en": "The summit ended without a joint statement."
+      }
+    },
+    {
+      "front": "Nel corso della conferenza stampa è stato annunciato il piano.",
+      "back": {
+        "es": "Durante la rueda de prensa se anunció el plan.",
+        "en": "The plan was announced during the press conference."
+      }
+    },
+    {
+      "front": "Il portavoce ha smentito le voci.",
+      "back": {
+        "es": "El portavoz ha desmentido los rumores.",
+        "en": "The spokesperson denied the rumours."
+      }
+    },
+    {
+      "front": "Resta da vedere se la misura sarà efficace.",
+      "back": {
+        "es": "Queda por ver si la medida será eficaz.",
+        "en": "It remains to be seen whether the measure will be effective."
+      }
+    },
+    {
+      "front": "Non è dato sapere quando riaprirà la strada.",
+      "back": {
+        "es": "No se sabe cuándo se reabrirá la carretera.",
+        "en": "It is not known when the road will reopen."
+      }
+    },
+    {
+      "front": "Giova ricordare che la scadenza non è prorogabile.",
+      "back": {
+        "es": "Conviene recordar que el plazo no es prorrogable.",
+        "en": "It is worth remembering that the deadline cannot be extended."
+      }
+    },
+    {
+      "front": "Occorre, tuttavia, tenere conto di alcuni fattori.",
+      "back": {
+        "es": "Es preciso, sin embargo, tener en cuenta algunos factores.",
+        "en": "It is necessary, however, to take certain factors into account."
+      }
+    },
+    {
+      "front": "Si rende noto che la seduta è rinviata a data da destinarsi.",
+      "back": {
+        "es": "Se hace saber que la sesión se aplaza sine die.",
+        "en": "It is announced that the session is postponed to a date to be decided."
+      }
+    },
+    {
+      "front": "È in corso di svolgimento un controllo sulla documentazione.",
+      "back": {
+        "es": "Se está llevando a cabo una revisión de la documentación.",
+        "en": "A check of the documentation is under way."
+      }
+    },
+    {
+      "front": "I lavori verranno ultimati entro la fine dell'anno.",
+      "back": {
+        "es": "Las obras se terminarán antes de que acabe el año.",
+        "en": "The works will be completed by the end of the year."
+      }
+    },
+    {
+      "front": "Il termine è stato prorogato di quindici giorni.",
+      "back": {
+        "es": "El plazo se ha prorrogado quince días.",
+        "en": "The deadline has been extended by fifteen days."
+      }
+    },
+    {
+      "front": "La sentenza è stata impugnata dalla difesa.",
+      "back": {
+        "es": "La sentencia ha sido recurrida por la defensa.",
+        "en": "The ruling has been appealed by the defence."
+      }
+    },
+    {
+      "front": "L'imputato è stato assolto per non aver commesso il fatto.",
+      "back": {
+        "es": "El acusado ha sido absuelto por no haber cometido el hecho.",
+        "en": "The defendant was acquitted for not having committed the act."
+      }
+    },
+    {
+      "front": "Il giudice ha disposto la scarcerazione.",
+      "back": {
+        "es": "El juez ha dispuesto la excarcelación.",
+        "en": "The judge has ordered the release."
+      }
+    },
+    {
+      "front": "Il ricorso è stato dichiarato inammissibile.",
+      "back": {
+        "es": "El recurso ha sido declarado inadmisible.",
+        "en": "The appeal has been declared inadmissible."
+      }
+    },
+    {
+      "front": "Gli interessati possono presentare osservazioni scritte.",
+      "back": {
+        "es": "Los interesados pueden presentar observaciones por escrito.",
+        "en": "Interested parties may submit written comments."
+      }
+    },
+    {
+      "front": "Si invitano i condomini a partecipare all'assemblea.",
+      "back": {
+        "es": "Se invita a los propietarios a participar en la junta.",
+        "en": "Residents are invited to attend the meeting."
+      }
+    },
+    {
+      "front": "Il pagamento deve avvenire tramite bonifico bancario.",
+      "back": {
+        "es": "El pago debe efectuarse mediante transferencia bancaria.",
+        "en": "Payment must be made by bank transfer."
+      }
+    },
+    {
+      "front": "La merce verrà consegnata a domicilio entro cinque giorni lavorativi.",
+      "back": {
+        "es": "La mercancía se entregará a domicilio en cinco días laborables.",
+        "en": "The goods will be delivered to your home within five working days."
+      }
+    },
+    {
+      "front": "Per eventuali reclami, rivolgersi all'ufficio competente.",
+      "back": {
+        "es": "Para posibles reclamaciones, dirigirse a la oficina competente.",
+        "en": "For any complaints, please contact the relevant office."
+      }
+    },
+    {
+      "front": "In ottemperanza alla normativa vigente, i dati saranno trattati con riservatezza.",
+      "back": {
+        "es": "En cumplimiento de la normativa vigente, los datos se tratarán de forma confidencial.",
+        "en": "In compliance with current legislation, data will be treated confidentially."
+      }
+    },
+    {
+      "front": "Con riserva di ulteriori accertamenti, la pratica è sospesa.",
+      "back": {
+        "es": "A reserva de ulteriores comprobaciones, el expediente queda suspendido.",
+        "en": "Pending further checks, the case is suspended."
+      }
+    },
+    {
+      "front": "Si declina ogni responsabilità per eventuali danni.",
+      "back": {
+        "es": "Se declina toda responsabilidad por posibles daños.",
+        "en": "No liability is accepted for any damage."
+      }
+    },
+    {
+      "front": "Il presente avviso ha valore di notifica a tutti gli effetti.",
+      "back": {
+        "es": "El presente aviso tiene valor de notificación a todos los efectos.",
+        "en": "This notice constitutes notification for all purposes."
+      }
+    },
+    {
+      "front": "Distinti saluti, il Responsabile del procedimento.",
+      "back": {
+        "es": "Atentamente, el Responsable del procedimiento.",
+        "en": "Yours faithfully, the Head of the procedure."
+      }
+    }
+  ]
+}

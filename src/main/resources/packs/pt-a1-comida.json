@@ -1,0 +1,299 @@
+{
+  "id": "pt-a1-comida",
+  "language": "pt",
+  "level": "A1",
+  "title": {
+    "es": "Portugués A1: comida y bebida",
+    "en": "Portuguese A1: food and drink"
+  },
+  "about": "Original vocabulary written for this project and released under CC0.",
+  "entries": [
+    {
+      "front": "o café",
+      "back": {
+        "es": "el café",
+        "en": "coffee"
+      }
+    },
+    {
+      "front": "o chá",
+      "back": {
+        "es": "el té",
+        "en": "tea"
+      }
+    },
+    {
+      "front": "o leite",
+      "back": {
+        "es": "la leche",
+        "en": "milk"
+      }
+    },
+    {
+      "front": "a água",
+      "back": {
+        "es": "el agua",
+        "en": "water"
+      }
+    },
+    {
+      "front": "o vinho",
+      "back": {
+        "es": "el vino",
+        "en": "wine"
+      }
+    },
+    {
+      "front": "a cerveja",
+      "back": {
+        "es": "la cerveza",
+        "en": "beer"
+      }
+    },
+    {
+      "front": "o sumo",
+      "back": {
+        "es": "el zumo (Portugal)",
+        "en": "juice (Portugal)"
+      }
+    },
+    {
+      "front": "o pequeno-almoço",
+      "back": {
+        "es": "el desayuno (Portugal)",
+        "en": "breakfast (Portugal)"
+      }
+    },
+    {
+      "front": "o almoço",
+      "back": {
+        "es": "el almuerzo",
+        "en": "lunch"
+      }
+    },
+    {
+      "front": "o jantar",
+      "back": {
+        "es": "la cena",
+        "en": "dinner"
+      }
+    },
+    {
+      "front": "o pão",
+      "back": {
+        "es": "el pan",
+        "en": "bread"
+      }
+    },
+    {
+      "front": "a manteiga",
+      "back": {
+        "es": "la mantequilla",
+        "en": "butter"
+      }
+    },
+    {
+      "front": "o queijo",
+      "back": {
+        "es": "el queso",
+        "en": "cheese"
+      }
+    },
+    {
+      "front": "o ovo",
+      "back": {
+        "es": "el huevo",
+        "en": "egg"
+      }
+    },
+    {
+      "front": "a carne",
+      "back": {
+        "es": "la carne",
+        "en": "meat"
+      }
+    },
+    {
+      "front": "o peixe",
+      "back": {
+        "es": "el pescado",
+        "en": "fish"
+      }
+    },
+    {
+      "front": "o frango",
+      "back": {
+        "es": "el pollo",
+        "en": "chicken"
+      }
+    },
+    {
+      "front": "o presunto",
+      "back": {
+        "es": "el jamón",
+        "en": "ham"
+      }
+    },
+    {
+      "front": "o arroz",
+      "back": {
+        "es": "el arroz",
+        "en": "rice"
+      }
+    },
+    {
+      "front": "a massa",
+      "back": {
+        "es": "la pasta",
+        "en": "pasta"
+      }
+    },
+    {
+      "front": "a sopa",
+      "back": {
+        "es": "la sopa",
+        "en": "soup"
+      }
+    },
+    {
+      "front": "a salada",
+      "back": {
+        "es": "la ensalada",
+        "en": "salad"
+      }
+    },
+    {
+      "front": "os legumes",
+      "back": {
+        "es": "las verduras",
+        "en": "vegetables"
+      }
+    },
+    {
+      "front": "a fruta",
+      "back": {
+        "es": "la fruta",
+        "en": "fruit"
+      }
+    },
+    {
+      "front": "a maçã",
+      "back": {
+        "es": "la manzana",
+        "en": "apple"
+      }
+    },
+    {
+      "front": "a laranja",
+      "back": {
+        "es": "la naranja",
+        "en": "orange"
+      }
+    },
+    {
+      "front": "o morango",
+      "back": {
+        "es": "la fresa",
+        "en": "strawberry"
+      }
+    },
+    {
+      "front": "o tomate",
+      "back": {
+        "es": "el tomate",
+        "en": "tomato"
+      }
+    },
+    {
+      "front": "a batata",
+      "back": {
+        "es": "la patata",
+        "en": "potato"
+      }
+    },
+    {
+      "front": "a cebola",
+      "back": {
+        "es": "la cebolla",
+        "en": "onion"
+      }
+    },
+    {
+      "front": "o sal",
+      "back": {
+        "es": "la sal",
+        "en": "salt"
+      }
+    },
+    {
+      "front": "a pimenta",
+      "back": {
+        "es": "la pimienta",
+        "en": "pepper"
+      }
+    },
+    {
+      "front": "o açúcar",
+      "back": {
+        "es": "el azúcar",
+        "en": "sugar"
+      }
+    },
+    {
+      "front": "o bolo",
+      "back": {
+        "es": "el pastel / la tarta",
+        "en": "cake"
+      }
+    },
+    {
+      "front": "o gelado",
+      "back": {
+        "es": "el helado (Portugal)",
+        "en": "ice cream (Portugal)"
+      }
+    },
+    {
+      "front": "o prato",
+      "back": {
+        "es": "el plato",
+        "en": "plate"
+      }
+    },
+    {
+      "front": "o copo",
+      "back": {
+        "es": "el vaso",
+        "en": "glass"
+      }
+    },
+    {
+      "front": "o garfo",
+      "back": {
+        "es": "el tenedor",
+        "en": "fork"
+      }
+    },
+    {
+      "front": "a faca",
+      "back": {
+        "es": "el cuchillo",
+        "en": "knife"
+      }
+    },
+    {
+      "front": "a colher",
+      "back": {
+        "es": "la cuchara",
+        "en": "spoon"
+      }
+    },
+    {
+      "front": "a garrafa",
+      "back": {
+        "es": "la botella",
+        "en": "bottle"
+      }
+    }
+  ]
+}
