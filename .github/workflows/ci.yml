@@ -29,6 +29,9 @@ jobs:
       # Integration tests start PostgreSQL with Testcontainers and the browser tests drive the Chrome that
       # ships with the runner. The build fails below 95% instruction / 85% branch coverage.
       - run: ./mvnw -B verify
+      - name: Tests that failed
+        if: failure()
+        run: python3 scripts/failed-tests.py
       - name: Coverage summary
         if: ${{ !cancelled() && hashFiles('target/site/jacoco/jacoco.csv') != '' }}
         run: |
